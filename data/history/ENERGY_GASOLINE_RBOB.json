@@ -53792,8 +53792,8 @@
       "low": 2.43,
       "close": 2.43,
       "volume": null,
-      "ticks": 5,
-      "origin": "derived",
+      "ticks": 7,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/07"
     }
@@ -53805,7 +53805,7 @@
     "unit": "toman",
     "count": 4133,
     "next_cursor": null,
-    "published_at": "2026-11-28T17:30:01.376Z",
+    "published_at": "2026-11-29T13:30:01.341Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_GASOLINE_RBOB.json",
     "currency": "USD"
