@@ -66217,11 +66217,9 @@
       "low": 1.3092,
       "close": 1.3093,
       "volume": null,
-      "ticks": 30,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 32,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/07"
     }
   ],
@@ -66232,7 +66230,7 @@
     "unit": "toman",
     "count": 5094,
     "next_cursor": null,
-    "published_at": "2026-11-28T06:30:01.323Z",
+    "published_at": "2026-11-29T02:30:01.372Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_GBP_USD.json",
     "currency": "POINTS"
