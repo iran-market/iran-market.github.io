@@ -29246,17 +29246,30 @@
     {
       "t": "2026-11-27T20:30:00.000Z",
       "t_tehran": "2026-11-28T00:00:00+03:30",
-      "open": 118069602,
+      "open": 116916928,
       "high": 119383474,
-      "low": 117833326,
-      "close": 118418496,
+      "low": 116916928,
+      "close": 118765181,
       "volume": null,
-      "ticks": 905,
+      "ticks": 1144,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/07"
+    },
+    {
+      "t": "2026-11-28T20:30:00.000Z",
+      "t_tehran": "2026-11-29T00:00:00+03:30",
+      "open": 118778430,
+      "high": 120235835,
+      "low": 118778430,
+      "close": 119171488,
+      "volume": null,
+      "ticks": 397,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/09/07"
+      "date_jalali": "1405/09/08"
     }
   ],
   "meta": {
@@ -29264,9 +29277,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2246,
+    "count": 2247,
     "next_cursor": null,
-    "published_at": "2026-11-28T14:30:01.368Z",
+    "published_at": "2026-11-29T10:30:01.466Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17_COIN.json",
     "currency": "IRT"
