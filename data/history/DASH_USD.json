@@ -60700,17 +60700,30 @@
     {
       "t": "2026-11-27T20:30:00.000Z",
       "t_tehran": "2026-11-28T00:00:00+03:30",
-      "open": 35.94,
+      "open": 35.96,
       "high": 36.15,
       "low": 35.03,
-      "close": 35.17,
+      "close": 35.31,
       "volume": null,
-      "ticks": 481,
+      "ticks": 558,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/07"
+    },
+    {
+      "t": "2026-11-28T20:30:00.000Z",
+      "t_tehran": "2026-11-29T00:00:00+03:30",
+      "open": 35.25,
+      "high": 35.8,
+      "low": 34.47,
+      "close": 35.11,
+      "volume": null,
+      "ticks": 365,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/09/07"
+      "date_jalali": "1405/09/08"
     }
   ],
   "meta": {
@@ -60718,9 +60731,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4670,
+    "count": 4671,
     "next_cursor": null,
-    "published_at": "2026-11-28T17:00:01.325Z",
+    "published_at": "2026-11-29T13:00:01.347Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DASH_USD.json",
     "currency": "USD"
