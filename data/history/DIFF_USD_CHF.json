@@ -54915,16 +54915,14 @@
     {
       "t": "2026-11-27T20:30:00.000Z",
       "t_tehran": "2026-11-28T00:00:00+03:30",
-      "open": 0.836,
+      "open": 0.8363,
       "high": 0.8364,
       "low": 0.8359,
       "close": 0.836,
       "volume": null,
-      "ticks": 33,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 35,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/07"
     }
   ],
@@ -54935,7 +54933,7 @@
     "unit": "toman",
     "count": 4225,
     "next_cursor": null,
-    "published_at": "2026-11-28T07:00:01.300Z",
+    "published_at": "2026-11-29T03:00:01.377Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CHF.json",
     "currency": "POINTS"
