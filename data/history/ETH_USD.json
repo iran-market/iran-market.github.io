@@ -53693,17 +53693,30 @@
     {
       "t": "2026-11-27T20:30:00.000Z",
       "t_tehran": "2026-11-28T00:00:00+03:30",
-      "open": 1667.1,
+      "open": 1667.66,
       "high": 1672.08,
       "low": 1637.08,
-      "close": 1647.64,
+      "close": 1647.14,
       "volume": null,
-      "ticks": 550,
+      "ticks": 695,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/07"
+    },
+    {
+      "t": "2026-11-28T20:30:00.000Z",
+      "t_tehran": "2026-11-29T00:00:00+03:30",
+      "open": 1645.15,
+      "high": 1654.45,
+      "low": 1606.37,
+      "close": 1614.55,
+      "volume": null,
+      "ticks": 417,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/09/07"
+      "date_jalali": "1405/09/08"
     }
   ],
   "meta": {
@@ -53711,9 +53724,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4131,
+    "count": 4132,
     "next_cursor": null,
-    "published_at": "2026-11-28T15:00:01.352Z",
+    "published_at": "2026-11-29T11:00:01.360Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
     "currency": "USD"
