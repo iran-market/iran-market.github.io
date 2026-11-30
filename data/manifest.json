@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T23:30:01.303Z",
+  "generated_at": "2026-11-30T00:00:01.356Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Nobitex, Alanchand, Wallex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -72,28 +72,28 @@
       "path": "history/TRY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRY_IRR_FREE.json",
       "description": "Daily OHLC history for TRY_IRR_FREE",
-      "records": 3213,
+      "records": 3214,
       "unit": "IRT"
     },
     {
       "path": "history/CAD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CAD_IRR_FREE.json",
       "description": "Daily OHLC history for CAD_IRR_FREE",
-      "records": 3275,
+      "records": 3276,
       "unit": "IRT"
     },
     {
       "path": "history/CHF_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CHF_IRR_FREE.json",
       "description": "Daily OHLC history for CHF_IRR_FREE",
-      "records": 3263,
+      "records": 3264,
       "unit": "IRT"
     },
     {
       "path": "history/CNY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CNY_IRR_FREE.json",
       "description": "Daily OHLC history for CNY_IRR_FREE",
-      "records": 3238,
+      "records": 3239,
       "unit": "IRT"
     },
     {
