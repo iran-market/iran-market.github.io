@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-11-30T22:30:01.328Z",
+    "published_at": "2026-11-30T23:00:01.726Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -378,11 +378,11 @@
       "category": "gold",
       "file": "history/GOLD_MESGHAL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MESGHAL_IRR.json",
-      "records": 3570,
+      "records": 3571,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-11-28T20:30:00.000Z",
-      "history_published_at": "2026-11-30T03:00:01.354Z"
+      "to": "2026-11-29T20:30:00.000Z",
+      "history_published_at": "2026-11-30T23:00:01.726Z"
     },
     {
       "symbol": "XAU_USD",
@@ -391,11 +391,11 @@
       "category": "precious_metal",
       "file": "history/XAU_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XAU_USD.json",
-      "records": 4176,
+      "records": 4177,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-11-29T20:30:00.000Z",
-      "history_published_at": "2026-11-30T03:00:01.354Z"
+      "to": "2026-11-30T20:30:00.000Z",
+      "history_published_at": "2026-11-30T23:00:01.726Z"
     },
     {
       "symbol": "SILVER",
@@ -404,11 +404,11 @@
       "category": "precious_metal",
       "file": "history/SILVER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER.json",
-      "records": 4182,
+      "records": 4183,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-11-29T20:30:00.000Z",
-      "history_published_at": "2026-11-30T03:00:01.354Z"
+      "to": "2026-11-30T20:30:00.000Z",
+      "history_published_at": "2026-11-30T23:00:01.726Z"
     },
     {
       "symbol": "SILVER_999_IRR",
@@ -417,11 +417,11 @@
       "category": "precious_metal",
       "file": "history/SILVER_999_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER_999_IRR.json",
-      "records": 1737,
+      "records": 1738,
       "currency": "IRT",
       "from": "2020-10-30T20:30:00.000Z",
-      "to": "2026-11-29T20:30:00.000Z",
-      "history_published_at": "2026-11-30T03:00:01.354Z"
+      "to": "2026-11-30T20:30:00.000Z",
+      "history_published_at": "2026-11-30T23:00:01.726Z"
     },
     {
       "symbol": "PLATINUM",
