@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:00:01.352Z",
+  "generated_at": "2026-11-30T08:30:01.356Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Nobitex, Alanchand, Wallex",
+  "source": "TGJU, Nobitex, Wallex, Alanchand",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -464,28 +464,28 @@
       "path": "history/SOL_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_USD.json",
       "description": "Daily OHLC history for SOL_USD",
-      "records": 2424,
+      "records": 2425,
       "unit": "USD"
     },
     {
       "path": "history/XRP_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XRP_USD.json",
       "description": "Daily OHLC history for XRP_USD",
-      "records": 4865,
+      "records": 4866,
       "unit": "USD"
     },
     {
       "path": "history/BNB_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_USD.json",
       "description": "Daily OHLC history for BNB_USD",
-      "records": 3414,
+      "records": 3415,
       "unit": "USD"
     },
     {
       "path": "history/ADA_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ADA_USD.json",
       "description": "Daily OHLC history for ADA_USD",
-      "records": 3346,
+      "records": 3347,
       "unit": "USD"
     },
     {
