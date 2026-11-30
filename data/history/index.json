@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-11-30T15:00:01.475Z",
+    "published_at": "2026-11-30T15:30:01.471Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -1002,11 +1002,11 @@
       "category": "crypto",
       "file": "history/AVAX_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_USD.json",
-      "records": 2259,
+      "records": 2260,
       "currency": "USD",
       "from": "2020-09-21T20:30:00.000Z",
-      "to": "2026-11-28T20:30:00.000Z",
-      "history_published_at": "2026-11-29T19:30:01.331Z"
+      "to": "2026-11-29T20:30:00.000Z",
+      "history_published_at": "2026-11-30T15:30:01.471Z"
     },
     {
       "symbol": "TON_USD",
@@ -1019,7 +1019,7 @@
       "currency": "USD",
       "from": "2021-08-25T19:30:00.000Z",
       "to": "2026-06-15T20:30:00.000Z",
-      "history_published_at": "2026-11-29T19:30:01.331Z"
+      "history_published_at": "2026-11-30T15:30:01.471Z"
     },
     {
       "symbol": "BTC_IRR",
@@ -1028,11 +1028,11 @@
       "category": "crypto",
       "file": "history/BTC_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_IRR.json",
-      "records": 33,
+      "records": 34,
       "currency": "IRT",
       "from": "2026-10-27T20:30:00.000Z",
-      "to": "2026-11-28T20:30:00.000Z",
-      "history_published_at": "2026-11-29T19:30:01.331Z"
+      "to": "2026-11-29T20:30:00.000Z",
+      "history_published_at": "2026-11-30T15:30:01.471Z"
     },
     {
       "symbol": "BNB_IRR",
@@ -1041,11 +1041,11 @@
       "category": "crypto",
       "file": "history/BNB_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_IRR.json",
-      "records": 33,
+      "records": 34,
       "currency": "IRT",
       "from": "2026-10-27T20:30:00.000Z",
-      "to": "2026-11-28T20:30:00.000Z",
-      "history_published_at": "2026-11-29T19:30:01.331Z"
+      "to": "2026-11-29T20:30:00.000Z",
+      "history_published_at": "2026-11-30T15:30:01.471Z"
     },
     {
       "symbol": "DOGE_IRR",
