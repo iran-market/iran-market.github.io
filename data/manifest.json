@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T23:00:01.726Z",
+  "generated_at": "2026-11-30T23:30:01.637Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Nobitex, Alanchand, Wallex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -268,28 +268,28 @@
       "path": "history/PLATINUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PLATINUM.json",
       "description": "Daily OHLC history for PLATINUM",
-      "records": 4682,
+      "records": 4683,
       "unit": "USD"
     },
     {
       "path": "history/PALLADIUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PALLADIUM.json",
       "description": "Daily OHLC history for PALLADIUM",
-      "records": 4415,
+      "records": 4416,
       "unit": "USD"
     },
     {
       "path": "history/COIN_EMAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_IRR.json",
       "description": "Daily OHLC history for COIN_EMAMI_IRR",
-      "records": 4177,
+      "records": 4178,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_BAHAR_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_IRR.json",
       "description": "Daily OHLC history for COIN_BAHAR_IRR",
-      "records": 3549,
+      "records": 3550,
       "unit": "IRT"
     },
     {
