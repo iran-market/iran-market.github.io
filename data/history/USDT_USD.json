@@ -55640,9 +55640,22 @@
       "close": 1,
       "volume": null,
       "ticks": 3,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/08"
+    },
+    {
+      "t": "2026-11-29T20:30:00.000Z",
+      "t_tehran": "2026-11-30T00:00:00+03:30",
+      "open": 1,
+      "high": 1,
+      "low": 1,
+      "close": 1,
+      "volume": null,
+      "ticks": 2,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/09"
     }
   ],
   "meta": {
@@ -55650,9 +55663,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4280,
+    "count": 4281,
     "next_cursor": null,
-    "published_at": "2026-11-29T18:00:01.286Z",
+    "published_at": "2026-11-30T14:00:01.252Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDT_USD.json",
     "currency": "USD"
