@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T02:30:01.279Z",
+  "generated_at": "2026-11-30T03:00:01.354Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Nobitex, Alanchand, Wallex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -240,28 +240,28 @@
       "path": "history/GOLD_MESGHAL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MESGHAL_IRR.json",
       "description": "Daily OHLC history for GOLD_MESGHAL_IRR",
-      "records": 3569,
+      "records": 3570,
       "unit": "IRT"
     },
     {
       "path": "history/XAU_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XAU_USD.json",
       "description": "Daily OHLC history for XAU_USD",
-      "records": 4175,
+      "records": 4176,
       "unit": "USD"
     },
     {
       "path": "history/SILVER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER.json",
       "description": "Daily OHLC history for SILVER",
-      "records": 4181,
+      "records": 4182,
       "unit": "USD"
     },
     {
       "path": "history/SILVER_999_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER_999_IRR.json",
       "description": "Daily OHLC history for SILVER_999_IRR",
-      "records": 1736,
+      "records": 1737,
       "unit": "IRT"
     },
     {
