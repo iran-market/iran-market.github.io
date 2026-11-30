@@ -55033,11 +55033,11 @@
       "t": "2026-11-29T20:30:00.000Z",
       "t_tehran": "2026-11-30T00:00:00+03:30",
       "open": 1.4229,
-      "high": 1.4241,
+      "high": 1.4289,
       "low": 1.4229,
-      "close": 1.4241,
+      "close": 1.4277,
       "volume": null,
-      "ticks": 22,
+      "ticks": 578,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -55052,7 +55052,7 @@
     "unit": "toman",
     "count": 4234,
     "next_cursor": null,
-    "published_at": "2026-11-29T23:00:01.361Z",
+    "published_at": "2026-11-30T19:00:01.426Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CAD.json",
     "currency": "POINTS"
