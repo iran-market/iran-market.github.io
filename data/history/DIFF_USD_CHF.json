@@ -54933,12 +54933,25 @@
       "low": 0.835,
       "close": 0.8413,
       "volume": null,
-      "ticks": 568,
+      "ticks": 605,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/09"
+    },
+    {
+      "t": "2026-11-30T20:30:00.000Z",
+      "t_tehran": "2026-12-01T00:00:00+03:30",
+      "open": 0.8412,
+      "high": 0.8457,
+      "low": 0.8383,
+      "close": 0.8457,
+      "volume": null,
+      "ticks": 425,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/09/09"
+      "date_jalali": "1405/09/10"
     }
   ],
   "meta": {
@@ -54946,9 +54959,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4226,
+    "count": 4227,
     "next_cursor": null,
-    "published_at": "2026-11-30T19:00:01.426Z",
+    "published_at": "2026-12-01T15:00:01.583Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CHF.json",
     "currency": "POINTS"
