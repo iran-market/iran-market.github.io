@@ -54336,11 +54336,11 @@
       "t": "2026-11-30T20:30:00.000Z",
       "t_tehran": "2026-12-01T00:00:00+03:30",
       "open": 3627.5,
-      "high": 3634.37,
-      "low": 3625.03,
-      "close": 3627,
+      "high": 3676.91,
+      "low": 3587.47,
+      "close": 3610.24,
       "volume": null,
-      "ticks": 75,
+      "ticks": 739,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -54355,7 +54355,7 @@
     "unit": "toman",
     "count": 4177,
     "next_cursor": null,
-    "published_at": "2026-11-30T23:00:01.726Z",
+    "published_at": "2026-12-01T19:00:01.358Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XAU_USD.json",
     "currency": "USD"

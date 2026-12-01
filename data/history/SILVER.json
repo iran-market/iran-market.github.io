@@ -54406,11 +54406,11 @@
       "t": "2026-11-30T20:30:00.000Z",
       "t_tehran": "2026-12-01T00:00:00+03:30",
       "open": 43,
-      "high": 43.15,
-      "low": 42.95,
-      "close": 43,
+      "high": 44.48,
+      "low": 42.36,
+      "close": 43.28,
       "volume": null,
-      "ticks": 67,
+      "ticks": 744,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -54425,7 +54425,7 @@
     "unit": "toman",
     "count": 4183,
     "next_cursor": null,
-    "published_at": "2026-11-30T23:00:01.726Z",
+    "published_at": "2026-12-01T19:00:01.358Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER.json",
     "currency": "USD"
