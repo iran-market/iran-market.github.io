@@ -59172,14 +59172,27 @@
       "t": "2026-12-01T20:30:00.000Z",
       "t_tehran": "2026-12-02T00:00:00+03:30",
       "open": 94.5115,
-      "high": 95.01,
+      "high": 96.48,
       "low": 92.98,
-      "close": 94.9775,
+      "close": 95.36,
       "volume": null,
-      "ticks": 166,
+      "ticks": 776,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/09/11"
+    },
+    {
+      "t": "2026-12-02T20:30:00.000Z",
+      "t_tehran": "2026-12-03T00:00:00+03:30",
+      "open": 95.3102,
+      "high": 95.89,
+      "low": 95.2013,
+      "close": 95.8374,
+      "volume": null,
+      "ticks": 44,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/12"
     }
   ],
   "meta": {
@@ -59187,9 +59200,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4548,
+    "count": 4549,
     "next_cursor": null,
-    "published_at": "2026-12-02T01:30:01.649Z",
+    "published_at": "2026-12-02T22:00:01.667Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BRENT_USD.json",
     "currency": "USD"
