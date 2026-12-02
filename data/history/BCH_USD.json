@@ -44425,16 +44425,27 @@
       "t": "2026-11-30T20:30:00.000Z",
       "t_tehran": "2026-12-01T00:00:00+03:30",
       "open": 207.26,
-      "high": 217.02,
+      "high": 218.25,
       "low": 207.26,
-      "close": 216.43,
+      "close": 213.68,
       "volume": null,
-      "ticks": 464,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 762,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/10"
+    },
+    {
+      "t": "2026-12-01T20:30:00.000Z",
+      "t_tehran": "2026-12-02T00:00:00+03:30",
+      "open": 213.6,
+      "high": 215.47,
+      "low": 211.82,
+      "close": 214.31,
+      "volume": null,
+      "ticks": 237,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/11"
     }
   ],
   "meta": {
@@ -44442,9 +44453,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3418,
+    "count": 3419,
     "next_cursor": null,
-    "published_at": "2026-12-01T10:00:01.414Z",
+    "published_at": "2026-12-02T06:00:01.261Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BCH_USD.json",
     "currency": "USD"
