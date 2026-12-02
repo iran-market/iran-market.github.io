@@ -53746,11 +53746,11 @@
       "t": "2026-12-01T20:30:00.000Z",
       "t_tehran": "2026-12-02T00:00:00+03:30",
       "open": 1686.28,
-      "high": 1689.08,
+      "high": 1695.15,
       "low": 1652.08,
-      "close": 1660.92,
+      "close": 1676.28,
       "volume": null,
-      "ticks": 65,
+      "ticks": 615,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/09/11"
@@ -53763,7 +53763,7 @@
     "unit": "toman",
     "count": 4135,
     "next_cursor": null,
-    "published_at": "2026-12-01T23:00:01.732Z",
+    "published_at": "2026-12-02T19:30:01.335Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
     "currency": "USD"

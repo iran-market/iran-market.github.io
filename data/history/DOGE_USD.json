@@ -61559,11 +61559,11 @@
       "t": "2026-12-01T20:30:00.000Z",
       "t_tehran": "2026-12-02T00:00:00+03:30",
       "open": 0.00003671,
-      "high": 0.05939837,
-      "low": 0.00003671,
-      "close": 0.05854376,
+      "high": 0.06001305,
+      "low": 0.00003603,
+      "close": 0.05894532,
       "volume": null,
-      "ticks": 79,
+      "ticks": 731,
       "origin": "derived",
       "quality": [
         "spike"
@@ -61578,7 +61578,7 @@
     "unit": "toman",
     "count": 4736,
     "next_cursor": null,
-    "published_at": "2026-12-01T23:00:01.732Z",
+    "published_at": "2026-12-02T19:30:01.335Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_USD.json",
     "currency": "USD"
