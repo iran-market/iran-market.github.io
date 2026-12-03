@@ -58386,14 +58386,27 @@
       "t": "2026-12-01T20:30:00.000Z",
       "t_tehran": "2026-12-02T00:00:00+03:30",
       "open": 893.5,
-      "high": 971,
+      "high": 976.5,
       "low": 875,
-      "close": 966.5,
+      "close": 972.5,
       "volume": null,
-      "ticks": 424,
-      "origin": "derived",
+      "ticks": 509,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/11"
+    },
+    {
+      "t": "2026-12-02T20:30:00.000Z",
+      "t_tehran": "2026-12-03T00:00:00+03:30",
+      "open": 970.5,
+      "high": 981.5,
+      "low": 933.5,
+      "close": 964.5,
+      "volume": null,
+      "ticks": 358,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/12"
     }
   ],
   "meta": {
@@ -58401,9 +58414,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4417,
+    "count": 4418,
     "next_cursor": null,
-    "published_at": "2026-12-02T15:30:01.386Z",
+    "published_at": "2026-12-03T11:30:01.723Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PALLADIUM.json",
     "currency": "USD"
