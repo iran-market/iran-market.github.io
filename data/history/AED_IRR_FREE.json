@@ -48389,13 +48389,13 @@
     {
       "t": "2026-12-01T20:30:00.000Z",
       "t_tehran": "2026-12-02T00:00:00+03:30",
-      "open": 80628,
-      "high": 81553,
+      "open": 80636,
+      "high": 81689,
       "low": 80625,
-      "close": 81553,
+      "close": 81467,
       "volume": null,
-      "ticks": 564,
-      "origin": "derived",
+      "ticks": 1206,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/11"
     }
@@ -48407,7 +48407,7 @@
     "unit": "toman",
     "count": 3717,
     "next_cursor": null,
-    "published_at": "2026-12-02T11:30:01.625Z",
+    "published_at": "2026-12-03T07:30:01.225Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AED_IRR_FREE.json",
     "currency": "IRT"
