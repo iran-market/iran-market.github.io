@@ -63274,15 +63274,28 @@
     {
       "t": "2026-12-01T20:30:00.000Z",
       "t_tehran": "2026-12-02T00:00:00+03:30",
-      "open": 0.95817783,
-      "high": 0.96107122,
-      "low": 0.93309522,
-      "close": 0.94192169,
+      "open": 0.9589,
+      "high": 0.9611,
+      "low": 0.9331,
+      "close": 0.9419,
       "volume": null,
       "ticks": 646,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/11"
+    },
+    {
+      "t": "2026-12-02T20:30:00.000Z",
+      "t_tehran": "2026-12-03T00:00:00+03:30",
+      "open": 0.94214382,
+      "high": 0.94320213,
+      "low": 0.85707543,
+      "close": 0.88893107,
+      "volume": null,
+      "ticks": 521,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/12"
     }
   ],
   "meta": {
@@ -63290,9 +63303,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4868,
+    "count": 4869,
     "next_cursor": null,
-    "published_at": "2026-12-02T20:30:01.476Z",
+    "published_at": "2026-12-03T16:30:01.425Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XRP_USD.json",
     "currency": "USD"
