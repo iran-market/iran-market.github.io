@@ -29415,12 +29415,25 @@
       "open": 6.61,
       "high": 6.61,
       "low": 6.44,
-      "close": 6.46,
+      "close": 6.51,
       "volume": null,
-      "ticks": 84,
-      "origin": "derived",
+      "ticks": 186,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/11"
+    },
+    {
+      "t": "2026-12-02T20:30:00.000Z",
+      "t_tehran": "2026-12-03T00:00:00+03:30",
+      "open": 6.52,
+      "high": 6.53,
+      "low": 6.37,
+      "close": 6.44,
+      "volume": null,
+      "ticks": 68,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/12"
     }
   ],
   "meta": {
@@ -29428,9 +29441,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2262,
+    "count": 2263,
     "next_cursor": null,
-    "published_at": "2026-12-02T07:30:01.830Z",
+    "published_at": "2026-12-03T04:00:01.736Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_USD.json",
     "currency": "USD"
