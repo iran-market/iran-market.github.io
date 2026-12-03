@@ -31313,15 +31313,28 @@
     {
       "t": "2026-12-01T20:30:00.000Z",
       "t_tehran": "2026-12-02T00:00:00+03:30",
-      "open": 254580000,
-      "high": 262570000,
+      "open": 254590000,
+      "high": 262600000,
       "low": 254570000,
       "close": 258360000,
       "volume": null,
-      "ticks": 1207,
-      "origin": "derived",
+      "ticks": 1211,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/11"
+    },
+    {
+      "t": "2026-12-02T20:30:00.000Z",
+      "t_tehran": "2026-12-03T00:00:00+03:30",
+      "open": 260570000,
+      "high": 261640000,
+      "low": 260570000,
+      "close": 261610000,
+      "volume": null,
+      "ticks": 666,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/12"
     }
   ],
   "meta": {
@@ -31329,9 +31342,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2405,
+    "count": 2406,
     "next_cursor": null,
-    "published_at": "2026-12-02T16:30:01.541Z",
+    "published_at": "2026-12-03T12:30:01.721Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_RETAIL_IRR.json",
     "currency": "IRT"
