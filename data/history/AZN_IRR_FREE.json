@@ -42688,12 +42688,12 @@
       "t": "2026-12-02T20:30:00.000Z",
       "t_tehran": "2026-12-03T00:00:00+03:30",
       "open": 177230,
-      "high": 177830,
-      "low": 176770,
-      "close": 177810,
+      "high": 178120,
+      "low": 175770,
+      "close": 177930,
       "volume": null,
-      "ticks": 317,
-      "origin": "derived",
+      "ticks": 787,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/12"
     }
@@ -42705,7 +42705,7 @@
     "unit": "toman",
     "count": 3279,
     "next_cursor": null,
-    "published_at": "2026-12-03T10:00:01.384Z",
+    "published_at": "2026-12-04T06:00:01.640Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AZN_IRR_FREE.json",
     "currency": "IRT"
