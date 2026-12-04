@@ -42214,12 +42214,12 @@
       "t": "2026-12-02T20:30:00.000Z",
       "t_tehran": "2026-12-03T00:00:00+03:30",
       "open": 45250,
-      "high": 45280,
-      "low": 45140,
-      "close": 45140,
+      "high": 45510,
+      "low": 44880,
+      "close": 45460,
       "volume": null,
-      "ticks": 30,
-      "origin": "derived",
+      "ticks": 480,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/12"
     }
@@ -42231,7 +42231,7 @@
     "unit": "toman",
     "count": 3243,
     "next_cursor": null,
-    "published_at": "2026-12-03T08:00:01.593Z",
+    "published_at": "2026-12-04T04:00:01.638Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CNY_IRR_FREE.json",
     "currency": "IRT"
