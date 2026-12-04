@@ -29440,10 +29440,10 @@
       "t_tehran": "2026-12-04T00:00:00+03:30",
       "open": 6.13,
       "high": 6.36,
-      "low": 6.12,
-      "close": 6.26,
+      "low": 5.91,
+      "close": 5.95,
       "volume": null,
-      "ticks": 74,
+      "ticks": 363,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -29458,7 +29458,7 @@
     "unit": "toman",
     "count": 2264,
     "next_cursor": null,
-    "published_at": "2026-12-04T00:00:01.580Z",
+    "published_at": "2026-12-04T20:00:01.354Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_USD.json",
     "currency": "USD"

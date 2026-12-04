@@ -560,10 +560,10 @@
       "t_tehran": "2026-12-04T00:00:00+03:30",
       "open": 16015000005,
       "high": 16490781828,
-      "low": 15850265853,
-      "close": 16176999967,
+      "low": 14800000000,
+      "close": 14821999999,
       "volume": null,
-      "ticks": 192,
+      "ticks": 1290,
       "origin": "derived",
       "quality": [
         "timestamp_estimated"
@@ -578,7 +578,7 @@
     "unit": "toman",
     "count": 38,
     "next_cursor": null,
-    "published_at": "2026-12-04T00:00:01.580Z",
+    "published_at": "2026-12-04T20:00:01.354Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_IRR.json",
     "currency": "IRT"
