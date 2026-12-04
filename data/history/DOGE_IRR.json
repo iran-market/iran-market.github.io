@@ -560,10 +560,10 @@
       "t_tehran": "2026-12-04T00:00:00+03:30",
       "open": 16921.3,
       "high": 17499.9,
-      "low": 16891.8,
-      "close": 17386.1,
+      "low": 16180,
+      "close": 16217,
       "volume": null,
-      "ticks": 141,
+      "ticks": 957,
       "origin": "derived",
       "quality": [
         "timestamp_estimated"
@@ -578,7 +578,7 @@
     "unit": "toman",
     "count": 38,
     "next_cursor": null,
-    "published_at": "2026-12-04T00:30:01.721Z",
+    "published_at": "2026-12-04T20:30:01.459Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_IRR.json",
     "currency": "IRT"
