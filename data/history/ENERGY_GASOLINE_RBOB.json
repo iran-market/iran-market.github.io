@@ -53854,11 +53854,11 @@
       "t_tehran": "2026-12-04T00:00:00+03:30",
       "open": 2.52,
       "high": 2.52,
-      "low": 2.45,
-      "close": 2.45,
+      "low": 2.44,
+      "close": 2.46,
       "volume": null,
-      "ticks": 78,
-      "origin": "derived",
+      "ticks": 111,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/13"
     }
@@ -53870,7 +53870,7 @@
     "unit": "toman",
     "count": 4138,
     "next_cursor": null,
-    "published_at": "2026-12-04T14:30:01.676Z",
+    "published_at": "2026-12-05T10:30:01.279Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_GASOLINE_RBOB.json",
     "currency": "USD"
