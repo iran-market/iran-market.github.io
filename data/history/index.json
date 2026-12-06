@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-05T23:30:01.337Z",
+    "published_at": "2026-12-06T00:00:01.629Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -434,7 +434,7 @@
       "currency": "USD",
       "from": "2011-01-01T20:30:00.000Z",
       "to": "2026-12-04T20:30:00.000Z",
-      "history_published_at": "2026-12-05T04:00:01.378Z"
+      "history_published_at": "2026-12-06T00:00:01.629Z"
     },
     {
       "symbol": "PALLADIUM",
@@ -447,7 +447,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-04T20:30:00.000Z",
-      "history_published_at": "2026-12-05T04:00:01.378Z"
+      "history_published_at": "2026-12-06T00:00:01.629Z"
     },
     {
       "symbol": "COIN_EMAMI_IRR",
@@ -456,11 +456,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_IRR.json",
-      "records": 4181,
+      "records": 4182,
       "currency": "IRT",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-12-02T20:30:00.000Z",
-      "history_published_at": "2026-12-05T04:00:01.378Z"
+      "to": "2026-12-04T20:30:00.000Z",
+      "history_published_at": "2026-12-06T00:00:01.629Z"
     },
     {
       "symbol": "COIN_BAHAR_IRR",
@@ -469,11 +469,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_IRR.json",
-      "records": 3553,
+      "records": 3554,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-12-02T20:30:00.000Z",
-      "history_published_at": "2026-12-05T04:00:01.378Z"
+      "to": "2026-12-04T20:30:00.000Z",
+      "history_published_at": "2026-12-06T00:00:01.629Z"
     },
     {
       "symbol": "COIN_HALF_IRR",

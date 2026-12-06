@@ -61007,13 +61007,13 @@
     {
       "t": "2026-12-04T20:30:00.000Z",
       "t_tehran": "2026-12-05T00:00:00+03:30",
-      "open": 1352.6,
+      "open": 1356.7,
       "high": 1362.9,
       "low": 1349.6,
       "close": 1349.6,
       "volume": null,
-      "ticks": 49,
-      "origin": "derived",
+      "ticks": 51,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/14"
     }
@@ -61025,7 +61025,7 @@
     "unit": "toman",
     "count": 4687,
     "next_cursor": null,
-    "published_at": "2026-12-05T04:00:01.378Z",
+    "published_at": "2026-12-06T00:00:01.629Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PLATINUM.json",
     "currency": "USD"
