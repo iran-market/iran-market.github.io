@@ -60973,13 +60973,13 @@
     {
       "t": "2026-12-04T20:30:00.000Z",
       "t_tehran": "2026-12-05T00:00:00+03:30",
-      "open": 0.6579,
+      "open": 0.6581,
       "high": 0.6583,
       "low": 0.6578,
       "close": 0.6582,
       "volume": null,
-      "ticks": 27,
-      "origin": "derived",
+      "ticks": 29,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/14"
     }
@@ -60991,7 +60991,7 @@
     "unit": "toman",
     "count": 4691,
     "next_cursor": null,
-    "published_at": "2026-12-05T19:00:01.263Z",
+    "published_at": "2026-12-06T15:30:01.285Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_AUD_USD.json",
     "currency": "POINTS"

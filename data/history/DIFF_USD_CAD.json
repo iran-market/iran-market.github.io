@@ -55097,13 +55097,13 @@
     {
       "t": "2026-12-04T20:30:00.000Z",
       "t_tehran": "2026-12-05T00:00:00+03:30",
-      "open": 1.4218,
+      "open": 1.4216,
       "high": 1.4233,
       "low": 1.4216,
       "close": 1.4228,
       "volume": null,
-      "ticks": 36,
-      "origin": "derived",
+      "ticks": 38,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/14"
     }
@@ -55115,7 +55115,7 @@
     "unit": "toman",
     "count": 4239,
     "next_cursor": null,
-    "published_at": "2026-12-05T19:00:01.263Z",
+    "published_at": "2026-12-06T15:30:01.285Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CAD.json",
     "currency": "POINTS"
