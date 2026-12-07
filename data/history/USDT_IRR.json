@@ -604,11 +604,11 @@
       "t": "2026-12-06T20:30:00.000Z",
       "t_tehran": "2026-12-07T00:00:00+03:30",
       "open": 300800,
-      "high": 300800,
-      "low": 300399,
-      "close": 300399,
+      "high": 303230,
+      "low": 299001,
+      "close": 299002,
       "volume": null,
-      "ticks": 4,
+      "ticks": 623,
       "origin": "derived",
       "quality": [
         "timestamp_estimated"
@@ -623,7 +623,7 @@
     "unit": "toman",
     "count": 41,
     "next_cursor": null,
-    "published_at": "2026-12-06T23:30:01.768Z",
+    "published_at": "2026-12-07T20:00:01.613Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDT_IRR.json",
     "currency": "IRT"
