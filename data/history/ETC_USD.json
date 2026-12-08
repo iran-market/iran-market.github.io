@@ -49249,17 +49249,30 @@
     {
       "t": "2026-12-07T20:30:00.000Z",
       "t_tehran": "2026-12-08T00:00:00+03:30",
-      "open": 4.76,
-      "high": 4.79,
-      "low": 4.72,
-      "close": 4.77,
+      "open": 4.7,
+      "high": 4.85,
+      "low": 4.68,
+      "close": 4.7,
       "volume": null,
-      "ticks": 61,
+      "ticks": 216,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/09/17"
+    },
+    {
+      "t": "2026-12-08T20:30:00.000Z",
+      "t_tehran": "2026-12-09T00:00:00+03:30",
+      "open": 4.71,
+      "high": 4.71,
+      "low": 4.69,
+      "close": 4.69,
+      "volume": null,
+      "ticks": 9,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/18"
     }
   ],
   "meta": {
@@ -49267,9 +49280,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3789,
+    "count": 3790,
     "next_cursor": null,
-    "published_at": "2026-12-08T03:00:01.637Z",
+    "published_at": "2026-12-08T23:00:01.343Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETC_USD.json",
     "currency": "USD"
