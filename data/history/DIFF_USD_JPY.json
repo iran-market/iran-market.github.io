@@ -65669,13 +65669,11 @@
       "open": 160.6,
       "high": 160.97,
       "low": 160.28,
-      "close": 160.29,
+      "close": 160.38,
       "volume": null,
-      "ticks": 303,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 367,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/16"
     }
   ],
@@ -65686,7 +65684,7 @@
     "unit": "toman",
     "count": 5052,
     "next_cursor": null,
-    "published_at": "2026-12-07T11:30:01.604Z",
+    "published_at": "2026-12-08T08:00:01.698Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_JPY.json",
     "currency": "POINTS"

@@ -55113,13 +55113,11 @@
       "open": 1.4201,
       "high": 1.4237,
       "low": 1.4199,
-      "close": 1.4209,
+      "close": 1.4214,
       "volume": null,
-      "ticks": 273,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 338,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/16"
     }
   ],
@@ -55130,7 +55128,7 @@
     "unit": "toman",
     "count": 4240,
     "next_cursor": null,
-    "published_at": "2026-12-07T11:30:01.604Z",
+    "published_at": "2026-12-08T08:00:01.698Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CAD.json",
     "currency": "POINTS"
