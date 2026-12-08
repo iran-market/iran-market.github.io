@@ -42254,13 +42254,26 @@
       "t_tehran": "2026-12-07T00:00:00+03:30",
       "open": 44660,
       "high": 44700,
-      "low": 44310,
-      "close": 44370,
+      "low": 44280,
+      "close": 44280,
       "volume": null,
-      "ticks": 261,
-      "origin": "derived",
+      "ticks": 394,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/16"
+    },
+    {
+      "t": "2026-12-07T20:30:00.000Z",
+      "t_tehran": "2026-12-08T00:00:00+03:30",
+      "open": 44320,
+      "high": 44480,
+      "low": 44250,
+      "close": 44250,
+      "volume": null,
+      "ticks": 90,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/17"
     }
   ],
   "meta": {
@@ -42268,9 +42281,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3246,
+    "count": 3247,
     "next_cursor": null,
-    "published_at": "2026-12-07T12:30:01.593Z",
+    "published_at": "2026-12-08T09:00:01.578Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CNY_IRR_FREE.json",
     "currency": "IRT"
