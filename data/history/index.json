@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-08T11:00:01.373Z",
+    "published_at": "2026-12-08T11:30:01.348Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -326,11 +326,11 @@
       "category": "currency",
       "file": "history/NOK_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/NOK_IRR_FREE.json",
-      "records": 3235,
+      "records": 3236,
       "currency": "IRT",
       "from": "2014-07-20T19:30:00.000Z",
-      "to": "2026-12-06T20:30:00.000Z",
-      "history_published_at": "2026-12-07T15:00:01.383Z"
+      "to": "2026-12-07T20:30:00.000Z",
+      "history_published_at": "2026-12-08T11:30:01.348Z"
     },
     {
       "symbol": "GOLD_18K_IRR",
@@ -339,11 +339,11 @@
       "category": "gold",
       "file": "history/GOLD_18K_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_18K_IRR.json",
-      "records": 3575,
+      "records": 3576,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-12-06T20:30:00.000Z",
-      "history_published_at": "2026-12-07T15:00:01.383Z"
+      "to": "2026-12-07T20:30:00.000Z",
+      "history_published_at": "2026-12-08T11:30:01.348Z"
     },
     {
       "symbol": "GOLD_24K_IRR",
@@ -352,11 +352,11 @@
       "category": "gold",
       "file": "history/GOLD_24K_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_24K_IRR.json",
-      "records": 3434,
+      "records": 3435,
       "currency": "IRT",
       "from": "2014-05-01T19:30:00.000Z",
-      "to": "2026-12-06T20:30:00.000Z",
-      "history_published_at": "2026-12-07T15:00:01.383Z"
+      "to": "2026-12-07T20:30:00.000Z",
+      "history_published_at": "2026-12-08T11:30:01.348Z"
     },
     {
       "symbol": "GOLD_USED_IRR",
@@ -365,11 +365,11 @@
       "category": "gold",
       "file": "history/GOLD_USED_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_USED_IRR.json",
-      "records": 2255,
+      "records": 2256,
       "currency": "IRT",
       "from": "2018-03-16T20:30:00.000Z",
-      "to": "2026-12-06T20:30:00.000Z",
-      "history_published_at": "2026-12-07T15:00:01.383Z"
+      "to": "2026-12-07T20:30:00.000Z",
+      "history_published_at": "2026-12-08T11:30:01.348Z"
     },
     {
       "symbol": "GOLD_MESGHAL_IRR",
