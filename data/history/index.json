@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-08T08:00:01.698Z",
+    "published_at": "2026-12-08T08:30:01.373Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -14,11 +14,11 @@
       "category": "currency",
       "file": "history/USD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json",
-      "records": 4023,
+      "records": 4024,
       "currency": "IRT",
       "from": "2011-11-25T20:30:00.000Z",
-      "to": "2026-12-06T20:30:00.000Z",
-      "history_published_at": "2026-12-07T12:00:01.611Z"
+      "to": "2026-12-07T20:30:00.000Z",
+      "history_published_at": "2026-12-08T08:30:01.373Z"
     },
     {
       "symbol": "EUR_IRR_FREE",
@@ -27,11 +27,11 @@
       "category": "currency",
       "file": "history/EUR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/EUR_IRR_FREE.json",
-      "records": 3791,
+      "records": 3792,
       "currency": "IRT",
       "from": "2012-06-27T19:30:00.000Z",
-      "to": "2026-12-06T20:30:00.000Z",
-      "history_published_at": "2026-12-07T12:00:01.611Z"
+      "to": "2026-12-07T20:30:00.000Z",
+      "history_published_at": "2026-12-08T08:30:01.373Z"
     },
     {
       "symbol": "GBP_IRR_FREE",
@@ -40,11 +40,11 @@
       "category": "currency",
       "file": "history/GBP_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GBP_IRR_FREE.json",
-      "records": 3786,
+      "records": 3787,
       "currency": "IRT",
       "from": "2012-08-31T19:30:00.000Z",
-      "to": "2026-12-06T20:30:00.000Z",
-      "history_published_at": "2026-12-07T12:00:01.611Z"
+      "to": "2026-12-07T20:30:00.000Z",
+      "history_published_at": "2026-12-08T08:30:01.373Z"
     },
     {
       "symbol": "AED_IRR_FREE",
@@ -53,11 +53,11 @@
       "category": "currency",
       "file": "history/AED_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AED_IRR_FREE.json",
-      "records": 3721,
+      "records": 3722,
       "currency": "IRT",
       "from": "2012-08-31T19:30:00.000Z",
-      "to": "2026-12-06T20:30:00.000Z",
-      "history_published_at": "2026-12-07T12:00:01.611Z"
+      "to": "2026-12-07T20:30:00.000Z",
+      "history_published_at": "2026-12-08T08:30:01.373Z"
     },
     {
       "symbol": "TRY_IRR_FREE",
