@@ -49301,13 +49301,13 @@
     {
       "t": "2026-12-07T20:30:00.000Z",
       "t_tehran": "2026-12-08T00:00:00+03:30",
-      "open": 383970,
+      "open": 383990,
       "high": 385300,
-      "low": 383690,
-      "close": 384000,
+      "low": 379670,
+      "close": 379950,
       "volume": null,
-      "ticks": 120,
-      "origin": "derived",
+      "ticks": 1093,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/17"
     }
@@ -49319,7 +49319,7 @@
     "unit": "toman",
     "count": 3787,
     "next_cursor": null,
-    "published_at": "2026-12-08T08:30:01.373Z",
+    "published_at": "2026-12-09T04:30:01.304Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GBP_IRR_FREE.json",
     "currency": "IRT"
