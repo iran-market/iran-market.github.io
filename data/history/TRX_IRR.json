@@ -634,16 +634,31 @@
       "t": "2026-12-08T20:30:00.000Z",
       "t_tehran": "2026-12-09T00:00:00+03:30",
       "open": 80377,
-      "high": 80460,
+      "high": 81691,
       "low": 79770,
-      "close": 80200,
+      "close": 81397,
       "volume": null,
-      "ticks": 186,
+      "ticks": 1020,
       "origin": "derived",
       "quality": [
         "timestamp_estimated"
       ],
       "date_jalali": "1405/09/18"
+    },
+    {
+      "t": "2026-12-09T20:30:00.000Z",
+      "t_tehran": "2026-12-10T00:00:00+03:30",
+      "open": 81400,
+      "high": 81759,
+      "low": 81170,
+      "close": 81700,
+      "volume": null,
+      "ticks": 20,
+      "origin": "derived",
+      "quality": [
+        "timestamp_estimated"
+      ],
+      "date_jalali": "1405/09/19"
     }
   ],
   "meta": {
@@ -651,9 +666,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 43,
+    "count": 44,
     "next_cursor": null,
-    "published_at": "2026-12-09T01:00:01.638Z",
+    "published_at": "2026-12-09T21:00:01.656Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRX_IRR.json",
     "currency": "IRT"
