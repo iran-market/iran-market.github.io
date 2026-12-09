@@ -33089,17 +33089,28 @@
     {
       "t": "2026-12-07T20:30:00.000Z",
       "t_tehran": "2026-12-08T00:00:00+03:30",
-      "open": 113246000,
+      "open": 112931000,
       "high": 113654000,
       "low": 111645000,
-      "close": 112848000,
+      "close": 113304000,
       "volume": null,
-      "ticks": 853,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 1093,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/17"
+    },
+    {
+      "t": "2026-12-08T20:30:00.000Z",
+      "t_tehran": "2026-12-09T00:00:00+03:30",
+      "open": 113771000,
+      "high": 114104000,
+      "low": 113196000,
+      "close": 113851000,
+      "volume": null,
+      "ticks": 436,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/18"
     }
   ],
   "meta": {
@@ -33107,9 +33118,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2541,
+    "count": 2542,
     "next_cursor": null,
-    "published_at": "2026-12-08T14:30:01.326Z",
+    "published_at": "2026-12-09T11:00:01.666Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_WHOLESALE.json",
     "currency": "IRT"
