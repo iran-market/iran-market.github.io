@@ -29903,29 +29903,29 @@
     {
       "t": "2026-12-07T20:30:00.000Z",
       "t_tehran": "2026-12-08T00:00:00+03:30",
-      "open": 0.52276162,
-      "high": 0.54386554,
-      "low": 0.52141758,
-      "close": 0.53033487,
+      "open": 0.5228,
+      "high": 0.5439,
+      "low": 0.5214,
+      "close": 0.5303,
       "volume": null,
       "ticks": 661,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/17"
     },
     {
       "t": "2026-12-08T20:30:00.000Z",
       "t_tehran": "2026-12-09T00:00:00+03:30",
       "open": 0.53002738,
-      "high": 0.53236095,
-      "low": 0.52533615,
-      "close": 0.52550281,
+      "high": 0.54133719,
+      "low": 0.51400285,
+      "close": 0.52756814,
       "volume": null,
-      "ticks": 67,
+      "ticks": 614,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/09/18"
     }
   ],
@@ -29936,7 +29936,7 @@
     "unit": "toman",
     "count": 2302,
     "next_cursor": null,
-    "published_at": "2026-12-08T23:30:01.658Z",
+    "published_at": "2026-12-09T19:30:01.596Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOT_USD.json",
     "currency": "USD"
