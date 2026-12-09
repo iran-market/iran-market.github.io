@@ -29490,29 +29490,29 @@
     {
       "t": "2026-12-07T20:30:00.000Z",
       "t_tehran": "2026-12-08T00:00:00+03:30",
-      "open": 5.72,
+      "open": 5.63,
       "high": 5.83,
       "low": 5.56,
       "close": 5.72,
       "volume": null,
       "ticks": 246,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/17"
     },
     {
       "t": "2026-12-08T20:30:00.000Z",
       "t_tehran": "2026-12-09T00:00:00+03:30",
       "open": 5.73,
-      "high": 5.73,
-      "low": 5.69,
-      "close": 5.69,
+      "high": 5.94,
+      "low": 5.59,
+      "close": 5.76,
       "volume": null,
-      "ticks": 19,
+      "ticks": 208,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/09/18"
     }
   ],
@@ -29523,7 +29523,7 @@
     "unit": "toman",
     "count": 2269,
     "next_cursor": null,
-    "published_at": "2026-12-09T00:00:01.603Z",
+    "published_at": "2026-12-09T20:00:01.832Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_USD.json",
     "currency": "USD"
