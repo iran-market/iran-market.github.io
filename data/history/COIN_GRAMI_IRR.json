@@ -44537,9 +44537,11 @@
       "low": 37000000,
       "close": 37000000,
       "volume": null,
-      "ticks": 1,
+      "ticks": 4,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/09/18"
     }
   ],
@@ -44550,7 +44552,7 @@
     "unit": "toman",
     "count": 3420,
     "next_cursor": null,
-    "published_at": "2026-12-09T09:00:01.684Z",
+    "published_at": "2026-12-10T05:30:01.393Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_IRR.json",
     "currency": "IRT"
