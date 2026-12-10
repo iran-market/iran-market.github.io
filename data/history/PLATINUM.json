@@ -61033,32 +61033,45 @@
     {
       "t": "2026-12-07T20:30:00.000Z",
       "t_tehran": "2026-12-08T00:00:00+03:30",
-      "open": 1331.5,
+      "open": 1354.6,
       "high": 1363,
       "low": 1325.7,
       "close": 1331.5,
       "volume": null,
       "ticks": 772,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/17"
     },
     {
       "t": "2026-12-08T20:30:00.000Z",
       "t_tehran": "2026-12-09T00:00:00+03:30",
-      "open": 1331.7,
-      "high": 1348.4,
+      "open": 1342.4,
+      "high": 1368,
       "low": 1318.9,
-      "close": 1342.7,
+      "close": 1342.4,
       "volume": null,
-      "ticks": 395,
+      "ticks": 656,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/09/18"
+    },
+    {
+      "t": "2026-12-09T20:30:00.000Z",
+      "t_tehran": "2026-12-10T00:00:00+03:30",
+      "open": 1333.4,
+      "high": 1352,
+      "low": 1330.4,
+      "close": 1351.5,
+      "volume": null,
+      "ticks": 152,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/09/19"
     }
   ],
   "meta": {
@@ -61066,9 +61079,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4690,
+    "count": 4691,
     "next_cursor": null,
-    "published_at": "2026-12-09T08:30:01.538Z",
+    "published_at": "2026-12-10T05:00:01.346Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PLATINUM.json",
     "currency": "USD"

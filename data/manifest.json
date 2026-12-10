@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T04:30:01.704Z",
+  "generated_at": "2026-12-10T05:00:01.346Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Nobitex, Alanchand, Wallex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -268,14 +268,14 @@
       "path": "history/PLATINUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PLATINUM.json",
       "description": "Daily OHLC history for PLATINUM",
-      "records": 4690,
+      "records": 4691,
       "unit": "USD"
     },
     {
       "path": "history/PALLADIUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PALLADIUM.json",
       "description": "Daily OHLC history for PALLADIUM",
-      "records": 4423,
+      "records": 4424,
       "unit": "USD"
     },
     {
