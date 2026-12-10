@@ -163,6 +163,8 @@ h1 em { color: var(--accent); font-style: normal; font-weight: 300; }
 .section-foot { display: flex; justify-content: space-between; margin-top: 18px; color: var(--muted); font-size: 12px; }
 .section-foot a { display: inline-flex; align-items: center; gap: 7px; color: var(--accent); }
 .section-foot a .icon { width: 14px; height: 14px; }
+/* Light card: the widget's text is dark, so it needs a light surface on this dark page. Collapses while empty. */
+.prices-aside:has(> :not(:empty)) { margin-top: 30px; padding: 16px 18px; border-radius: var(--radius); background: #f3f9f6; }
 
 .symbols-section { border-top: 1px solid var(--line); background: rgba(255,255,255,.01); }
 .symbols-heading { align-items: center; }
@@ -289,6 +291,7 @@ footer { border-top: 1px solid var(--line); background: #060d0b; }
   .search-box { width: 100%; }
   .market-grid { grid-template-columns: 1fr; }
   .market-card { min-height: 135px; }
+  .prices-aside:has(> :not(:empty)) { padding: 12px; border-radius: 18px; }
   .chart-card { padding: 16px; }
   .chart-wrap { height: 260px; }
   .chart-meta { align-items: flex-start; gap: 15px; flex-direction: column; }
