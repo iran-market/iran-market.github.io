@@ -43989,6 +43989,21 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/17"
+    },
+    {
+      "t": "2026-12-08T20:30:00.000Z",
+      "t_tehran": "2026-12-09T00:00:00+03:30",
+      "open": 159190,
+      "high": 159490,
+      "low": 158030,
+      "close": 159190,
+      "volume": null,
+      "ticks": 1060,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/09/18"
     }
   ],
   "meta": {
@@ -43996,9 +44011,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3378,
+    "count": 3379,
     "next_cursor": null,
-    "published_at": "2026-12-09T06:00:01.663Z",
+    "published_at": "2026-12-10T02:30:01.853Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/NZD_IRR_FREE.json",
     "currency": "IRT"
