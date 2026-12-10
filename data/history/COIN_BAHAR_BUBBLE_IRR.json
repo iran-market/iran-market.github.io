@@ -26728,15 +26728,17 @@
     {
       "t": "2026-12-08T20:30:00.000Z",
       "t_tehran": "2026-12-09T00:00:00+03:30",
-      "open": 1367000,
-      "high": 3887000,
-      "low": 1235000,
-      "close": 3390000,
+      "open": 3051000,
+      "high": 3963000,
+      "low": 890000,
+      "close": 3051000,
       "volume": null,
-      "ticks": 369,
+      "ticks": 1087,
       "origin": "derived",
       "quality": [
-        "spike"
+        "spike",
+        "out_of_order",
+        "ohlc_inconsistent"
       ],
       "date_jalali": "1405/09/18"
     }
@@ -26748,7 +26750,7 @@
     "unit": "toman",
     "count": 2026,
     "next_cursor": null,
-    "published_at": "2026-12-09T10:30:01.642Z",
+    "published_at": "2026-12-10T06:30:01.372Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_BUBBLE_IRR.json",
     "currency": "IRT"
