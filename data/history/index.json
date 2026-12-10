@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-10T19:30:01.711Z",
+    "published_at": "2026-12-10T20:00:01.653Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -1626,11 +1626,11 @@
       "category": "index",
       "file": "history/DIFF_USD_JPY.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_JPY.json",
-      "records": 5053,
+      "records": 5054,
       "currency": "POINTS",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-12-08T20:30:00.000Z",
-      "history_published_at": "2026-12-10T00:00:01.378Z"
+      "to": "2026-12-09T20:30:00.000Z",
+      "history_published_at": "2026-12-10T20:00:01.653Z"
     },
     {
       "symbol": "DIFF_USD_CHF",
@@ -1639,11 +1639,11 @@
       "category": "index",
       "file": "history/DIFF_USD_CHF.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CHF.json",
-      "records": 4233,
+      "records": 4234,
       "currency": "POINTS",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-08T20:30:00.000Z",
-      "history_published_at": "2026-12-10T00:00:01.378Z"
+      "to": "2026-12-09T20:30:00.000Z",
+      "history_published_at": "2026-12-10T20:00:01.653Z"
     },
     {
       "symbol": "DIFF_AUD_USD",
@@ -1656,7 +1656,7 @@
       "currency": "POINTS",
       "from": "2010-12-31T20:30:00.000Z",
       "to": "2026-12-09T20:30:00.000Z",
-      "history_published_at": "2026-12-10T00:00:01.378Z"
+      "history_published_at": "2026-12-10T20:00:01.653Z"
     },
     {
       "symbol": "DIFF_USD_CAD",
@@ -1665,11 +1665,11 @@
       "category": "index",
       "file": "history/DIFF_USD_CAD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CAD.json",
-      "records": 4241,
+      "records": 4242,
       "currency": "POINTS",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-08T20:30:00.000Z",
-      "history_published_at": "2026-12-10T00:00:01.378Z"
+      "to": "2026-12-09T20:30:00.000Z",
+      "history_published_at": "2026-12-10T20:00:01.653Z"
     }
   ]
 }
