@@ -22543,14 +22543,16 @@
     {
       "t": "2026-12-08T20:30:00.000Z",
       "t_tehran": "2026-12-09T00:00:00+03:30",
-      "open": 113717000,
-      "high": 114204000,
+      "open": 114107000,
+      "high": 115002000,
       "low": 113151000,
-      "close": 114147000,
+      "close": 114107000,
       "volume": null,
-      "ticks": 510,
+      "ticks": 1098,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/09/18"
     }
   ],
@@ -22561,7 +22563,7 @@
     "unit": "toman",
     "count": 1731,
     "next_cursor": null,
-    "published_at": "2026-12-09T11:30:01.308Z",
+    "published_at": "2026-12-10T07:30:01.931Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_TRANSFER.json",
     "currency": "IRT"
