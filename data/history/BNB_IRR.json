@@ -636,14 +636,29 @@
       "open": 132946075,
       "high": 138309549,
       "low": 131885016,
-      "close": 135859244,
+      "close": 134318704,
       "volume": null,
-      "ticks": 778,
+      "ticks": 796,
       "origin": "derived",
       "quality": [
         "timestamp_estimated"
       ],
       "date_jalali": "1405/09/18"
+    },
+    {
+      "t": "2026-12-09T20:30:00.000Z",
+      "t_tehran": "2026-12-10T00:00:00+03:30",
+      "open": 134154262,
+      "high": 136879789,
+      "low": 132000029,
+      "close": 132151209,
+      "volume": null,
+      "ticks": 505,
+      "origin": "derived",
+      "quality": [
+        "timestamp_estimated"
+      ],
+      "date_jalali": "1405/09/19"
     }
   ],
   "meta": {
@@ -651,9 +666,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 43,
+    "count": 44,
     "next_cursor": null,
-    "published_at": "2026-12-09T20:00:01.832Z",
+    "published_at": "2026-12-10T16:00:01.748Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_IRR.json",
     "currency": "IRT"
