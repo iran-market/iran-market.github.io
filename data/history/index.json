@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-11T15:30:01.280Z",
+    "published_at": "2026-12-11T16:00:01.703Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -1578,7 +1578,7 @@
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
       "to": "2026-10-17T20:30:00.000Z",
-      "history_published_at": "2026-12-10T19:30:01.711Z"
+      "history_published_at": "2026-12-11T16:00:01.703Z"
     },
     {
       "symbol": "BASE_US_STEEL_COIL",
@@ -1587,11 +1587,11 @@
       "category": "commodity",
       "file": "history/BASE_US_STEEL_COIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json",
-      "records": 3526,
+      "records": 3527,
       "currency": "USD",
       "from": "2013-08-17T19:30:00.000Z",
-      "to": "2026-12-09T20:30:00.000Z",
-      "history_published_at": "2026-12-10T19:30:01.711Z"
+      "to": "2026-12-10T20:30:00.000Z",
+      "history_published_at": "2026-12-11T16:00:01.703Z"
     },
     {
       "symbol": "DIFF_EUR_USD",
@@ -1600,11 +1600,11 @@
       "category": "index",
       "file": "history/DIFF_EUR_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_EUR_USD.json",
-      "records": 5164,
+      "records": 5165,
       "currency": "POINTS",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-12-09T20:30:00.000Z",
-      "history_published_at": "2026-12-10T19:30:01.711Z"
+      "to": "2026-12-10T20:30:00.000Z",
+      "history_published_at": "2026-12-11T16:00:01.703Z"
     },
     {
       "symbol": "DIFF_GBP_USD",
@@ -1613,11 +1613,11 @@
       "category": "index",
       "file": "history/DIFF_GBP_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_GBP_USD.json",
-      "records": 5103,
+      "records": 5104,
       "currency": "POINTS",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-12-09T20:30:00.000Z",
-      "history_published_at": "2026-12-10T19:30:01.711Z"
+      "to": "2026-12-10T20:30:00.000Z",
+      "history_published_at": "2026-12-11T16:00:01.703Z"
     },
     {
       "symbol": "DIFF_USD_JPY",
