@@ -54426,32 +54426,45 @@
     {
       "t": "2026-12-08T20:30:00.000Z",
       "t_tehran": "2026-12-09T00:00:00+03:30",
-      "open": 3749.35,
+      "open": 3762.91,
       "high": 3812.64,
       "low": 3721.98,
       "close": 3749.35,
       "volume": null,
       "ticks": 767,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/18"
     },
     {
       "t": "2026-12-09T20:30:00.000Z",
       "t_tehran": "2026-12-10T00:00:00+03:30",
-      "open": 3762.12,
-      "high": 3789.17,
-      "low": 3758.45,
-      "close": 3787.31,
+      "open": 3699.61,
+      "high": 3804.57,
+      "low": 3696.32,
+      "close": 3699.61,
       "volume": null,
-      "ticks": 149,
+      "ticks": 728,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/09/19"
+    },
+    {
+      "t": "2026-12-10T20:30:00.000Z",
+      "t_tehran": "2026-12-11T00:00:00+03:30",
+      "open": 3698.68,
+      "high": 3699.03,
+      "low": 3657.91,
+      "close": 3679.63,
+      "volume": null,
+      "ticks": 135,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/09/20"
     }
   ],
   "meta": {
@@ -54459,9 +54472,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4185,
+    "count": 4186,
     "next_cursor": null,
-    "published_at": "2026-12-10T04:30:01.704Z",
+    "published_at": "2026-12-11T01:00:01.471Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XAU_USD.json",
     "currency": "USD"
