@@ -55123,16 +55123,14 @@
     {
       "t": "2026-12-08T20:30:00.000Z",
       "t_tehran": "2026-12-09T00:00:00+03:30",
-      "open": 1.4324,
+      "open": 1.4248,
       "high": 1.435,
       "low": 1.4215,
       "close": 1.4324,
       "volume": null,
       "ticks": 188,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/18"
     },
     {
@@ -55141,14 +55139,27 @@
       "open": 1.4297,
       "high": 1.4412,
       "low": 1.429,
-      "close": 1.4408,
+      "close": 1.4406,
       "volume": null,
-      "ticks": 517,
+      "ticks": 532,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/19"
+    },
+    {
+      "t": "2026-12-10T20:30:00.000Z",
+      "t_tehran": "2026-12-11T00:00:00+03:30",
+      "open": 1.4399,
+      "high": 1.4411,
+      "low": 1.4329,
+      "close": 1.4361,
+      "volume": null,
+      "ticks": 460,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/09/19"
+      "date_jalali": "1405/09/20"
     }
   ],
   "meta": {
@@ -55156,9 +55167,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4242,
+    "count": 4243,
     "next_cursor": null,
-    "published_at": "2026-12-10T20:00:01.653Z",
+    "published_at": "2026-12-11T16:30:01.643Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CAD.json",
     "currency": "POINTS"
