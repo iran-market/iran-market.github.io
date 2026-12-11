@@ -46602,16 +46602,14 @@
     {
       "t": "2026-12-09T20:30:00.000Z",
       "t_tehran": "2026-12-10T00:00:00+03:30",
-      "open": 114098000,
+      "open": 114045000,
       "high": 114205000,
-      "low": 113699000,
+      "low": 113695000,
       "close": 114098000,
       "volume": null,
       "ticks": 773,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/19"
     }
   ],
@@ -46622,7 +46620,7 @@
     "unit": "toman",
     "count": 3580,
     "next_cursor": null,
-    "published_at": "2026-12-11T01:00:01.471Z",
+    "published_at": "2026-12-11T21:00:01.736Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MESGHAL_IRR.json",
     "currency": "IRT"
