@@ -22716,6 +22716,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/17"
+    },
+    {
+      "t": "2026-12-11T20:30:00.000Z",
+      "t_tehran": "2026-12-12T00:00:00+03:30",
+      "open": 433200,
+      "high": 433200,
+      "low": 433200,
+      "close": 433200,
+      "volume": null,
+      "ticks": 1,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/21"
     }
   ],
   "meta": {
@@ -22723,9 +22736,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 1743,
+    "count": 1744,
     "next_cursor": null,
-    "published_at": "2026-12-11T21:00:01.736Z",
+    "published_at": "2026-12-12T17:00:01.667Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER_999_IRR.json",
     "currency": "IRT"
