@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T06:00:01.737Z",
+  "generated_at": "2026-12-12T06:30:01.686Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Nobitex, Alanchand, Wallex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -513,7 +513,7 @@
       "path": "history/XMR_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XMR_USD.json",
       "description": "Daily OHLC history for XMR_USD",
-      "records": 4586,
+      "records": 4587,
       "unit": "USD"
     },
     {
