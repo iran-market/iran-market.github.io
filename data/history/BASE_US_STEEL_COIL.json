@@ -45925,17 +45925,30 @@
     {
       "t": "2026-12-10T20:30:00.000Z",
       "t_tehran": "2026-12-11T00:00:00+03:30",
-      "open": 1471.13,
+      "open": 1473,
       "high": 1475.09,
       "low": 1466.02,
-      "close": 1469.88,
+      "close": 1473,
       "volume": null,
-      "ticks": 46,
+      "ticks": 66,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/09/20"
+    },
+    {
+      "t": "2026-12-11T20:30:00.000Z",
+      "t_tehran": "2026-12-12T00:00:00+03:30",
+      "open": 1475.12,
+      "high": 1478,
+      "low": 1473,
+      "close": 1473,
+      "volume": null,
+      "ticks": 13,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/21"
     }
   ],
   "meta": {
@@ -45943,9 +45956,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3527,
+    "count": 3528,
     "next_cursor": null,
-    "published_at": "2026-12-11T16:00:01.703Z",
+    "published_at": "2026-12-12T12:00:01.541Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json",
     "currency": "USD"
