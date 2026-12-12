@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-12T00:00:01.613Z",
+    "published_at": "2026-12-12T00:30:01.600Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -742,11 +742,11 @@
       "category": "crypto",
       "file": "history/USDT_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDT_IRR.json",
-      "records": 45,
+      "records": 46,
       "currency": "IRT",
       "from": "2026-10-27T20:30:00.000Z",
-      "to": "2026-12-10T20:30:00.000Z",
-      "history_published_at": "2026-12-11T04:30:01.674Z"
+      "to": "2026-12-11T20:30:00.000Z",
+      "history_published_at": "2026-12-12T00:30:01.600Z"
     },
     {
       "symbol": "BTC_USD",
@@ -755,11 +755,11 @@
       "category": "crypto",
       "file": "history/BTC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_USD.json",
-      "records": 5824,
+      "records": 5825,
       "currency": "USD",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-12-10T20:30:00.000Z",
-      "history_published_at": "2026-12-11T04:30:01.674Z"
+      "to": "2026-12-11T20:30:00.000Z",
+      "history_published_at": "2026-12-12T00:30:01.600Z"
     },
     {
       "symbol": "ETH_USD",
@@ -768,11 +768,11 @@
       "category": "crypto",
       "file": "history/ETH_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
-      "records": 4144,
+      "records": 4145,
       "currency": "USD",
       "from": "2015-08-06T19:30:00.000Z",
-      "to": "2026-12-10T20:30:00.000Z",
-      "history_published_at": "2026-12-11T04:30:01.674Z"
+      "to": "2026-12-11T20:30:00.000Z",
+      "history_published_at": "2026-12-12T00:30:01.600Z"
     },
     {
       "symbol": "DOGE_USD",
@@ -781,11 +781,11 @@
       "category": "crypto",
       "file": "history/DOGE_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_USD.json",
-      "records": 4745,
+      "records": 4746,
       "currency": "USD",
       "from": "2013-12-14T20:30:00.000Z",
-      "to": "2026-12-10T20:30:00.000Z",
-      "history_published_at": "2026-12-11T04:30:01.674Z"
+      "to": "2026-12-11T20:30:00.000Z",
+      "history_published_at": "2026-12-12T00:30:01.600Z"
     },
     {
       "symbol": "SOL_USD",
