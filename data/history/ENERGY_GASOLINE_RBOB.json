@@ -53917,17 +53917,30 @@
     {
       "t": "2026-12-10T20:30:00.000Z",
       "t_tehran": "2026-12-11T00:00:00+03:30",
-      "open": 2.47,
+      "open": 2.34,
       "high": 2.48,
-      "low": 2.41,
-      "close": 2.42,
+      "low": 2.34,
+      "close": 2.34,
       "volume": null,
-      "ticks": 53,
+      "ticks": 123,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/09/20"
+    },
+    {
+      "t": "2026-12-11T20:30:00.000Z",
+      "t_tehran": "2026-12-12T00:00:00+03:30",
+      "open": 2.35,
+      "high": 2.35,
+      "low": 2.34,
+      "close": 2.34,
+      "volume": null,
+      "ticks": 3,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/21"
     }
   ],
   "meta": {
@@ -53935,9 +53948,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4143,
+    "count": 4144,
     "next_cursor": null,
-    "published_at": "2026-12-11T07:00:01.735Z",
+    "published_at": "2026-12-12T03:00:01.524Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_GASOLINE_RBOB.json",
     "currency": "USD"
