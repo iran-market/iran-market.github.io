@@ -53876,11 +53876,11 @@
       "t": "2026-12-11T20:30:00.000Z",
       "t_tehran": "2026-12-12T00:00:00+03:30",
       "open": 1437.85,
-      "high": 1454.14,
+      "high": 1476.51,
       "low": 1436.24,
-      "close": 1453.39,
+      "close": 1464.41,
       "volume": null,
-      "ticks": 100,
+      "ticks": 585,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -53895,7 +53895,7 @@
     "unit": "toman",
     "count": 4145,
     "next_cursor": null,
-    "published_at": "2026-12-12T00:30:01.600Z",
+    "published_at": "2026-12-12T20:30:01.656Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
     "currency": "USD"

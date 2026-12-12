@@ -75716,11 +75716,11 @@
       "t": "2026-12-11T20:30:00.000Z",
       "t_tehran": "2026-12-12T00:00:00+03:30",
       "open": 46531.2,
-      "high": 47264.13,
+      "high": 48223.01,
       "low": 46494.83,
-      "close": 47264.13,
+      "close": 47833.22,
       "volume": null,
-      "ticks": 100,
+      "ticks": 596,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -75735,7 +75735,7 @@
     "unit": "toman",
     "count": 5825,
     "next_cursor": null,
-    "published_at": "2026-12-12T00:30:01.600Z",
+    "published_at": "2026-12-12T20:30:01.656Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_USD.json",
     "currency": "USD"
