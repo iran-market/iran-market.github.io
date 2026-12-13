@@ -54540,8 +54540,8 @@
       "low": 43.57,
       "close": 43.78,
       "volume": null,
-      "ticks": 42,
-      "origin": "derived",
+      "ticks": 44,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/21"
     }
@@ -54553,7 +54553,7 @@
     "unit": "toman",
     "count": 4193,
     "next_cursor": null,
-    "published_at": "2026-12-12T17:00:01.667Z",
+    "published_at": "2026-12-13T13:00:01.989Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER.json",
     "currency": "USD"
