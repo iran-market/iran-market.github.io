@@ -67153,8 +67153,8 @@
       "low": 1.0781,
       "close": 1.0783,
       "volume": null,
-      "ticks": 21,
-      "origin": "derived",
+      "ticks": 23,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/21"
     }
@@ -67166,7 +67166,7 @@
     "unit": "toman",
     "count": 5166,
     "next_cursor": null,
-    "published_at": "2026-12-12T12:00:01.541Z",
+    "published_at": "2026-12-13T08:00:01.643Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_EUR_USD.json",
     "currency": "POINTS"
