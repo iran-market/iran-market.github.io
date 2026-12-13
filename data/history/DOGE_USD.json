@@ -61688,18 +61688,31 @@
     {
       "t": "2026-12-11T20:30:00.000Z",
       "t_tehran": "2026-12-12T00:00:00+03:30",
-      "open": 0.04684997,
-      "high": 0.0481266,
-      "low": 0.00003136,
-      "close": 0.04764892,
+      "open": 0.0469,
+      "high": 0.0481,
+      "low": 0,
+      "close": 0.0476,
       "volume": null,
-      "ticks": 711,
+      "ticks": 712,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/21"
+    },
+    {
+      "t": "2026-12-12T20:30:00.000Z",
+      "t_tehran": "2026-12-13T00:00:00+03:30",
+      "open": 0.04764509,
+      "high": 0.04909403,
+      "low": 0.00003139,
+      "close": 0.04811177,
+      "volume": null,
+      "ticks": 621,
       "origin": "derived",
       "quality": [
         "spike",
         "out_of_order"
       ],
-      "date_jalali": "1405/09/21"
+      "date_jalali": "1405/09/22"
     }
   ],
   "meta": {
@@ -61707,9 +61720,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4746,
+    "count": 4747,
     "next_cursor": null,
-    "published_at": "2026-12-12T20:30:01.656Z",
+    "published_at": "2026-12-13T16:30:01.648Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_USD.json",
     "currency": "USD"
