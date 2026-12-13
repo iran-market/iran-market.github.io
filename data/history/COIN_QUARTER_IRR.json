@@ -45408,10 +45408,23 @@
       "low": 72720000,
       "close": 72720000,
       "volume": null,
-      "ticks": 64,
-      "origin": "derived",
+      "ticks": 66,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/21"
+    },
+    {
+      "t": "2026-12-12T20:30:00.000Z",
+      "t_tehran": "2026-12-13T00:00:00+03:30",
+      "open": 72810000,
+      "high": 74480000,
+      "low": 72720000,
+      "close": 73390000,
+      "volume": null,
+      "ticks": 41,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/22"
     }
   ],
   "meta": {
@@ -45419,9 +45432,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3487,
+    "count": 3488,
     "next_cursor": null,
-    "published_at": "2026-12-12T18:00:01.570Z",
+    "published_at": "2026-12-13T14:00:01.692Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_IRR.json",
     "currency": "IRT"
