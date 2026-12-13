@@ -58495,10 +58495,8 @@
       "close": 907,
       "volume": null,
       "ticks": 605,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/20"
     },
     {
@@ -58509,8 +58507,8 @@
       "low": 906,
       "close": 909.5,
       "volume": null,
-      "ticks": 34,
-      "origin": "derived",
+      "ticks": 36,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/21"
     }
@@ -58522,7 +58520,7 @@
     "unit": "toman",
     "count": 4426,
     "next_cursor": null,
-    "published_at": "2026-12-12T17:30:01.671Z",
+    "published_at": "2026-12-13T13:30:02.023Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PALLADIUM.json",
     "currency": "USD"
