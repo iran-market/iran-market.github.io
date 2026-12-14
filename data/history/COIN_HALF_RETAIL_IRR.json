@@ -30878,15 +30878,30 @@
     {
       "t": "2026-12-12T20:30:00.000Z",
       "t_tehran": "2026-12-13T00:00:00+03:30",
-      "open": 136400000,
+      "open": 135560000,
       "high": 136890000,
-      "low": 135880000,
-      "close": 135880000,
+      "low": 135360000,
+      "close": 135560000,
       "volume": null,
-      "ticks": 15,
+      "ticks": 39,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/09/22"
+    },
+    {
+      "t": "2026-12-13T20:30:00.000Z",
+      "t_tehran": "2026-12-14T00:00:00+03:30",
+      "open": 135290000,
+      "high": 135320000,
+      "low": 134080000,
+      "close": 134870000,
+      "volume": null,
+      "ticks": 23,
       "origin": "derived",
       "quality": [],
-      "date_jalali": "1405/09/22"
+      "date_jalali": "1405/09/23"
     }
   ],
   "meta": {
@@ -30894,9 +30909,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2368,
+    "count": 2369,
     "next_cursor": null,
-    "published_at": "2026-12-13T14:30:01.754Z",
+    "published_at": "2026-12-14T10:30:01.698Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_RETAIL_IRR.json",
     "currency": "IRT"
