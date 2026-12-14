@@ -23,7 +23,7 @@
       "timestamp": "2026-12-13T16:29:57.000Z",
       "timestamp_tehran": "2026-12-13T19:59:57+03:30",
       "timestamp_jalali": "1405/09/22 19:59:57",
-      "checked_at": "2026-12-14T06:29:49.570Z",
+      "checked_at": "2026-12-14T06:59:59.660Z",
       "source": "tgju",
       "stale": false,
       "quality": []
@@ -51,7 +51,7 @@
       "timestamp": "2026-12-13T16:29:56.000Z",
       "timestamp_tehran": "2026-12-13T19:59:56+03:30",
       "timestamp_jalali": "1405/09/22 19:59:56",
-      "checked_at": "2026-12-14T06:29:49.570Z",
+      "checked_at": "2026-12-14T06:59:59.660Z",
       "source": "tgju",
       "stale": false,
       "quality": []
@@ -79,7 +79,7 @@
       "timestamp": "2026-12-13T16:29:47.000Z",
       "timestamp_tehran": "2026-12-13T19:59:47+03:30",
       "timestamp_jalali": "1405/09/22 19:59:47",
-      "checked_at": "2026-12-14T06:29:49.570Z",
+      "checked_at": "2026-12-14T06:59:59.660Z",
       "source": "tgju",
       "stale": false,
       "quality": []
@@ -107,7 +107,7 @@
       "timestamp": "2026-12-13T16:29:55.000Z",
       "timestamp_tehran": "2026-12-13T19:59:55+03:30",
       "timestamp_jalali": "1405/09/22 19:59:55",
-      "checked_at": "2026-12-14T06:29:49.570Z",
+      "checked_at": "2026-12-14T06:59:59.660Z",
       "source": "tgju",
       "stale": false,
       "quality": []
@@ -135,7 +135,7 @@
       "timestamp": "2026-12-13T16:29:57.000Z",
       "timestamp_tehran": "2026-12-13T19:59:57+03:30",
       "timestamp_jalali": "1405/09/22 19:59:57",
-      "checked_at": "2026-12-14T06:29:49.570Z",
+      "checked_at": "2026-12-14T06:59:59.660Z",
       "source": "tgju",
       "stale": false,
       "quality": []
@@ -154,16 +154,16 @@
       "ask": null,
       "open": null,
       "high": 297000,
-      "low": 293000,
-      "prev_close": 293000,
-      "change": 820,
-      "change_pct": 0.28,
+      "low": 293020,
+      "prev_close": 293594,
+      "change": 226,
+      "change_pct": 0.08,
       "volume": null,
       "market_status": null,
-      "timestamp": "2026-12-14T04:59:56.488Z",
-      "timestamp_tehran": "2026-12-14T08:29:56+03:30",
-      "timestamp_jalali": "1405/09/23 08:29:56",
-      "checked_at": "2026-12-14T06:29:12.762Z",
+      "timestamp": "2026-12-14T06:31:14.839Z",
+      "timestamp_tehran": "2026-12-14T10:01:14+03:30",
+      "timestamp_jalali": "1405/09/23 10:01:14",
+      "checked_at": "2026-12-14T06:59:59.937Z",
       "source": "nobitex",
       "stale": false,
       "quality": []
@@ -172,13 +172,13 @@
   "meta": {
     "count": 6,
     "unit": "toman",
-    "updated_at": "2026-12-14T04:59:56.488Z",
+    "updated_at": "2026-12-14T06:31:14.839Z",
     "stale": false,
     "sources": [
       "tgju",
       "nobitex"
     ],
-    "published_at": "2026-12-14T06:30:01.749Z",
+    "published_at": "2026-12-14T07:00:01.646Z",
     "update_frequency_minutes": 30,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json",
     "source": "TGJU, Nobitex"
