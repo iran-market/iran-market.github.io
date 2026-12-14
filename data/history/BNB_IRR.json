@@ -709,11 +709,11 @@
       "t": "2026-12-13T20:30:00.000Z",
       "t_tehran": "2026-12-14T00:00:00+03:30",
       "open": 132241347,
-      "high": 133219078,
-      "low": 132012012,
-      "close": 133165270,
+      "high": 133298105,
+      "low": 128206392,
+      "close": 128300000,
       "volume": null,
-      "ticks": 92,
+      "ticks": 647,
       "origin": "derived",
       "quality": [
         "timestamp_estimated"
@@ -728,7 +728,7 @@
     "unit": "toman",
     "count": 48,
     "next_cursor": null,
-    "published_at": "2026-12-14T00:30:01.792Z",
+    "published_at": "2026-12-14T20:30:01.770Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_IRR.json",
     "currency": "IRT"
