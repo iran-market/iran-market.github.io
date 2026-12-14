@@ -34840,16 +34840,15 @@
     {
       "t": "2026-12-12T20:30:00.000Z",
       "t_tehran": "2026-12-13T00:00:00+03:30",
-      "open": 0.00000327,
-      "high": 0.00000327,
-      "low": 1e-8,
-      "close": 0.00000327,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
       "volume": null,
       "ticks": 306,
-      "origin": "derived",
+      "origin": "source",
       "quality": [
-        "spike",
-        "out_of_order"
+        "non_positive"
       ],
       "date_jalali": "1405/09/22"
     },
@@ -34857,11 +34856,11 @@
       "t": "2026-12-13T20:30:00.000Z",
       "t_tehran": "2026-12-14T00:00:00+03:30",
       "open": 0.00000327,
-      "high": 0.00000328,
+      "high": 0.00000331,
       "low": 1e-8,
-      "close": 0.00000326,
+      "close": 0.0000032,
       "volume": null,
-      "ticks": 42,
+      "ticks": 281,
       "origin": "derived",
       "quality": [
         "spike"
@@ -34876,7 +34875,7 @@
     "unit": "toman",
     "count": 2327,
     "next_cursor": null,
-    "published_at": "2026-12-14T00:00:01.803Z",
+    "published_at": "2026-12-14T20:00:01.507Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SHIB_USD.json",
     "currency": "USD"
