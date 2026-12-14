@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T03:30:01.705Z",
+  "generated_at": "2026-12-14T04:00:01.489Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Nobitex, Alanchand, Wallex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -891,21 +891,21 @@
       "path": "history/BASE_US_STEEL_COIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json",
       "description": "Daily OHLC history for BASE_US_STEEL_COIL",
-      "records": 3528,
+      "records": 3529,
       "unit": "USD"
     },
     {
       "path": "history/DIFF_EUR_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_EUR_USD.json",
       "description": "Daily OHLC history for DIFF_EUR_USD",
-      "records": 5166,
+      "records": 5167,
       "unit": "POINTS"
     },
     {
       "path": "history/DIFF_GBP_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_GBP_USD.json",
       "description": "Daily OHLC history for DIFF_GBP_USD",
-      "records": 5105,
+      "records": 5106,
       "unit": "POINTS"
     },
     {
