@@ -26542,12 +26542,12 @@
     {
       "t": "2026-12-12T20:30:00.000Z",
       "t_tehran": "2026-12-13T00:00:00+03:30",
-      "open": 9098000,
+      "open": 7578000,
       "high": 10141000,
-      "low": 8088000,
-      "close": 8315000,
+      "low": 7578000,
+      "close": 7578000,
       "volume": null,
-      "ticks": 945,
+      "ticks": 1123,
       "origin": "derived",
       "quality": [
         "spike",
@@ -26555,6 +26555,21 @@
         "ohlc_inconsistent"
       ],
       "date_jalali": "1405/09/22"
+    },
+    {
+      "t": "2026-12-13T20:30:00.000Z",
+      "t_tehran": "2026-12-14T00:00:00+03:30",
+      "open": 8213000,
+      "high": 10659000,
+      "low": 8164000,
+      "close": 10034000,
+      "volume": null,
+      "ticks": 461,
+      "origin": "derived",
+      "quality": [
+        "ohlc_inconsistent"
+      ],
+      "date_jalali": "1405/09/23"
     }
   ],
   "meta": {
@@ -26562,9 +26577,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2028,
+    "count": 2029,
     "next_cursor": null,
-    "published_at": "2026-12-13T15:00:01.627Z",
+    "published_at": "2026-12-14T11:00:01.629Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_BUBBLE_IRR.json",
     "currency": "IRT"
