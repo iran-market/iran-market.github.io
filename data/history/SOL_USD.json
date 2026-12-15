@@ -31720,10 +31720,8 @@
       "close": 57.99,
       "volume": null,
       "ticks": 524,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/22"
     },
     {
@@ -31731,13 +31729,28 @@
       "t_tehran": "2026-12-14T00:00:00+03:30",
       "open": 57.97,
       "high": 58.22,
-      "low": 56.97,
-      "close": 57.23,
+      "low": 56.6,
+      "close": 56.6,
       "volume": null,
-      "ticks": 356,
-      "origin": "derived",
+      "ticks": 533,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/23"
+    },
+    {
+      "t": "2026-12-14T20:30:00.000Z",
+      "t_tehran": "2026-12-15T00:00:00+03:30",
+      "open": 56.55,
+      "high": 56.62,
+      "low": 54.82,
+      "close": 55.72,
+      "volume": null,
+      "ticks": 292,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/09/24"
     }
   ],
   "meta": {
@@ -31745,9 +31758,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2439,
+    "count": 2440,
     "next_cursor": null,
-    "published_at": "2026-12-14T13:00:01.665Z",
+    "published_at": "2026-12-15T09:30:01.659Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_USD.json",
     "currency": "USD"
