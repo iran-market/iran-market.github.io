@@ -72,6 +72,12 @@ https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/po
       <td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest.json">Raw GitHub</a></td>
     </tr>
     <tr>
+      <td><code>binance.json</code></td>
+      <td>قیمت دلاری خود صرافی بایننس برای رمزارزها، با نمادهای <code>BINANCE_*</code> مثل <code>BINANCE_BTC_USD</code>؛ همین ردیف‌ها در <code>latest.json</code> هم هستند</td>
+      <td>هر ۳۰ دقیقه</td>
+      <td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/binance.json">Raw GitHub</a></td>
+    </tr>
+    <tr>
       <td><code>symbols.json</code></td>
       <td>مرجع شناسه‌ها، نام معتبر، دسته، واحد، وضعیت قیمت فعلی و مسیر تاریخچه</td>
       <td>هر ۳۰ دقیقه</td>
@@ -294,7 +300,7 @@ console.log(history.meta.currency, history.data.at(-1));
       <li><code>bonbast</code>: پشتیبان ارز، طلا و سکه.</li>
       <li><code>alanchand</code>: پشتیبان ارز، طلا، سکه و رمزارز.</li>
       <li><code>talair</code> (tala.ir): پشتیبان طلا و سکه.</li>
-      <li><code>binance</code>: پشتیبان قیمت دلاری رمزارزها.</li>
+      <li><code>binance</code>: پشتیبان قیمت دلاری رمزارزها. قیمت خود بایننس هم جدا، با نمادهای <code>BINANCE_*</code>، منتشر می‌شود.</li>
       <li><code>iranmarket</code>: نرخ ریالی خود Iran Market برای رمزارزها. از قیمت دلاری <code>binance</code>، نرخ ریالی تتر و اختلاف قیمت معمول هر رمزارز در بازار ایران محاسبه می‌شود و فقط وقتی منتشر می‌شود که هیچ منبع دیگری برای آن رمزارز قیمت تازه نداشته باشد.</li>
     </ul>
   </li>
