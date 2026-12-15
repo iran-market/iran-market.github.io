@@ -24686,12 +24686,14 @@
       "t_tehran": "2021-01-05T00:00:00+03:30",
       "open": 1069,
       "high": 1080,
-      "low": 0.0001,
+      "low": 1069,
       "close": 1076,
       "volume": null,
       "ticks": null,
       "origin": "source",
-      "quality": [],
+      "quality": [
+        "ohlc_repaired"
+      ],
       "date_jalali": "1399/10/16"
     },
     {
@@ -24777,12 +24779,14 @@
       "t_tehran": "2021-01-13T00:00:00+03:30",
       "open": 1055,
       "high": 1060,
-      "low": 0.0001,
+      "low": 965,
       "close": 965,
       "volume": null,
       "ticks": null,
       "origin": "source",
-      "quality": [],
+      "quality": [
+        "ohlc_repaired"
+      ],
       "date_jalali": "1399/10/24"
     },
     {
@@ -45951,16 +45955,14 @@
     {
       "t": "2026-12-13T20:30:00.000Z",
       "t_tehran": "2026-12-14T00:00:00+03:30",
-      "open": 1480,
+      "open": 1470.09,
       "high": 1482,
       "low": 1469,
       "close": 1480,
       "volume": null,
       "ticks": 33,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/23"
     },
     {
@@ -45971,9 +45973,11 @@
       "low": 1469.92,
       "close": 1484,
       "volume": null,
-      "ticks": 5,
+      "ticks": 63,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/09/24"
     }
   ],
@@ -45984,7 +45988,7 @@
     "unit": "toman",
     "count": 3530,
     "next_cursor": null,
-    "published_at": "2026-12-15T00:00:01.685Z",
+    "published_at": "2026-12-15T20:00:01.746Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json",
     "currency": "USD"
