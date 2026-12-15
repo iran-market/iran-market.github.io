@@ -46,7 +46,7 @@
       "t_tehran": "2011-01-06T00:00:00+03:30",
       "open": 13.93,
       "high": 13.93,
-      "low": 0,
+      "low": 13.655,
       "close": 13.655,
       "volume": null,
       "ticks": null,
@@ -136,7 +136,7 @@
       "t_tehran": "2011-01-14T00:00:00+03:30",
       "open": 13.685,
       "high": 13.695,
-      "low": 0,
+      "low": 13.685,
       "close": 13.695,
       "volume": null,
       "ticks": null,
@@ -3430,12 +3430,14 @@
       "t_tehran": "2012-01-11T00:00:00+03:30",
       "open": 14.5,
       "high": 14.58,
-      "low": 0,
+      "low": 14.5,
       "close": 14.58,
       "volume": null,
       "ticks": null,
       "origin": "source",
-      "quality": [],
+      "quality": [
+        "ohlc_repaired"
+      ],
       "date_jalali": "1390/10/21"
     },
     {
@@ -52742,7 +52744,7 @@
     "unit": "toman",
     "count": 4006,
     "next_cursor": null,
-    "published_at": "2026-12-14T17:30:01.737Z",
+    "published_at": "2026-12-15T13:30:01.539Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ROUGH_RICE.json",
     "currency": "USD"
