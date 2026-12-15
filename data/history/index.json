@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-15T04:30:01.817Z",
+    "published_at": "2026-12-15T05:00:01.580Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -382,7 +382,7 @@
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
       "to": "2026-12-13T20:30:00.000Z",
-      "history_published_at": "2026-12-14T09:00:01.807Z"
+      "history_published_at": "2026-12-15T05:00:01.580Z"
     },
     {
       "symbol": "XAU_USD",
@@ -391,11 +391,11 @@
       "category": "precious_metal",
       "file": "history/XAU_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XAU_USD.json",
-      "records": 4188,
+      "records": 4189,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-13T20:30:00.000Z",
-      "history_published_at": "2026-12-14T09:00:01.807Z"
+      "to": "2026-12-14T20:30:00.000Z",
+      "history_published_at": "2026-12-15T05:00:01.580Z"
     },
     {
       "symbol": "SILVER",
@@ -404,11 +404,11 @@
       "category": "precious_metal",
       "file": "history/SILVER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER.json",
-      "records": 4194,
+      "records": 4195,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-13T20:30:00.000Z",
-      "history_published_at": "2026-12-14T09:00:01.807Z"
+      "to": "2026-12-14T20:30:00.000Z",
+      "history_published_at": "2026-12-15T05:00:01.580Z"
     },
     {
       "symbol": "SILVER_999_IRR",
@@ -417,11 +417,11 @@
       "category": "precious_metal",
       "file": "history/SILVER_999_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER_999_IRR.json",
-      "records": 1745,
+      "records": 1743,
       "currency": "IRT",
       "from": "2020-10-30T20:30:00.000Z",
       "to": "2026-12-12T20:30:00.000Z",
-      "history_published_at": "2026-12-14T09:00:01.807Z"
+      "history_published_at": "2026-12-15T05:00:01.580Z"
     },
     {
       "symbol": "PLATINUM",
