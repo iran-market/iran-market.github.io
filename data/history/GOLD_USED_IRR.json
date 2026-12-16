@@ -29445,17 +29445,30 @@
     {
       "t": "2026-12-13T20:30:00.000Z",
       "t_tehran": "2026-12-14T00:00:00+03:30",
-      "open": 24296297,
-      "high": 24908094,
-      "low": 24284225,
+      "open": 25229710,
+      "high": 25229710,
+      "low": 24283997,
       "close": 24296297,
       "volume": null,
       "ticks": 1154,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/23"
+    },
+    {
+      "t": "2026-12-14T20:30:00.000Z",
+      "t_tehran": "2026-12-15T00:00:00+03:30",
+      "open": 24469404,
+      "high": 24758448,
+      "low": 24257348,
+      "close": 24469404,
+      "volume": null,
+      "ticks": 1189,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/09/23"
+      "date_jalali": "1405/09/24"
     }
   ],
   "meta": {
@@ -29463,9 +29476,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2261,
+    "count": 2262,
     "next_cursor": null,
-    "published_at": "2026-12-15T04:00:01.765Z",
+    "published_at": "2026-12-16T00:00:01.803Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_USED_IRR.json",
     "currency": "IRT"
