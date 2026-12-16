@@ -61064,17 +61064,32 @@
     {
       "t": "2026-12-14T20:30:00.000Z",
       "t_tehran": "2026-12-15T00:00:00+03:30",
-      "open": 0.6456,
+      "open": 0.644,
       "high": 0.6461,
       "low": 0.6434,
-      "close": 0.6441,
+      "close": 0.644,
       "volume": null,
-      "ticks": 514,
+      "ticks": 519,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/09/24"
+    },
+    {
+      "t": "2026-12-15T20:30:00.000Z",
+      "t_tehran": "2026-12-16T00:00:00+03:30",
+      "open": 0.6439,
+      "high": 0.6439,
+      "low": 0.6378,
+      "close": 0.6378,
+      "volume": null,
+      "ticks": 407,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/09/25"
     }
   ],
   "meta": {
@@ -61082,9 +61097,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4698,
+    "count": 4699,
     "next_cursor": null,
-    "published_at": "2026-12-15T20:30:01.615Z",
+    "published_at": "2026-12-16T16:30:01.835Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_AUD_USD.json",
     "currency": "POINTS"
