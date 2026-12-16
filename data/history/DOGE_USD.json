@@ -61987,12 +61987,12 @@
     {
       "t": "2026-12-14T20:30:00.000Z",
       "t_tehran": "2026-12-15T00:00:00+03:30",
-      "open": 0.04671622,
+      "open": 0.04499987,
       "high": 0.04671622,
-      "low": 0.04456994,
-      "close": 0.04456994,
+      "low": 0.04499987,
+      "close": 0.04499987,
       "volume": null,
-      "ticks": 352,
+      "ticks": 817,
       "origin": "derived",
       "quality": [
         "spike",
@@ -62000,6 +62000,23 @@
         "ohlc_repaired"
       ],
       "date_jalali": "1405/09/24"
+    },
+    {
+      "t": "2026-12-15T20:30:00.000Z",
+      "t_tehran": "2026-12-16T00:00:00+03:30",
+      "open": 0.04499987,
+      "high": 0.04522994,
+      "low": 0.04485266,
+      "close": 0.04485266,
+      "volume": null,
+      "ticks": 291,
+      "origin": "derived",
+      "quality": [
+        "spike",
+        "out_of_order",
+        "ohlc_repaired"
+      ],
+      "date_jalali": "1405/09/25"
     }
   ],
   "meta": {
@@ -62007,9 +62024,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4749,
+    "count": 4750,
     "next_cursor": null,
-    "published_at": "2026-12-15T09:00:01.766Z",
+    "published_at": "2026-12-16T05:00:01.781Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_USD.json",
     "currency": "USD"

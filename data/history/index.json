@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-16T04:30:01.673Z",
+    "published_at": "2026-12-16T05:00:01.781Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -746,7 +746,7 @@
       "currency": "IRT",
       "from": "2020-09-15T19:30:00.000Z",
       "to": "2026-12-14T20:30:00.000Z",
-      "history_published_at": "2026-12-15T09:00:01.766Z"
+      "history_published_at": "2026-12-16T05:00:01.781Z"
     },
     {
       "symbol": "BTC_USD",
@@ -755,11 +755,11 @@
       "category": "crypto",
       "file": "history/BTC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_USD.json",
-      "records": 5828,
+      "records": 5829,
       "currency": "USD",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-12-14T20:30:00.000Z",
-      "history_published_at": "2026-12-15T09:00:01.766Z"
+      "to": "2026-12-15T20:30:00.000Z",
+      "history_published_at": "2026-12-16T05:00:01.781Z"
     },
     {
       "symbol": "ETH_USD",
@@ -768,11 +768,11 @@
       "category": "crypto",
       "file": "history/ETH_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
-      "records": 4148,
+      "records": 4149,
       "currency": "USD",
       "from": "2015-08-06T19:30:00.000Z",
-      "to": "2026-12-14T20:30:00.000Z",
-      "history_published_at": "2026-12-15T09:00:01.766Z"
+      "to": "2026-12-15T20:30:00.000Z",
+      "history_published_at": "2026-12-16T05:00:01.781Z"
     },
     {
       "symbol": "DOGE_USD",
@@ -781,11 +781,11 @@
       "category": "crypto",
       "file": "history/DOGE_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_USD.json",
-      "records": 4749,
+      "records": 4750,
       "currency": "USD",
       "from": "2013-12-14T20:30:00.000Z",
-      "to": "2026-12-14T20:30:00.000Z",
-      "history_published_at": "2026-12-15T09:00:01.766Z"
+      "to": "2026-12-15T20:30:00.000Z",
+      "history_published_at": "2026-12-16T05:00:01.781Z"
     },
     {
       "symbol": "SOL_USD",
