@@ -58528,16 +58528,14 @@
     {
       "t": "2026-12-14T20:30:00.000Z",
       "t_tehran": "2026-12-15T00:00:00+03:30",
-      "open": 895,
+      "open": 879,
       "high": 904.5,
       "low": 875,
       "close": 895,
       "volume": null,
       "ticks": 574,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/24"
     },
     {
@@ -58545,15 +58543,26 @@
       "t_tehran": "2026-12-16T00:00:00+03:30",
       "open": 893.5,
       "high": 897.5,
-      "low": 883.5,
-      "close": 883.5,
+      "low": 860.5,
+      "close": 874.5,
       "volume": null,
-      "ticks": 95,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 476,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/25"
+    },
+    {
+      "t": "2026-12-16T20:30:00.000Z",
+      "t_tehran": "2026-12-17T00:00:00+03:30",
+      "open": 875,
+      "high": 877,
+      "low": 874,
+      "close": 877,
+      "volume": null,
+      "ticks": 13,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/26"
     }
   ],
   "meta": {
@@ -58561,9 +58570,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4429,
+    "count": 4430,
     "next_cursor": null,
-    "published_at": "2026-12-16T01:30:01.802Z",
+    "published_at": "2026-12-16T21:30:01.766Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PALLADIUM.json",
     "currency": "USD"
