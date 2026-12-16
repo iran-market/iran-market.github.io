@@ -58685,17 +58685,32 @@
     {
       "t": "2026-12-14T20:30:00.000Z",
       "t_tehran": "2026-12-15T00:00:00+03:30",
-      "open": 0.12049418,
+      "open": 0.11903538,
       "high": 0.12049418,
       "low": 0.1175898,
-      "close": 0.11865753,
+      "close": 0.11903538,
       "volume": null,
-      "ticks": 507,
+      "ticks": 692,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/09/24"
+    },
+    {
+      "t": "2026-12-15T20:30:00.000Z",
+      "t_tehran": "2026-12-16T00:00:00+03:30",
+      "open": 0.11901604,
+      "high": 0.11950921,
+      "low": 0.1153496,
+      "close": 0.11554335,
+      "volume": null,
+      "ticks": 414,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/09/25"
     }
   ],
   "meta": {
@@ -58703,9 +58718,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4515,
+    "count": 4516,
     "next_cursor": null,
-    "published_at": "2026-12-15T15:30:01.674Z",
+    "published_at": "2026-12-16T11:30:01.802Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XLM_USD.json",
     "currency": "USD"
