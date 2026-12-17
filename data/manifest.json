@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:00:01.658Z",
+  "generated_at": "2026-12-17T07:30:01.639Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Binance, Nobitex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -527,28 +527,28 @@
       "path": "history/XLM_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XLM_USD.json",
       "description": "Daily OHLC history for XLM_USD",
-      "records": 4516,
+      "records": 4517,
       "unit": "USD"
     },
     {
       "path": "history/USDT_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDT_USD.json",
       "description": "Daily OHLC history for USDT_USD",
-      "records": 4295,
+      "records": 4296,
       "unit": "USD"
     },
     {
       "path": "history/ETC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETC_USD.json",
       "description": "Daily OHLC history for ETC_USD",
-      "records": 3797,
+      "records": 3798,
       "unit": "USD"
     },
     {
       "path": "history/BCH_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BCH_USD.json",
       "description": "Daily OHLC history for BCH_USD",
-      "records": 3433,
+      "records": 3434,
       "unit": "USD"
     },
     {
