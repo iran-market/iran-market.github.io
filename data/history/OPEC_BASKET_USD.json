@@ -34297,10 +34297,8 @@
       "close": 81.15,
       "volume": null,
       "ticks": 2,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/24"
     }
   ],
@@ -34311,7 +34309,7 @@
     "unit": "toman",
     "count": 2632,
     "next_cursor": null,
-    "published_at": "2026-12-16T07:30:01.720Z",
+    "published_at": "2026-12-17T03:30:01.694Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OPEC_BASKET_USD.json",
     "currency": "USD"

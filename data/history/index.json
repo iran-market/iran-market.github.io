@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-17T03:00:01.924Z",
+    "published_at": "2026-12-17T03:30:01.694Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -1175,7 +1175,7 @@
       "currency": "USD",
       "from": "2011-01-01T20:30:00.000Z",
       "to": "2026-12-14T20:30:00.000Z",
-      "history_published_at": "2026-12-16T07:30:01.720Z"
+      "history_published_at": "2026-12-17T03:30:01.694Z"
     },
     {
       "symbol": "ENERGY_NATURAL_GAS",
@@ -1184,11 +1184,11 @@
       "category": "energy",
       "file": "history/ENERGY_NATURAL_GAS.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_NATURAL_GAS.json",
-      "records": 4197,
+      "records": 4198,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-15T20:30:00.000Z",
-      "history_published_at": "2026-12-16T07:30:01.720Z"
+      "to": "2026-12-16T20:30:00.000Z",
+      "history_published_at": "2026-12-17T03:30:01.694Z"
     },
     {
       "symbol": "OPEC_BASKET_USD",
@@ -1201,7 +1201,7 @@
       "currency": "USD",
       "from": "2015-03-06T20:30:00.000Z",
       "to": "2026-12-14T20:30:00.000Z",
-      "history_published_at": "2026-12-16T07:30:01.720Z"
+      "history_published_at": "2026-12-17T03:30:01.694Z"
     },
     {
       "symbol": "ENERGY_GASOLINE_RBOB",
@@ -1210,11 +1210,11 @@
       "category": "energy",
       "file": "history/ENERGY_GASOLINE_RBOB.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_GASOLINE_RBOB.json",
-      "records": 4147,
+      "records": 4148,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-15T20:30:00.000Z",
-      "history_published_at": "2026-12-16T07:30:01.720Z"
+      "to": "2026-12-16T20:30:00.000Z",
+      "history_published_at": "2026-12-17T03:30:01.694Z"
     },
     {
       "symbol": "COMMODITY_LONDON_COFFEE",
