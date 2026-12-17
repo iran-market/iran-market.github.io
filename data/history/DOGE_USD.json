@@ -61972,10 +61972,10 @@
     {
       "t": "2026-12-13T20:30:00.000Z",
       "t_tehran": "2026-12-14T00:00:00+03:30",
-      "open": 0.04817026,
-      "high": 0.04845011,
-      "low": 0.04671622,
-      "close": 0.04671622,
+      "open": 0.0482,
+      "high": 0.0485,
+      "low": 0.0467,
+      "close": 0.0467,
       "volume": null,
       "ticks": 718,
       "origin": "source",
@@ -61987,16 +61987,14 @@
     {
       "t": "2026-12-14T20:30:00.000Z",
       "t_tehran": "2026-12-15T00:00:00+03:30",
-      "open": 0.04499987,
-      "high": 0.04671622,
+      "open": 0.04667454,
+      "high": 0.04668007,
       "low": 0.04499987,
       "close": 0.04499987,
       "volume": null,
       "ticks": 817,
-      "origin": "derived",
+      "origin": "source",
       "quality": [
-        "spike",
-        "out_of_order",
         "ohlc_repaired"
       ],
       "date_jalali": "1405/09/24"
@@ -62004,19 +62002,34 @@
     {
       "t": "2026-12-15T20:30:00.000Z",
       "t_tehran": "2026-12-16T00:00:00+03:30",
-      "open": 0.04499987,
+      "open": 0.04507377,
       "high": 0.04522994,
-      "low": 0.04485266,
-      "close": 0.04485266,
+      "low": 0.04356529,
+      "close": 0.04356529,
       "volume": null,
-      "ticks": 291,
+      "ticks": 760,
+      "origin": "source",
+      "quality": [
+        "ohlc_repaired"
+      ],
+      "date_jalali": "1405/09/25"
+    },
+    {
+      "t": "2026-12-16T20:30:00.000Z",
+      "t_tehran": "2026-12-17T00:00:00+03:30",
+      "open": 0.04363062,
+      "high": 0.04430489,
+      "low": 0.04363062,
+      "close": 0.0442593,
+      "volume": null,
+      "ticks": 133,
       "origin": "derived",
       "quality": [
         "spike",
         "out_of_order",
         "ohlc_repaired"
       ],
-      "date_jalali": "1405/09/25"
+      "date_jalali": "1405/09/26"
     }
   ],
   "meta": {
@@ -62024,9 +62037,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4750,
+    "count": 4751,
     "next_cursor": null,
-    "published_at": "2026-12-16T05:00:01.781Z",
+    "published_at": "2026-12-17T01:00:01.727Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_USD.json",
     "currency": "USD"

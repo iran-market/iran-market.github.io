@@ -75754,32 +75754,43 @@
     {
       "t": "2026-12-14T20:30:00.000Z",
       "t_tehran": "2026-12-15T00:00:00+03:30",
-      "open": 45421.8,
+      "open": 46572.56,
       "high": 46610.97,
       "low": 43696.33,
       "close": 45421.8,
       "volume": null,
       "ticks": 695,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/24"
     },
     {
       "t": "2026-12-15T20:30:00.000Z",
       "t_tehran": "2026-12-16T00:00:00+03:30",
-      "open": 45491.17,
+      "open": 45461.7,
       "high": 45519.36,
-      "low": 44196.53,
-      "close": 45013.7,
+      "low": 42567.46,
+      "close": 43767.23,
       "volume": null,
-      "ticks": 260,
+      "ticks": 637,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/25"
+    },
+    {
+      "t": "2026-12-16T20:30:00.000Z",
+      "t_tehran": "2026-12-17T00:00:00+03:30",
+      "open": 43876.13,
+      "high": 44524.68,
+      "low": 43778.68,
+      "close": 44381.65,
+      "volume": null,
+      "ticks": 115,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/09/25"
+      "date_jalali": "1405/09/26"
     }
   ],
   "meta": {
@@ -75787,9 +75798,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 5829,
+    "count": 5830,
     "next_cursor": null,
-    "published_at": "2026-12-16T05:00:01.781Z",
+    "published_at": "2026-12-17T01:00:01.727Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_USD.json",
     "currency": "USD"
