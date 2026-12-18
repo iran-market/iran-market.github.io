@@ -30935,8 +30935,8 @@
       "low": 132430000,
       "close": 133380000,
       "volume": null,
-      "ticks": 17,
-      "origin": "derived",
+      "ticks": 19,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/26"
     }
@@ -30948,7 +30948,7 @@
     "unit": "toman",
     "count": 2372,
     "next_cursor": null,
-    "published_at": "2026-12-17T18:30:01.639Z",
+    "published_at": "2026-12-18T14:30:02.028Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_RETAIL_IRR.json",
     "currency": "IRT"
