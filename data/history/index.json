@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-18T13:00:01.483Z",
+    "published_at": "2026-12-18T13:30:01.670Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -430,11 +430,11 @@
       "category": "precious_metal",
       "file": "history/PLATINUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PLATINUM.json",
-      "records": 4697,
+      "records": 4698,
       "currency": "USD",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-16T20:30:00.000Z",
-      "history_published_at": "2026-12-17T17:30:01.646Z"
+      "to": "2026-12-17T20:30:00.000Z",
+      "history_published_at": "2026-12-18T13:30:01.670Z"
     },
     {
       "symbol": "PALLADIUM",
@@ -443,11 +443,11 @@
       "category": "precious_metal",
       "file": "history/PALLADIUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PALLADIUM.json",
-      "records": 4430,
+      "records": 4431,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-16T20:30:00.000Z",
-      "history_published_at": "2026-12-17T17:30:01.646Z"
+      "to": "2026-12-17T20:30:00.000Z",
+      "history_published_at": "2026-12-18T13:30:01.670Z"
     },
     {
       "symbol": "COIN_EMAMI_IRR",
@@ -460,7 +460,7 @@
       "currency": "IRT",
       "from": "2010-12-31T20:30:00.000Z",
       "to": "2026-12-16T20:30:00.000Z",
-      "history_published_at": "2026-12-17T17:30:01.646Z"
+      "history_published_at": "2026-12-18T13:30:01.670Z"
     },
     {
       "symbol": "COIN_BAHAR_IRR",
@@ -473,7 +473,7 @@
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
       "to": "2026-12-16T20:30:00.000Z",
-      "history_published_at": "2026-12-17T17:30:01.646Z"
+      "history_published_at": "2026-12-18T13:30:01.670Z"
     },
     {
       "symbol": "COIN_HALF_IRR",
