@@ -42242,11 +42242,11 @@
       "t_tehran": "2026-12-17T00:00:00+03:30",
       "open": 28630,
       "high": 28840,
-      "low": 28630,
+      "low": 28600,
       "close": 28780,
       "volume": null,
-      "ticks": 304,
-      "origin": "derived",
+      "ticks": 306,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/26"
     }
@@ -42258,7 +42258,7 @@
     "unit": "toman",
     "count": 3244,
     "next_cursor": null,
-    "published_at": "2026-12-17T16:00:01.803Z",
+    "published_at": "2026-12-18T12:00:01.735Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/NOK_IRR_FREE.json",
     "currency": "IRT"
