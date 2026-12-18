@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T03:30:01.732Z",
+  "generated_at": "2026-12-18T04:00:01.773Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Binance, Nobitex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -555,7 +555,7 @@
       "path": "history/LINK_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LINK_USD.json",
       "description": "Daily OHLC history for LINK_USD",
-      "records": 3374,
+      "records": 3375,
       "unit": "USD"
     },
     {
@@ -569,14 +569,14 @@
       "path": "history/SHIB_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SHIB_USD.json",
       "description": "Daily OHLC history for SHIB_USD",
-      "records": 2330,
+      "records": 2331,
       "unit": "USD"
     },
     {
       "path": "history/DOT_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOT_USD.json",
       "description": "Daily OHLC history for DOT_USD",
-      "records": 2310,
+      "records": 2311,
       "unit": "USD"
     },
     {
