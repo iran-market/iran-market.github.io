@@ -64743,16 +64743,14 @@
     {
       "t": "2026-12-16T20:30:00.000Z",
       "t_tehran": "2026-12-17T00:00:00+03:30",
-      "open": 41.05,
+      "open": 41.06,
       "high": 41.95,
       "low": 39.87,
       "close": 41.87,
       "volume": null,
       "ticks": 548,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/26"
     },
     {
@@ -64760,10 +64758,10 @@
       "t_tehran": "2026-12-18T00:00:00+03:30",
       "open": 41.82,
       "high": 41.97,
-      "low": 41.66,
-      "close": 41.89,
+      "low": 40.19,
+      "close": 41.04,
       "volume": null,
-      "ticks": 41,
+      "ticks": 595,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -64778,7 +64776,7 @@
     "unit": "toman",
     "count": 4982,
     "next_cursor": null,
-    "published_at": "2026-12-17T22:00:01.841Z",
+    "published_at": "2026-12-18T18:00:01.564Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LTC_USD.json",
     "currency": "USD"
