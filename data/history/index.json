@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-18T05:30:01.691Z",
+    "published_at": "2026-12-18T06:00:01.704Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -1106,11 +1106,11 @@
       "category": "crypto",
       "file": "history/DOT_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOT_IRR.json",
-      "records": 1787,
+      "records": 1788,
       "currency": "IRT",
       "from": "2021-09-22T20:30:00.000Z",
-      "to": "2026-12-16T20:30:00.000Z",
-      "history_published_at": "2026-12-17T10:00:01.724Z"
+      "to": "2026-12-17T20:30:00.000Z",
+      "history_published_at": "2026-12-18T06:00:01.704Z"
     },
     {
       "symbol": "AVAX_IRR",
@@ -1119,11 +1119,11 @@
       "category": "crypto",
       "file": "history/AVAX_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_IRR.json",
-      "records": 2048,
+      "records": 2049,
       "currency": "IRT",
       "from": "2020-12-22T20:30:00.000Z",
-      "to": "2026-12-16T20:30:00.000Z",
-      "history_published_at": "2026-12-17T10:00:01.724Z"
+      "to": "2026-12-17T20:30:00.000Z",
+      "history_published_at": "2026-12-18T06:00:01.704Z"
     },
     {
       "symbol": "LINK_IRR",
@@ -1132,11 +1132,11 @@
       "category": "crypto",
       "file": "history/LINK_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LINK_IRR.json",
-      "records": 2090,
+      "records": 2091,
       "currency": "IRT",
       "from": "2020-11-11T20:30:00.000Z",
-      "to": "2026-12-16T20:30:00.000Z",
-      "history_published_at": "2026-12-17T10:00:01.724Z"
+      "to": "2026-12-17T20:30:00.000Z",
+      "history_published_at": "2026-12-18T06:00:01.704Z"
     },
     {
       "symbol": "USDC_IRR",
@@ -1149,7 +1149,7 @@
       "currency": "IRT",
       "from": "2020-11-11T20:30:00.000Z",
       "to": "2026-12-16T20:30:00.000Z",
-      "history_published_at": "2026-12-17T10:00:01.724Z"
+      "history_published_at": "2026-12-18T06:00:01.704Z"
     },
     {
       "symbol": "BRENT_USD",
