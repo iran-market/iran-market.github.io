@@ -43147,11 +43147,11 @@
       "t_tehran": "2026-12-17T00:00:00+03:30",
       "open": 3474,
       "high": 3509,
-      "low": 3469,
+      "low": 3468,
       "close": 3499,
       "volume": null,
-      "ticks": 443,
-      "origin": "derived",
+      "ticks": 445,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/26"
     }
@@ -43163,7 +43163,7 @@
     "unit": "toman",
     "count": 3315,
     "next_cursor": null,
-    "published_at": "2026-12-17T15:00:01.688Z",
+    "published_at": "2026-12-18T11:00:01.843Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/RUB_IRR_FREE.json",
     "currency": "IRT"
