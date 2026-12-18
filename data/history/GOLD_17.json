@@ -33135,13 +33135,13 @@
     {
       "t": "2026-12-16T20:30:00.000Z",
       "t_tehran": "2026-12-17T00:00:00+03:30",
-      "open": 111410700,
-      "high": 111993100,
+      "open": 111367000,
+      "high": 112006600,
       "low": 110954700,
       "close": 111472200,
       "volume": null,
-      "ticks": 826,
-      "origin": "derived",
+      "ticks": 828,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/26"
     }
@@ -33153,7 +33153,7 @@
     "unit": "toman",
     "count": 2545,
     "next_cursor": null,
-    "published_at": "2026-12-17T20:00:01.699Z",
+    "published_at": "2026-12-18T16:00:01.583Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17.json",
     "currency": "IRT"
