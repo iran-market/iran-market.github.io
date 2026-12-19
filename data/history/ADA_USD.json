@@ -43735,17 +43735,30 @@
     {
       "t": "2026-12-17T20:30:00.000Z",
       "t_tehran": "2026-12-18T00:00:00+03:30",
-      "open": 0.13016661,
-      "high": 0.13056385,
-      "low": 0.12516317,
-      "close": 0.12877014,
+      "open": 0.1302,
+      "high": 0.1306,
+      "low": 0.1252,
+      "close": 0.1299,
       "volume": null,
-      "ticks": 650,
+      "ticks": 718,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/27"
+    },
+    {
+      "t": "2026-12-18T20:30:00.000Z",
+      "t_tehran": "2026-12-19T00:00:00+03:30",
+      "open": 0.12996937,
+      "high": 0.13602443,
+      "low": 0.12972234,
+      "close": 0.13419739,
+      "volume": null,
+      "ticks": 539,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/09/27"
+      "date_jalali": "1405/09/28"
     }
   ],
   "meta": {
@@ -43753,9 +43766,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3365,
+    "count": 3366,
     "next_cursor": null,
-    "published_at": "2026-12-18T17:30:01.737Z",
+    "published_at": "2026-12-19T13:30:01.630Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ADA_USD.json",
     "currency": "USD"
