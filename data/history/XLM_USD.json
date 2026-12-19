@@ -58740,13 +58740,15 @@
       "t": "2026-12-18T20:30:00.000Z",
       "t_tehran": "2026-12-19T00:00:00+03:30",
       "open": 0.11717643,
-      "high": 0.11839044,
+      "high": 0.12203705,
       "low": 0.11630781,
-      "close": 0.11768999,
+      "close": 0.11896834,
       "volume": null,
-      "ticks": 81,
+      "ticks": 696,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/09/28"
     }
   ],
@@ -58757,7 +58759,7 @@
     "unit": "toman",
     "count": 4519,
     "next_cursor": null,
-    "published_at": "2026-12-18T23:30:01.710Z",
+    "published_at": "2026-12-19T19:30:01.686Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XLM_USD.json",
     "currency": "USD"
