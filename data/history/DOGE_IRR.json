@@ -28406,16 +28406,14 @@
     {
       "t": "2026-12-16T20:30:00.000Z",
       "t_tehran": "2026-12-17T00:00:00+03:30",
-      "open": 12950,
+      "open": 12960,
       "high": 14050,
-      "low": 12950,
+      "low": 12960,
       "close": 13910,
       "volume": null,
       "ticks": 528,
-      "origin": "derived",
+      "origin": "source",
       "quality": [
-        "spike",
-        "out_of_order",
         "ohlc_repaired"
       ],
       "date_jalali": "1405/09/26"
@@ -28423,19 +28421,33 @@
     {
       "t": "2026-12-17T20:30:00.000Z",
       "t_tehran": "2026-12-18T00:00:00+03:30",
-      "open": 13910,
+      "open": 13880,
       "high": 13930,
-      "low": 13380,
-      "close": 13380,
+      "low": 13850,
+      "close": 13850,
       "volume": null,
-      "ticks": 284,
-      "origin": "derived",
+      "ticks": 658,
+      "origin": "source",
       "quality": [
-        "spike",
-        "out_of_order",
         "ohlc_repaired"
       ],
       "date_jalali": "1405/09/27"
+    },
+    {
+      "t": "2026-12-18T20:30:00.000Z",
+      "t_tehran": "2026-12-19T00:00:00+03:30",
+      "open": 13850,
+      "high": 14320,
+      "low": 13850,
+      "close": 14280,
+      "volume": null,
+      "ticks": 115,
+      "origin": "derived",
+      "quality": [
+        "spike",
+        "ohlc_repaired"
+      ],
+      "date_jalali": "1405/09/28"
     }
   ],
   "meta": {
@@ -28443,9 +28455,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2061,
+    "count": 2062,
     "next_cursor": null,
-    "published_at": "2026-12-18T05:30:01.691Z",
+    "published_at": "2026-12-19T01:30:01.717Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_IRR.json",
     "currency": "IRT"
