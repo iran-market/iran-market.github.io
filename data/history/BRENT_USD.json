@@ -59366,13 +59366,13 @@
     {
       "t": "2026-12-18T20:30:00.000Z",
       "t_tehran": "2026-12-19T00:00:00+03:30",
-      "open": 90.1275,
+      "open": 90.26,
       "high": 90.5568,
       "low": 90.02,
       "close": 90.02,
       "volume": null,
-      "ticks": 46,
-      "origin": "derived",
+      "ticks": 48,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/28"
     }
@@ -59384,7 +59384,7 @@
     "unit": "toman",
     "count": 4563,
     "next_cursor": null,
-    "published_at": "2026-12-19T14:00:01.692Z",
+    "published_at": "2026-12-20T10:00:01.623Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BRENT_USD.json",
     "currency": "USD"
