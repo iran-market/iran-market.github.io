@@ -61168,11 +61168,9 @@
       "low": 1317.3,
       "close": 1320.6,
       "volume": null,
-      "ticks": 31,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 33,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/28"
     }
   ],
@@ -61183,7 +61181,7 @@
     "unit": "toman",
     "count": 4699,
     "next_cursor": null,
-    "published_at": "2026-12-19T09:30:01.702Z",
+    "published_at": "2026-12-20T05:30:01.606Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PLATINUM.json",
     "currency": "USD"
