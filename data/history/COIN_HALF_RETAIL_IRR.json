@@ -30943,12 +30943,12 @@
     {
       "t": "2026-12-18T20:30:00.000Z",
       "t_tehran": "2026-12-19T00:00:00+03:30",
-      "open": 132900000,
+      "open": 131010000,
       "high": 133070000,
-      "low": 132510000,
-      "close": 132510000,
+      "low": 131010000,
+      "close": 131010000,
       "volume": null,
-      "ticks": 49,
+      "ticks": 93,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -30963,7 +30963,7 @@
     "unit": "toman",
     "count": 2373,
     "next_cursor": null,
-    "published_at": "2026-12-19T11:00:01.603Z",
+    "published_at": "2026-12-20T07:00:01.735Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_RETAIL_IRR.json",
     "currency": "IRT"
