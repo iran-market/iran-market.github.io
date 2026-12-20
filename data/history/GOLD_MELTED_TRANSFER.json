@@ -22634,17 +22634,28 @@
     {
       "t": "2026-12-18T20:30:00.000Z",
       "t_tehran": "2026-12-19T00:00:00+03:30",
-      "open": 109961000,
-      "high": 110596000,
-      "low": 109197000,
-      "close": 109503000,
+      "open": 109962000,
+      "high": 110605000,
+      "low": 108995000,
+      "close": 109171000,
       "volume": null,
-      "ticks": 681,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 1145,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/28"
+    },
+    {
+      "t": "2026-12-19T20:30:00.000Z",
+      "t_tehran": "2026-12-20T00:00:00+03:30",
+      "open": 108676000,
+      "high": 109203000,
+      "low": 108676000,
+      "close": 108797000,
+      "volume": null,
+      "ticks": 109,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/09/29"
     }
   ],
   "meta": {
@@ -22652,9 +22663,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 1738,
+    "count": 1739,
     "next_cursor": null,
-    "published_at": "2026-12-19T12:30:01.693Z",
+    "published_at": "2026-12-20T08:30:01.630Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_TRANSFER.json",
     "currency": "IRT"
