@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T22:30:01.899Z",
+  "generated_at": "2026-12-21T23:00:01.695Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Binance, Nobitex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -331,21 +331,21 @@
       "path": "history/COIN_BAHAR_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_BAHAR_RETAIL_IRR",
-      "records": 2420,
+      "records": 2421,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_HALF_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_HALF_RETAIL_IRR",
-      "records": 2374,
+      "records": 2375,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_QUARTER_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_QUARTER_RETAIL_IRR",
-      "records": 2362,
+      "records": 2363,
       "unit": "IRT"
     },
     {
