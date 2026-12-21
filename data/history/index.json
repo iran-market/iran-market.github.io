@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-21T21:00:02.177Z",
+    "published_at": "2026-12-21T21:30:01.801Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -430,11 +430,11 @@
       "category": "precious_metal",
       "file": "history/PLATINUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PLATINUM.json",
-      "records": 4699,
+      "records": 4700,
       "currency": "USD",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-18T20:30:00.000Z",
-      "history_published_at": "2026-12-21T01:30:01.772Z"
+      "to": "2026-12-20T20:30:00.000Z",
+      "history_published_at": "2026-12-21T21:30:01.801Z"
     },
     {
       "symbol": "PALLADIUM",
@@ -443,11 +443,11 @@
       "category": "precious_metal",
       "file": "history/PALLADIUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PALLADIUM.json",
-      "records": 4432,
+      "records": 4433,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-18T20:30:00.000Z",
-      "history_published_at": "2026-12-21T01:30:01.772Z"
+      "to": "2026-12-20T20:30:00.000Z",
+      "history_published_at": "2026-12-21T21:30:01.801Z"
     },
     {
       "symbol": "COIN_EMAMI_IRR",
@@ -456,11 +456,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_IRR.json",
-      "records": 4195,
+      "records": 4196,
       "currency": "IRT",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-12-19T20:30:00.000Z",
-      "history_published_at": "2026-12-21T01:30:01.772Z"
+      "to": "2026-12-20T20:30:00.000Z",
+      "history_published_at": "2026-12-21T21:30:01.801Z"
     },
     {
       "symbol": "COIN_BAHAR_IRR",
@@ -469,11 +469,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_IRR.json",
-      "records": 3567,
+      "records": 3568,
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
-      "to": "2026-12-19T20:30:00.000Z",
-      "history_published_at": "2026-12-21T01:30:01.772Z"
+      "to": "2026-12-20T20:30:00.000Z",
+      "history_published_at": "2026-12-21T21:30:01.801Z"
     },
     {
       "symbol": "COIN_HALF_IRR",
