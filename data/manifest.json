@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:30:01.797Z",
+  "generated_at": "2026-12-21T20:00:01.592Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Binance, Nobitex",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -219,28 +219,28 @@
       "path": "history/NOK_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/NOK_IRR_FREE.json",
       "description": "Daily OHLC history for NOK_IRR_FREE",
-      "records": 3246,
+      "records": 3247,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_18K_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_18K_IRR.json",
       "description": "Daily OHLC history for GOLD_18K_IRR",
-      "records": 3586,
+      "records": 3587,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_24K_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_24K_IRR.json",
       "description": "Daily OHLC history for GOLD_24K_IRR",
-      "records": 3445,
+      "records": 3446,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_USED_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_USED_IRR.json",
       "description": "Daily OHLC history for GOLD_USED_IRR",
-      "records": 2266,
+      "records": 2267,
       "unit": "IRT"
     },
     {
