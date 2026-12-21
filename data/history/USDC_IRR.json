@@ -27280,11 +27280,11 @@
       "t_tehran": "2026-12-20T00:00:00+03:30",
       "open": 291240,
       "high": 291830,
-      "low": 289990,
-      "close": 289990,
+      "low": 288880,
+      "close": 289000,
       "volume": null,
-      "ticks": 90,
-      "origin": "derived",
+      "ticks": 122,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/29"
     }
@@ -27296,7 +27296,7 @@
     "unit": "toman",
     "count": 2096,
     "next_cursor": null,
-    "published_at": "2026-12-20T18:00:01.647Z",
+    "published_at": "2026-12-21T14:00:01.749Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDC_IRR.json",
     "currency": "IRT"
