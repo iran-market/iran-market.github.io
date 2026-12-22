@@ -67,18 +67,26 @@ const CURRENCIES = {
   CNY: 'یوان', EUR: 'یورو', GBP: 'پوند', INR: 'روپیهٔ هند', MYR: 'رینگیت',
   CAD: 'دلار کانادا', AUD: 'دلار استرالیا', NOK: 'کرون نروژ', BRL: 'رئال برزیل',
 };
-export const currencyName = (currency) => CURRENCIES[currency] ?? currency ?? '';
+// The American futures of these, and rubber, are quoted in cents; the files say USD.
+const IN_CENTS = /^COMMODIT(?:Y|IES)_(?:US_)?(?:CORN|COTTON|FEED_CATTLE|LIVE_CATTLE|OATS|ORANGE_JUICE|RUBBER|SOYBEAN_OIL|SOYBEANS|COFFEE(?:_C)?|SUGAR(?:_NO11)?|WHEAT)$/;
+
+/** What an item is priced in, in Persian. */
+export const currencyName = ({ symbol, currency }) =>
+  IN_CENTS.test(symbol) ? 'سنت' : CURRENCIES[currency] ?? currency ?? '';
 
 const fullTime = new Intl.DateTimeFormat('fa-IR', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Asia/Tehran' });
 const shortDate = new Intl.DateTimeFormat('fa-IR', { dateStyle: 'medium', timeZone: 'Asia/Tehran' });
 export const formatTime = (value) => fullTime.format(new Date(value));
+
+/** Older than this, ago() gives the date itself. */
+export const AGO_DAYS = 30;
 
 export function ago(value, now = Date.now()) {
   const minutes = Math.floor((now - new Date(value).getTime()) / 60_000);
   if (minutes < 1) return 'همین حالا';
   if (minutes < 60) return `${wide.format(minutes)} دقیقه پیش`;
   if (minutes < 24 * 60) return `${wide.format(Math.floor(minutes / 60))} ساعت پیش`;
-  if (minutes < 30 * 24 * 60) return `${wide.format(Math.floor(minutes / 1440))} روز پیش`;
+  if (minutes < AGO_DAYS * 24 * 60) return `${wide.format(Math.floor(minutes / 1440))} روز پیش`;
   return shortDate.format(new Date(value));
 }
 

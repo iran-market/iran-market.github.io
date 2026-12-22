@@ -1,6 +1,6 @@
 /* The daily price chart: one line, drawn as SVG, with a crosshair for mouse, touch and keyboard. */
 
-import { currencyName, el, number } from './common.js';
+import { el, number } from './common.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const HEIGHT = 340;
@@ -141,7 +141,7 @@ export function createChart(host) {
     const dot = svg('circle', { r: 5, class: 'chart-dot', visibility: 'hidden' });
     chart.append(hair, dot);
 
-    const unit = currencyName(options.currency);
+    const { unit } = options;
     host.setAttribute('aria-label', `نمودار قیمت ${options.name} از ${data[0].date_jalali} تا ${lastPoint.date_jalali}؛ آخرین قیمت ${number(lastPoint.close)} ${unit}. با کلیدهای چپ و راست روزها را مرور کنید.`);
     host.replaceChildren(chart, tooltip, live);
     view = { data, x, y, hair, dot, width, unit, positions: data.map(x) };

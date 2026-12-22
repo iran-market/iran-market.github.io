@@ -1,6 +1,6 @@
 /* The home page: price board, price table, one price's details, history chart, code samples. */
 
-import { $, $$, RAW, ago, codeTabs, copy, currencyName, el, formatTime, getJson, highlight, icon, number, setupPage } from './common.js';
+import { $, $$, AGO_DAYS, RAW, ago, codeTabs, copy, currencyName, el, formatTime, getJson, highlight, icon, number, setupPage } from './common.js';
 import { createChart, plainDate } from './chart.js';
 import { historySnippets, priceSnippets, symbolSnippets } from './snippets.js';
 
@@ -157,7 +157,7 @@ function tableRow(original) {
     'tr',
     { class: row.stale ? 'is-stale' : null },
     el('td', { class: 'cell-name' }, open, el('code', {}, row.symbol)),
-    el('td', { class: 'cell-price' }, priced ? [number(row.price), ' ', el('small', {}, currencyName(row.currency))] : 'بدون قیمت'),
+    el('td', { class: 'cell-price' }, priced ? [number(row.price), ' ', el('small', {}, currencyName(row))] : 'بدون قیمت'),
     el('td', { class: 'cell-change' }, priced && change(row)),
     el('td', { class: 'cell-range' }, priced && `${number(row.low)} تا ${number(row.high)}`),
     el('td', { class: 'cell-time' }, priced && [when(row.timestamp), row.stale && el('span', { class: 'tag' }, 'قدیمی')]),
@@ -226,9 +226,11 @@ const QUALITY = {
 };
 
 function facts(row) {
-  const unit = currencyName(row.currency);
+  const unit = currencyName(row);
+  const exact = formatTime(row.timestamp);
+  const recent = Date.now() - Date.parse(row.timestamp) < AGO_DAYS * 86_400_000;
   const list = [
-    ['زمان قیمت', [when(row.timestamp), ` (${formatTime(row.timestamp)})`]],
+    ['زمان قیمت', recent ? [when(row.timestamp), ` (${exact})`] : exact],
     ['آخرین بررسی', when(row.checked_at)],
     ['قیمت روز قبل', `${number(row.prev_close)} ${unit}`],
     ['منبع', SOURCE_NAMES[row.source] ?? row.source],
@@ -270,7 +272,7 @@ function openDetails(original) {
     el('h2', { id: 'details-title' }, title(row)),
     el('button', { type: 'button', class: 'symbol-copy', onclick: () => copy(row.symbol), title: 'کپی شناسه' }, el('code', {}, row.symbol), icon('copy')),
     priced
-      ? el('p', { class: 'details-price' }, el('strong', {}, number(row.price)), ` ${currencyName(row.currency)} `, change(row))
+      ? el('p', { class: 'details-price' }, el('strong', {}, number(row.price)), ` ${currencyName(row)} `, change(row))
       : el('p', { class: 'note' }, 'این شناسه الان قیمت ندارد و در فایل‌های قیمت نیست.'),
     priced && dayRange(row),
     priced && staleNote(row),
@@ -293,7 +295,7 @@ function openDetails(original) {
 
 // ---- Chart ---------------------------------------------------------------------------------
 
-const chart = { symbol: 'USD_IRR_FREE', days: 365, log: false, candles: [], currency: '', wanted: null };
+const chart = { symbol: 'USD_IRR_FREE', days: 365, log: false, candles: [], unit: '', wanted: null };
 let plot;
 
 function chartRange() {
@@ -305,8 +307,7 @@ function chartRange() {
 function renderChart() {
   const points = chartRange();
   const name = $('#chart-symbol').selectedOptions[0]?.textContent ?? chart.symbol;
-  plot.draw(points, { currency: chart.currency, log: chart.log, name });
-  const unit = currencyName(chart.currency);
+  plot.draw(points, { unit: chart.unit, log: chart.log, name });
   const summary = $('#chart-summary');
   if (points.length < 2) {
     summary.replaceChildren();
@@ -318,7 +319,7 @@ function renderChart() {
   const moved = points[0].close > 0 ? ((last.close - points[0].close) / points[0].close) * 100 : null;
   const item = (label, value, detail) => el('div', {}, el('dt', {}, label), el('dd', {}, value, detail && el('small', {}, detail)));
   summary.replaceChildren(
-    item('آخرین', `${number(last.close)} ${unit}`, plainDate(last.date_jalali)),
+    item('آخرین', `${number(last.close)} ${chart.unit}`, plainDate(last.date_jalali)),
     item('تغییر در این بازه', change({ change_pct: moved == null ? null : Math.round(moved * 100) / 100 })),
     item('کمترین', number(low.low), plainDate(low.date_jalali)),
     item('بیشترین', number(high.high), plainDate(high.date_jalali)),
@@ -342,7 +343,7 @@ async function loadChart(symbol) {
     // Another symbol may have been picked meanwhile.
     if (chart.wanted !== symbol) return;
     chart.candles = payload.data;
-    chart.currency = payload.meta.currency;
+    chart.unit = currencyName({ symbol, currency: payload.meta.currency });
     renderChart();
   } catch (error) {
     if (chart.wanted !== symbol) return;
