@@ -64795,30 +64795,43 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 41.56,
-      "high": 43.83,
+      "open": 42.45,
+      "high": 42.51,
       "low": 41.32,
       "close": 41.56,
       "volume": null,
-      "ticks": 224,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 226,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/30"
     },
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 41.5,
-      "high": 41.62,
-      "low": 41.47,
-      "close": 41.62,
+      "open": 42.33,
+      "high": 42.46,
+      "low": 41.23,
+      "close": 42.33,
       "volume": null,
-      "ticks": 6,
+      "ticks": 299,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-22T20:30:00.000Z",
+      "t_tehran": "2026-12-23T00:00:00+03:30",
+      "open": 42.42,
+      "high": 43.39,
+      "low": 42.42,
+      "close": 43.24,
+      "volume": null,
+      "ticks": 16,
       "origin": "derived",
       "quality": [],
-      "date_jalali": "1405/10/01"
+      "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
@@ -64826,9 +64839,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4986,
+    "count": 4987,
     "next_cursor": null,
-    "published_at": "2026-12-22T02:00:01.786Z",
+    "published_at": "2026-12-22T22:00:01.623Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LTC_USD.json",
     "currency": "USD"
