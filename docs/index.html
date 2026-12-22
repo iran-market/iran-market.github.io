@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مستندات API رایگان قیمت دلار، طلا و سکه | Iran Market Data</title>
+    <meta
+      name="description"
+      content="راهنمای کامل API رایگان قیمت بازار ایران: آدرس فایل‌های JSON، معنی فیلدها و زمان‌ها، تاریخچهٔ روزانه، و نمونه‌کد JavaScript، Python، PHP، وردپرس و گوگل‌شیت."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="theme-color" content="#08110f" />
+    <link rel="canonical" href="https://iran-market.github.io/docs/" />
+    <link rel="icon" href="../assets/icon-48.png" sizes="48x48" type="image/png" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <link rel="manifest" href="../site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:title" content="مستندات API رایگان قیمت دلار، طلا و سکه" />
+    <meta property="og:description" content="آدرس فایل‌ها، معنی فیلدها، تاریخچهٔ روزانه و نمونه‌کد آماده." />
+    <meta property="og:url" content="https://iran-market.github.io/docs/" />
+    <meta property="og:site_name" content="Iran Market Data" />
+    <meta property="og:image" content="https://iran-market.github.io/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch {}
+    </script>
+    <link rel="preload" href="../assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/styles.css?v=20261222" />
+  </head>
+  <body>
+    <a class="skip" href="#main">رفتن به محتوا</a>
+    <header class="site-head">
+      <div class="wrap head-row">
+        <a class="brand" href="../"><img src="../assets/logo.webp" alt="ایران مارکت" width="132" height="35" /></a>
+        <nav class="head-nav" aria-label="بخش‌های سایت">
+          <a href="../#prices">قیمت‌ها</a>
+          <a href="../#history">نمودار</a>
+          <a href="../#start">شروع سریع</a>
+          <a href="./" aria-current="page">مستندات</a>
+        </nav>
+        <div class="head-tools">
+          <button class="tool" id="theme" type="button" aria-label="حالت روشن"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#icon-sun"></use></svg></button>
+          <a class="tool" href="https://github.com/iran-market/iran-market.github.io" aria-label="مخزن گیت‌هاب" title="مخزن گیت‌هاب"><svg class="icon" aria-hidden="true"><use href="../assets/icons.svg#icon-code"></use></svg></a>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap docs">
+      <nav class="toc" aria-label="فهرست مستندات">
+        <ol>
+          <li><a href="#start">شروع سریع</a></li>
+          <li><a href="#files">فایل‌ها و آدرس‌ها</a></li>
+          <li><a href="#response">ساختار پاسخ</a></li>
+          <li><a href="#price">فیلدهای قیمت</a></li>
+          <li><a href="#time">زمان‌ها</a></li>
+          <li><a href="#stale">قیمت قدیمی و قطعی اینترنت</a></li>
+          <li><a href="#history">تاریخچهٔ روزانه</a></li>
+          <li><a href="#symbols">پیدا کردن نماد</a></li>
+          <li><a href="#samples">نمونه‌کدها</a></li>
+          <li><a href="#limits">چند وقت یک بار بگیریم؟</a></li>
+          <li><a href="#sources">منبع قیمت‌ها</a></li>
+          <li><a href="#stability">چه چیزی عوض نمی‌شود</a></li>
+          <li><a href="#faq">پرسش‌های رایج</a></li>
+          <li><a href="#license">شرایط استفاده</a></li>
+          <li><a href="#report">گزارش مشکل</a></li>
+        </ol>
+      </nav>
+      <main id="main" class="docs-body">
+        <h1>مستندات</h1>
+        <p class="lead">قیمت‌های بازار ایران در چند فایل JSON عمومی. هر ۳۰ دقیقه از نو ساخته می‌شوند و برای خواندنشان ثبت‌نام، کلید یا کتابخانهٔ خاصی لازم نیست.</p>
+
+<section id="start">
+<h2>شروع سریع</h2>
+<p>فایل <code>popular.json</code> شش قیمت پرکاربرد را به تومان دارد: دلار، یورو، پوند، طلای ۱۸ عیار، سکهٔ امامی و تتر. این کد قیمت دلار را می‌خواند:</p>
+<div class="sample">
+<div class="code" data-lang="js"><div class="code-head"><span class="code-title">JavaScript</span></div><pre dir="ltr" tabindex="0"><code>const url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json';
+const response = await fetch(url);
+if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+const { data } = await response.json();
+const item = data.find((row) =&gt; row.symbol === 'USD_IRR_FREE');
+
+console.log(item.price, item.currency, item.timestamp_tehran);</code></pre></div>
+<div class="code" data-lang="python"><div class="code-head"><span class="code-title">Python</span></div><pre dir="ltr" tabindex="0"><code>import requests
+
+url = "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json"
+response = requests.get(url, timeout=20)
+response.raise_for_status()
+
+rows = response.json()["data"]
+item = next(row for row in rows if row["symbol"] == "USD_IRR_FREE")
+
+print(item["price"], item["currency"], item["timestamp_tehran"])</code></pre></div>
+<div class="code" data-lang="php"><div class="code-head"><span class="code-title">PHP</span></div><pre dir="ltr" tabindex="0"><code>&lt;?php
+$url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json';
+$payload = json_decode(file_get_contents($url), true);
+
+$rows = $payload['data'];
+$items = array_column($rows, null, 'symbol');
+$item = $items['USD_IRR_FREE'];
+
+echo $item['price'], ' ', $item['currency'], ' ', $item['timestamp_tehran'];</code></pre></div>
+<div class="code" data-lang="bash"><div class="code-head"><span class="code-title">cURL</span></div><pre dir="ltr" tabindex="0"><code>curl -fsS --compressed \
+  'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json' |
+  jq '.data[] | select(.symbol == "USD_IRR_FREE")
+    | {price, currency, timestamp_tehran}'</code></pre></div>
+</div>
+<p>خروجی: قیمت، واحد پول و زمان قیمت به وقت تهران.</p>
+<div class="code" data-lang="bash"><div class="code-head"><span class="code-title">خروجی</span></div><pre dir="ltr" tabindex="0"><code>289500 IRT 2026-12-22T19:59:58+03:30</code></pre></div>
+<p>بقیهٔ قیمت‌ها در <code>latest-toman.json</code> هستند. کد آمادهٔ هر نماد را هم می‌توانید از <a href="../#prices">جدول قیمت‌ها</a> بردارید: ردیف را باز کنید.</p>
+</section>
+
+<section id="files">
+<h2>فایل‌ها و آدرس‌ها</h2>
+<p>آدرس همهٔ فایل‌ها با این مسیر شروع می‌شود:</p>
+<div class="code" data-lang="text"><div class="code-head"><span class="code-title">آدرس پایه</span></div><pre dir="ltr" tabindex="0"><code>https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/</code></pre></div>
+<div class="table-box"><table class="files-table stack">
+<thead><tr><th scope="col">فایل</th><th scope="col">محتوا</th><th scope="col">حجم دانلود</th><th scope="col">به‌روزرسانی</th></tr></thead>
+<tbody>
+<tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json"><code>popular.json</code></a></td><td>شش قیمت پرکاربرد، به تومان</td><td>۱ کیلوبایت</td><td>هر ۳۰ دقیقه</td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json"><code>latest-toman.json</code></a></td><td>همهٔ قیمت‌ها؛ قیمت‌های داخلی به تومان</td><td>۶۰ کیلوبایت</td><td>هر ۳۰ دقیقه</td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest.json"><code>latest.json</code></a></td><td>همان ردیف‌ها؛ قیمت‌های داخلی به ریال</td><td>۶۰ کیلوبایت</td><td>هر ۳۰ دقیقه</td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/binance.json"><code>binance.json</code></a></td><td>قیمت دلاری رمزارزها در خود بایننس، با نمادهای <code>BINANCE_*</code></td><td>۲ کیلوبایت</td><td>هر ۳۰ دقیقه</td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/symbols.json"><code>symbols.json</code></a></td><td>فهرست همهٔ نمادها با نام، دسته و فایل تاریخچه</td><td>۲۲ کیلوبایت</td><td>هر ۳۰ دقیقه</td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/index.json"><code>history/index.json</code></a></td><td>فهرست نمادهایی که تاریخچه دارند، با بازهٔ زمانی هر کدام</td><td>۶ کیلوبایت</td><td>هر ۳۰ دقیقه</td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json"><code>history/{SYMBOL}.json</code></a></td><td>قیمت روزانهٔ یک نماد، از قدیمی به جدید</td><td>تا ۱۰۰ کیلوبایت</td><td>روزی یک بار</td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/manifest.json"><code>manifest.json</code></a></td><td>فهرست همهٔ فایل‌ها با تعداد ردیف و واحد هر کدام</td><td>۳ کیلوبایت</td><td>هر ۳۰ دقیقه</td></tr>
+</tbody>
+</table></div>
+<p>حجم‌ها با فشرده‌سازی gzip است. مرورگرها و بیشتر کتابخانه‌ها خودشان فایل را فشرده می‌گیرند؛ بدون آن، <code>latest.json</code> نزدیک یک مگابایت است.</p>
+<p>فایل‌ها CORS دارند، پس در مرورگر هم مستقیم خوانده می‌شوند. قیمت‌های جهانی مثل انس طلا، نفت و بیت‌کوین در هر دو فایل به دلار هستند.</p>
+<h3>آدرس پشتیبان</h3>
+<p>اگر Raw GitHub در دسترس نبود، همین فایل‌ها روی jsDelivr هم هستند. آنجا یک فایل ممکن است تا ۱۲ ساعت از نسخهٔ اصلی عقب باشد:</p>
+<div class="code" data-lang="text"><div class="code-head"><span class="code-title">jsDelivr</span></div><pre dir="ltr" tabindex="0"><code>https://cdn.jsdelivr.net/gh/iran-market/iran-market.github.io@main/data/latest-toman.json</code></pre></div>
+</section>
+
+<section id="response">
+<h2>ساختار پاسخ</h2>
+<p>همهٔ فایل‌ها به‌جز <code>manifest.json</code> دو بخش دارند: <code>data</code> خود داده است و <code>meta</code> اطلاعات انتشار. شکل <code>data</code> در همهٔ فایل‌ها یکی نیست:</p>
+<ul>
+<li>در <code>popular.json</code>، <code>binance.json</code>، <code>symbols.json</code> و فایل‌های تاریخچه، <code>data</code> یک آرایه است.</li>
+<li>در <code>latest.json</code> و <code>latest-toman.json</code> ردیف‌ها بر اساس دسته جدا شده‌اند و در <code>data.categories</code> هستند:</li>
+</ul>
+<div class="code" data-lang="json"><div class="code-head"><span class="code-title">latest-toman.json</span></div><pre dir="ltr" tabindex="0"><code>{
+  "data": {
+    "generated_at": "2026-12-22T17:30:02.355Z",
+    "generated_at_jalali": "1405/10/01 21:00:02",
+    "categories": {
+      "currency": [{ "symbol": "USD_IRR_FREE", "price": 289500, … }, …],
+      "gold": [{ "symbol": "GOLD_18K_IRR", "price": 25036900, … }, …],
+      "coin": […],
+      …
+    }
+  },
+  "meta": {
+    "unit": "toman",
+    "published_at": "2026-12-22T17:30:02.034Z",
+    "update_frequency_minutes": 30,
+    …
+  }
+}</code></pre></div>
+<p>برای پیدا کردن یک نماد لازم نیست دسته‌اش را بدانید؛ همهٔ دسته‌ها را یکی کنید و با شناسه بگردید:</p>
+<div class="sample">
+<div class="code" data-lang="js"><div class="code-head"><span class="code-title">JavaScript</span></div><pre dir="ltr" tabindex="0"><code>const url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json';
+const response = await fetch(url);
+if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+const { data } = await response.json();
+const rows = Object.values(data.categories).flat();
+const prices = new Map(rows.map((row) =&gt; [row.symbol, row]));
+
+for (const symbol of ['USD_IRR_FREE', 'GOLD_18K_IRR', 'BTC_IRR', 'XAU_USD']) {
+  const row = prices.get(symbol);
+  if (!row) continue; // این نماد الان قیمت ندارد
+  console.log(row.name_fa, row.price, row.currency, row.stale ? '(قدیمی)' : '');
+}</code></pre></div>
+<div class="code" data-lang="python"><div class="code-head"><span class="code-title">Python</span></div><pre dir="ltr" tabindex="0"><code>import requests
+
+url = "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json"
+response = requests.get(url, timeout=20)
+response.raise_for_status()
+
+categories = response.json()["data"]["categories"]
+prices = {row["symbol"]: row for rows in categories.values() for row in rows}
+
+for symbol in ["USD_IRR_FREE", "GOLD_18K_IRR", "BTC_IRR", "XAU_USD"]:
+    row = prices.get(symbol)
+    if row:  # نمادی که الان قیمت ندارد در فایل نیست
+        print(row["name_fa"], row["price"], row["currency"], "(قدیمی)" if row["stale"] else "")</code></pre></div>
+<div class="code" data-lang="php"><div class="code-head"><span class="code-title">PHP</span></div><pre dir="ltr" tabindex="0"><code>&lt;?php
+$url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json';
+$payload = json_decode(file_get_contents($url), true);
+
+$rows = array_merge(...array_values($payload['data']['categories']));
+$prices = array_column($rows, null, 'symbol');
+
+foreach (['USD_IRR_FREE', 'GOLD_18K_IRR', 'BTC_IRR', 'XAU_USD'] as $symbol) {
+    if (!isset($prices[$symbol])) {
+        continue; // این نماد الان قیمت ندارد
+    }
+    $row = $prices[$symbol];
+    echo $row['name_fa'], ' ', $row['price'], ' ', $row['currency'], $row['stale'] ? ' (قدیمی)' : '', PHP_EOL;
+}</code></pre></div>
+</div>
+</section>
+
+<section id="price">
+<h2>فیلدهای قیمت</h2>
+<p>ردیف قیمت در هر چهار فایل <code>popular.json</code>، <code>latest.json</code>، <code>latest-toman.json</code> و <code>binance.json</code> همین ۲۶ فیلد را دارد:</p>
+<div class="code" data-lang="json"><div class="code-head"><span class="code-title">یک ردیف</span></div><pre dir="ltr" tabindex="0"><code>{
+  "symbol": "USD_IRR_FREE",
+  "name_fa": "دلار آمریکا (بازار آزاد)",
+  "name_en": "US Dollar (open market)",
+  "category": "currency",
+  "market": "iran_free",
+  "currency": "IRT",
+  "unit": "unit",
+  "unit_size": 1,
+  "price": 289500,
+  "bid": null,
+  "ask": null,
+  "open": null,
+  "high": 291000,
+  "low": 288900,
+  "prev_close": 290090,
+  "change": -590,
+  "change_pct": -0.2,
+  "volume": null,
+  "market_status": null,
+  "timestamp": "2026-12-22T16:29:58.000Z",
+  "timestamp_tehran": "2026-12-22T19:59:58+03:30",
+  "timestamp_jalali": "1405/10/01 19:59:58",
+  "checked_at": "2026-12-22T17:29:46.486Z",
+  "source": "tgju",
+  "stale": false,
+  "quality": []
+}</code></pre></div>
+<div class="table-box"><table class="fields stack">
+<thead><tr><th scope="col">فیلد</th><th scope="col">توضیح</th></tr></thead>
+<tbody>
+<tr><td><code>symbol</code></td><td>شناسهٔ ثابت نماد. ردیف را همیشه با این پیدا کنید، نه با نام یا جای ردیف.</td></tr>
+<tr><td><code>name_fa</code> <code>name_en</code></td><td>نام فارسی و انگلیسی. اگر نام نمادی را نداشته باشیم، خود شناسه آمده است.</td></tr>
+<tr><td><code>category</code></td><td>دسته: <code>currency</code>، <code>gold</code>، <code>coin</code>، <code>precious_metal</code>، <code>crypto</code>، <code>commodity</code>، <code>energy</code>، <code>index</code>، <code>other</code>.</td></tr>
+<tr><td><code>market</code></td><td>بازار: <code>iran_free</code> ارز آزاد، <code>iran_gold</code> طلا و سکهٔ داخلی، <code>crypto_iran</code> رمزارز به ریال، <code>crypto</code> رمزارز به دلار، <code>global</code> بازار جهانی و <code>other</code>.</td></tr>
+<tr><td><code>currency</code></td><td>واحد پول این ردیف: <code>IRT</code> تومان، <code>IRR</code> ریال، <code>USD</code> دلار یا <code>POINTS</code> برای شاخص و نسبت. واحد را همیشه از اینجا بخوانید.</td></tr>
+<tr><td><code>unit</code> <code>unit_size</code></td><td>قیمت برای چه مقداری است: <code>unit</code> یک واحد، <code>coin</code> یک سکه، <code>gram</code> گرم، <code>mesghal</code> مثقال، <code>troy_ounce</code> اونس یا <code>barrel</code> بشکه. <code>unit_size</code> تعداد است؛ برای ین ژاپن ۱۰۰ و برای بقیه ۱.</td></tr>
+<tr><td><code>price</code></td><td>قیمت.</td></tr>
+<tr><td><code>high</code> <code>low</code></td><td>بیشترین و کمترین قیمت روز. برای رمزارزهایی که از صرافی می‌آیند، ۲۴ ساعت گذشته.</td></tr>
+<tr><td><code>prev_close</code></td><td>قیمت پایان روز قبل. برای همان رمزارزها، قیمت ۲۴ ساعت پیش.</td></tr>
+<tr><td><code>change</code> <code>change_pct</code></td><td>فاصلهٔ <code>price</code> از <code>prev_close</code>، به واحد پول و به درصد.</td></tr>
+<tr><td><code>timestamp</code> <code>timestamp_tehran</code> <code>timestamp_jalali</code></td><td>زمان خود قیمت در منبع: به UTC، به وقت تهران و به تاریخ شمسی.</td></tr>
+<tr><td><code>checked_at</code></td><td>آخرین باری که منبع همین قیمت را اعلام کرده است.</td></tr>
+<tr><td><code>source</code></td><td>منبعی که این قیمت از آن آمده است.</td></tr>
+<tr><td><code>stale</code></td><td>اگر <code>true</code> باشد، قیمت قدیمی است. <a href="#stale">توضیح کامل</a></td></tr>
+<tr><td><code>quality</code></td><td>هشدارها؛ معمولاً خالی است. <code>spike</code>: پرش غیرعادی که شاید اشتباه منبع باشد. <code>ohlc_inconsistent</code>: بیشترین و کمترین با قیمت نمی‌خوانند. <code>stale</code>: قیمت قدیمی است.</td></tr>
+<tr><td><code>open</code> <code>bid</code> <code>ask</code> <code>volume</code> <code>market_status</code></td><td>فعلاً همیشه <code>null</code> هستند.</td></tr>
+</tbody>
+</table></div>
+</section>
+
+<section id="time">
+<h2>زمان‌ها</h2>
+<p>هر قیمت سه زمان دارد که با هم فرق دارند:</p>
+<div class="table-box"><table class="times">
+<thead><tr><th scope="col">زمان</th><th scope="col">معنی</th><th scope="col">مثال</th></tr></thead>
+<tbody>
+<tr><td><code>timestamp</code></td><td>قیمت کی در بازار ثبت شد</td><td>۱۹:۵۹</td></tr>
+<tr><td><code>checked_at</code></td><td>ما آخرین بار کی همین قیمت را از منبع گرفتیم</td><td>۲۰:۵۹</td></tr>
+<tr><td><code>meta.published_at</code></td><td>فایل کی ساخته شد</td><td>۲۱:۰۰</td></tr>
+</tbody>
+</table></div>
+<p>در این مثال قیمت دلار یک ساعت عوض نشده، چون بازار بسته بوده است؛ ولی منبع تا یک دقیقه پیش از انتشار هم همین قیمت را اعلام می‌کرد. پس قیمت درست است و قدیمی حساب نمی‌شود.</p>
+<p>زمان‌هایی که با <code>Z</code> تمام می‌شوند به UTC هستند. فیلدهای <code>_tehran</code> همان لحظه را با <code>+03:30</code> نشان می‌دهند.</p>
+<p>فایل‌ها سر هر ساعت و هر نیم‌ساعت ساخته می‌شوند. Raw GitHub نسخهٔ قبلی را تا ۵ دقیقه نگه می‌دارد، پس قیمت تازه حداکثر چند دقیقه بعد به شما می‌رسد.</p>
+</section>
+
+<section id="stale">
+<h2>قیمت قدیمی و قطعی اینترنت</h2>
+<p><code>stale: true</code> یعنی روی تازه بودن این قیمت حساب نکنید. این حالت وقتی پیش می‌آید که:</p>
+<ul>
+<li>منبع بیش از ۱۵ دقیقه جواب نداده باشد؛</li>
+<li>همهٔ قیمت‌های آن منبع بیش از ۳۰ دقیقه بی‌حرکت مانده باشند؛</li>
+<li>خود این قیمت بیش از ۷ روز عوض نشده باشد (برای رمزارز، ۳ ساعت).</li>
+</ul>
+<p>قیمت دلار و سکه شب‌ها و روزهای تعطیل عوض نمی‌شود، ولی قدیمی هم حساب نمی‌شود. اگر ساعت آخرین معامله برایتان مهم است، <code>timestamp</code> را نگاه کنید.</p>
+<h3>وقتی اینترنت ایران قطع است</h3>
+<p>بخشی از منبع‌ها داخل ایران هستند و در قطعی از دسترس خارج می‌شوند. فایل‌ها همچنان هر ۳۰ دقیقه منتشر می‌شوند:</p>
+<ul>
+<li>ارز، طلا و سکه از منبع‌هایی می‌آیند که بیرون از ایران میزبانی می‌شوند، تا وقتی خود آن‌ها به‌روز باشند.</li>
+<li>قیمت دلاری رمزارزها از بایننس می‌آید و فلزات، نفت، غلات و شاخص‌های جهانی از LiveData.ir.</li>
+<li>قیمت ریالی رمزارزها از قیمت دلاری بایننس و نرخ تتر محاسبه می‌شود. <code>source</code> این ردیف‌ها <code>iranmarket</code> است.</li>
+<li>قیمتی که هیچ منبع تازه‌ای ندارد حذف نمی‌شود؛ آخرین مقدارش با <code>stale: true</code> می‌ماند.</li>
+</ul>
+<p>پس در برنامه‌تان <code>stale</code> را ببینید و کنار قیمت قدیمی، زمانش را هم نشان بدهید.</p>
+</section>
+
+<section id="history">
+<h2>تاریخچهٔ روزانه</h2>
+<p>۱۲۸ نماد فایل تاریخچه دارند. فهرستشان، با تاریخ شروع و پایان هر کدام، در <a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/index.json"><code>history/index.json</code></a> است. قدیمی‌ترین‌ها از دی ۱۳۸۹ شروع می‌شوند.</p>
+<div class="sample">
+<div class="code" data-lang="js"><div class="code-head"><span class="code-title">JavaScript</span></div><pre dir="ltr" tabindex="0"><code>const url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json';
+const response = await fetch(url);
+if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+const { data, meta } = await response.json();
+
+for (const candle of data.slice(-7)) {
+  console.log(candle.date_jalali, candle.close, meta.currency);
+}</code></pre></div>
+<div class="code" data-lang="python"><div class="code-head"><span class="code-title">Python</span></div><pre dir="ltr" tabindex="0"><code>import requests
+
+url = "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json"
+response = requests.get(url, timeout=30)
+response.raise_for_status()
+
+for candle in response.json()["data"][-7:]:
+    print(candle["date_jalali"], candle["close"])</code></pre></div>
+<div class="code" data-lang="php"><div class="code-head"><span class="code-title">PHP</span></div><pre dir="ltr" tabindex="0"><code>&lt;?php
+$url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json';
+$payload = json_decode(file_get_contents($url), true);
+
+foreach (array_slice($payload['data'], -7) as $candle) {
+    echo $candle['date_jalali'], ' ', $candle['close'], PHP_EOL;
+}</code></pre></div>
+<div class="code" data-lang="bash"><div class="code-head"><span class="code-title">cURL</span></div><pre dir="ltr" tabindex="0"><code>curl -fsS --compressed \
+  'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json' |
+  jq -r '.data[-7:][] | "\(.date_jalali) \(.close)"'</code></pre></div>
+</div>
+<p>هر عضو <code>data</code> یک روز است:</p>
+<div class="code" data-lang="json"><div class="code-head"><span class="code-title">یک روز</span></div><pre dir="ltr" tabindex="0"><code>{
+  "t": "2026-12-20T20:30:00.000Z",
+  "t_tehran": "2026-12-21T00:00:00+03:30",
+  "date_jalali": "1405/09/30",
+  "open": 288000,
+  "high": 291300,
+  "low": 288000,
+  "close": 290090,
+  "volume": null,
+  "ticks": null,
+  "origin": "source",
+  "quality": []
+}</code></pre></div>
+<div class="table-box"><table class="fields stack">
+<thead><tr><th scope="col">فیلد</th><th scope="col">توضیح</th></tr></thead>
+<tbody>
+<tr><td><code>t</code> <code>t_tehran</code> <code>date_jalali</code></td><td>شروع روز به وقت تهران. <code>t</code> همان لحظه به UTC است و تاریخش یک روز عقب‌تر دیده می‌شود؛ برای تاریخ میلادی از <code>t_tehran</code> استفاده کنید.</td></tr>
+<tr><td><code>open</code> <code>high</code> <code>low</code> <code>close</code></td><td>اولین، بیشترین، کمترین و آخرین قیمت روز.</td></tr>
+<tr><td><code>origin</code></td><td><code>source</code>: این روز از خود منبع آمده است. <code>derived</code>: ما آن را از قیمت‌های همان روز ساخته‌ایم؛ مثل روز جاری.</td></tr>
+<tr><td><code>ticks</code></td><td>تعداد قیمت‌هایی که آن روز دیده‌ایم، یا <code>null</code>.</td></tr>
+<tr><td><code>volume</code></td><td>همیشه <code>null</code>.</td></tr>
+<tr><td><code>quality</code></td><td>هشدارها؛ معمولاً خالی است. <code>gap_before</code>: پیش از این روز چند روز داده نیست. <code>spike</code>: پرش غیرعادی. <code>ohlc_repaired</code> و <code>ohlc_inconsistent</code>: بیشترین و کمترین منبع با بقیه نمی‌خوانده است. <code>out_of_order</code>: قیمت‌های آن روز به ترتیب نرسیده‌اند.</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li>واحد پول در <code>meta.currency</code> است: <code>IRT</code> تومان، <code>USD</code> دلار یا <code>POINTS</code>.</li>
+<li>روزهای تعطیل بازار در فایل نیستند. در نمودار از تاریخ هر روز استفاده کنید، نه از شمارهٔ ردیف.</li>
+<li>فایل هر نماد روزی یک بار ساخته می‌شود، پس قیمت پایانی روز جاری هنوز قطعی نیست.</li>
+</ul>
+</section>
+
+<section id="symbols">
+<h2>پیدا کردن نماد</h2>
+<p>شناسهٔ نمادهای پرکاربرد:</p>
+<div class="table-box"><table class="ids stack">
+<thead><tr><th scope="col">نماد</th><th scope="col">شناسه</th></tr></thead>
+<tbody>
+<tr><td>دلار، یورو، پوند</td><td><code>USD_IRR_FREE</code> <code>EUR_IRR_FREE</code> <code>GBP_IRR_FREE</code></td></tr>
+<tr><td>درهم، لیر، یوان، دینار عراق</td><td><code>AED_IRR_FREE</code> <code>TRY_IRR_FREE</code> <code>CNY_IRR_FREE</code> <code>IQD_IRR_FREE</code></td></tr>
+<tr><td>طلای ۱۸ و ۲۴ عیار، مثقال</td><td><code>GOLD_18K_IRR</code> <code>GOLD_24K_IRR</code> <code>GOLD_MESGHAL_IRR</code></td></tr>
+<tr><td>سکهٔ امامی، بهار آزادی</td><td><code>COIN_EMAMI_IRR</code> <code>COIN_BAHAR_IRR</code></td></tr>
+<tr><td>نیم‌سکه، ربع‌سکه، گرمی</td><td><code>COIN_HALF_IRR</code> <code>COIN_QUARTER_IRR</code> <code>COIN_GRAMI_IRR</code></td></tr>
+<tr><td>تتر و بیت‌کوین به تومان</td><td><code>USDT_IRR</code> <code>BTC_IRR</code></td></tr>
+<tr><td>بیت‌کوین و اتریوم به دلار</td><td><code>BTC_USD</code> <code>ETH_USD</code></td></tr>
+<tr><td>انس طلا، انس نقره، نفت برنت</td><td><code>XAU_USD</code> <code>SILVER</code> <code>BRENT_USD</code></td></tr>
+</tbody>
+</table></div>
+<p>بقیه را در <a href="../#prices">جدول قیمت‌ها</a> جست‌وجو کنید؛ نام فارسی، نام انگلیسی و شناسه را می‌شناسد. در کد، از <code>symbols.json</code> استفاده کنید:</p>
+<div class="sample">
+<div class="code" data-lang="js"><div class="code-head"><span class="code-title">JavaScript</span></div><pre dir="ltr" tabindex="0"><code>const url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/symbols.json';
+const response = await fetch(url);
+if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+const { data } = await response.json();
+const currencies = data.filter((item) =&gt; item.category === 'currency' &amp;&amp; item.has_latest);
+
+for (const item of currencies.slice(0, 10)) {
+  console.log(item.symbol, item.name_fa ?? '-');
+}</code></pre></div>
+<div class="code" data-lang="python"><div class="code-head"><span class="code-title">Python</span></div><pre dir="ltr" tabindex="0"><code>import requests
+
+url = "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/symbols.json"
+response = requests.get(url, timeout=20)
+response.raise_for_status()
+
+for item in response.json()["data"]:
+    if item["category"] == "currency" and item["has_latest"]:
+        print(item["symbol"], item["name_fa"] or "-")</code></pre></div>
+<div class="code" data-lang="php"><div class="code-head"><span class="code-title">PHP</span></div><pre dir="ltr" tabindex="0"><code>&lt;?php
+$url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/symbols.json';
+$payload = json_decode(file_get_contents($url), true);
+
+foreach ($payload['data'] as $item) {
+    if ($item['category'] === 'currency' &amp;&amp; $item['has_latest']) {
+        echo $item['symbol'], ' ', $item['name_fa'] ?? '-', PHP_EOL;
+    }
+}</code></pre></div>
+<div class="code" data-lang="bash"><div class="code-head"><span class="code-title">cURL</span></div><pre dir="ltr" tabindex="0"><code>curl -fsS --compressed \
+  'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/symbols.json' |
+  jq -r '.data[] | select(.category == "currency" and .has_latest)
+    | "\(.symbol) \(.name_fa // "-")"'</code></pre></div>
+</div>
+<div class="table-box"><table class="fields stack">
+<thead><tr><th scope="col">فیلد</th><th scope="col">توضیح</th></tr></thead>
+<tbody>
+<tr><td><code>has_latest</code></td><td>اگر <code>true</code> باشد، الان در <code>latest.json</code> و <code>latest-toman.json</code> قیمت دارد.</td></tr>
+<tr><td><code>history_file</code></td><td>مسیر فایل تاریخچه، یا <code>null</code>.</td></tr>
+<tr><td><code>name_fa</code> <code>name_en</code></td><td>نام نماد؛ اگر نداشته باشیم <code>null</code>.</td></tr>
+<tr><td><code>status</code></td><td><code>active</code> یا <code>provisional</code>: نمادی که خودکار پیدا شده و هنوز بررسی نشده است.</td></tr>
+<tr><td><code>category</code> <code>market</code> <code>currency</code> <code>unit</code> <code>unit_size</code></td><td>همان معنی <a href="#price">فیلدهای قیمت</a>.</td></tr>
+</tbody>
+</table></div>
+<p><code>IRR</code> در نام یک نماد فقط می‌گوید قیمت داخلی است؛ عددش در <code>latest-toman.json</code> به تومان است.</p>
+</section>
+
+<section id="samples">
+<h2>نمونه‌کدها</h2>
+<h3 id="widget">قیمت در صفحهٔ وب</h3>
+<p>این تکه را در هر صفحه‌ای بگذارید؛ به سرور نیاز ندارد:</p>
+<div class="code" data-lang="js"><div class="code-head"><span class="code-title">HTML</span></div><pre dir="ltr" tabindex="0"><code>&lt;p&gt;دلار: &lt;b data-price="USD_IRR_FREE"&gt;…&lt;/b&gt; تومان&lt;/p&gt;
+&lt;p&gt;طلای ۱۸ عیار: &lt;b data-price="GOLD_18K_IRR"&gt;…&lt;/b&gt; تومان&lt;/p&gt;
+
+&lt;script type="module"&gt;
+  const url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json';
+  const response = await fetch(url);
+  const { data } = await response.json();
+
+  for (const node of document.querySelectorAll('[data-price]')) {
+    const row = data.find((item) =&gt; item.symbol === node.dataset.price);
+    if (row) node.textContent = row.price.toLocaleString('fa-IR');
+  }
+&lt;/script&gt;</code></pre></div>
+<h3 id="cache">نگه داشتن قیمت‌ها در سرور</h3>
+<p>سایت یا ربات نباید برای هر بازدید فایل را از نو بگیرد. این کد هر ۱۰ دقیقه یک بار می‌گیرد و اگر اینترنت قطع شد، آخرین نسخهٔ سالم را نگه می‌دارد:</p>
+<div class="sample">
+<div class="code" data-lang="js"><div class="code-head"><span class="code-title">JavaScript</span></div><pre dir="ltr" tabindex="0"><code>// prices.mjs
+const url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json';
+let prices = new Map();
+let etag;
+
+async function refresh() {
+  try {
+    const response = await fetch(url, {
+      headers: etag ? { 'If-None-Match': etag } : {},
+      signal: AbortSignal.timeout(20_000),
+    });
+    if (response.status === 304) return; // فایل عوض نشده است
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+    const { data } = await response.json();
+    prices = new Map(Object.values(data.categories).flat().map((row) =&gt; [row.symbol, row]));
+    etag = response.headers.get('etag');
+  } catch (error) {
+    // آخرین قیمت‌های خوب می‌مانند
+    console.error('Iran Market:', error.message);
+  }
+}
+
+await refresh();
+setInterval(refresh, 10 * 60_000);
+
+export const getPrice = (symbol) =&gt; prices.get(symbol);</code></pre></div>
+<div class="code" data-lang="python"><div class="code-head"><span class="code-title">Python</span></div><pre dir="ltr" tabindex="0"><code>import json
+import time
+from pathlib import Path
+
+import requests
+
+URL = "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json"
+CACHE = Path("iran-market.json")
+MAX_AGE = 10 * 60
+
+
+def load_prices():
+    if not CACHE.exists() or time.time() - CACHE.stat().st_mtime &gt; MAX_AGE:
+        try:
+            response = requests.get(URL, timeout=20)
+            response.raise_for_status()
+            response.json()  # فایل ناقص ذخیره نشود
+            CACHE.write_bytes(response.content)
+        except (requests.RequestException, ValueError):
+            if not CACHE.exists():
+                raise
+            CACHE.touch()  # نسخهٔ قبلی می‌ماند؛ ده دقیقه بعد دوباره
+
+    categories = json.loads(CACHE.read_bytes())["data"]["categories"]
+    return {row["symbol"]: row for rows in categories.values() for row in rows}
+
+
+print(load_prices()["USD_IRR_FREE"]["price"])</code></pre></div>
+<div class="code" data-lang="php"><div class="code-head"><span class="code-title">PHP</span></div><pre dir="ltr" tabindex="0"><code>&lt;?php
+function iran_market_prices(): array
+{
+    $url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json';
+    $cache = sys_get_temp_dir() . '/iran-market.json';
+
+    if (!is_file($cache) || time() - filemtime($cache) &gt; 600) {
+        $context = stream_context_create(['http' =&gt; ['timeout' =&gt; 15]]);
+        $json = @file_get_contents($url, false, $context);
+        if (is_array(json_decode((string) $json, true))) {
+            file_put_contents($cache, $json, LOCK_EX);
+        } elseif (is_file($cache)) {
+            touch($cache); // نسخهٔ قبلی می‌ماند؛ ده دقیقه بعد دوباره
+        } else {
+            return [];
+        }
+        clearstatcache();
+    }
+
+    $payload = json_decode(file_get_contents($cache), true);
+    return array_column(array_merge(...array_values($payload['data']['categories'])), null, 'symbol');
+}
+
+$prices = iran_market_prices();
+echo $prices['USD_IRR_FREE']['price'] ?? 'قیمت در دسترس نیست';</code></pre></div>
+</div>
+<h3 id="wordpress">وردپرس</h3>
+<p>این کد را در <code>functions.php</code> پوستهٔ فرزند یا یک افزونهٔ کوچک بگذارید و در نوشته‌ها <code>[iran_price symbol="USD_IRR_FREE"]</code> بنویسید:</p>
+<div class="code" data-lang="php"><div class="code-head"><span class="code-title">PHP</span></div><pre dir="ltr" tabindex="0"><code>&lt;?php
+// استفاده در نوشته یا برگه: [iran_price symbol="USD_IRR_FREE"]
+add_shortcode('iran_price', function ($atts) {
+    $atts = shortcode_atts(['symbol' =&gt; 'USD_IRR_FREE'], $atts);
+    $prices = get_transient('iran_market_prices');
+
+    if ($prices === false) {
+        $url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json';
+        $response = wp_remote_get($url, ['timeout' =&gt; 15]);
+        $payload = json_decode(wp_remote_retrieve_body($response), true);
+
+        if (isset($payload['data']['categories'])) {
+            $rows = array_merge(...array_values($payload['data']['categories']));
+            $prices = array_column($rows, 'price', 'symbol');
+            update_option('iran_market_last_prices', $prices, false);
+        } else {
+            $prices = get_option('iran_market_last_prices', []); // آخرین نسخهٔ سالم
+        }
+        set_transient('iran_market_prices', $prices, 10 * MINUTE_IN_SECONDS);
+    }
+
+    $price = $prices[$atts['symbol']] ?? null;
+    return $price === null ? '—' : esc_html(number_format_i18n($price));
+});</code></pre></div>
+<h3 id="sheets">گوگل‌شیت</h3>
+<p>در شیت از منوی Extensions گزینهٔ Apps Script را باز کنید، این کد را بگذارید و <code>updatePrices</code> را اجرا کنید. برای به‌روزرسانی خودکار، از بخش Triggers یک زمان‌بندی ۳۰ دقیقه‌ای برایش بسازید:</p>
+<div class="code" data-lang="js"><div class="code-head"><span class="code-title">Apps Script</span></div><pre dir="ltr" tabindex="0"><code>const PRICES_URL = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json';
+const SYMBOLS = ['USD_IRR_FREE', 'EUR_IRR_FREE', 'GOLD_18K_IRR', 'COIN_EMAMI_IRR', 'USDT_IRR'];
+
+function updatePrices() {
+  const payload = JSON.parse(UrlFetchApp.fetch(PRICES_URL).getContentText());
+  const rows = Object.values(payload.data.categories).flat();
+
+  const table = [['نماد', 'نام', 'قیمت', 'واحد', 'زمان قیمت', 'قدیمی']];
+  for (const symbol of SYMBOLS) {
+    const row = rows.find((item) =&gt; item.symbol === symbol);
+    if (row) table.push([symbol, row.name_fa, row.price, row.currency, row.timestamp_tehran, row.stale]);
+  }
+
+  const book = SpreadsheetApp.getActive();
+  const sheet = book.getSheetByName('Prices') || book.insertSheet('Prices');
+  sheet.clearContents();
+  sheet.getRange(1, 1, table.length, table[0].length).setValues(table);
+}</code></pre></div>
+<h3 id="pandas">تحلیل تاریخچه با pandas</h3>
+<div class="code" data-lang="python"><div class="code-head"><span class="code-title">Python</span></div><pre dir="ltr" tabindex="0"><code>import pandas as pd
+import requests
+
+url = "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json"
+candles = requests.get(url, timeout=30).json()["data"]
+
+df = pd.DataFrame(candles)
+df["date"] = pd.to_datetime(df["t"]).dt.tz_convert("Asia/Tehran").dt.date
+df = df.set_index("date")[["open", "high", "low", "close"]]
+
+df["mean_30"] = df["close"].rolling(30).mean()
+print(df.tail())
+df.to_csv("usd.csv")</code></pre></div>
+<h3 id="types">نوع‌های TypeScript</h3>
+<div class="code" data-lang="js"><div class="code-head"><span class="code-title">TypeScript</span></div><pre dir="ltr" tabindex="0"><code>type Category =
+  | 'currency' | 'gold' | 'coin' | 'precious_metal' | 'crypto'
+  | 'commodity' | 'energy' | 'index' | 'other';
+
+interface Price {
+  symbol: string;
+  name_fa: string;
+  name_en: string;
+  category: Category;
+  market: string;
+  currency: 'IRT' | 'IRR' | 'USD' | 'POINTS';
+  unit: string;
+  unit_size: number;
+  price: number;
+  high: number;
+  low: number;
+  prev_close: number;
+  change: number;
+  change_pct: number;
+  open: number | null;
+  bid: number | null;
+  ask: number | null;
+  volume: number | null;
+  market_status: string | null;
+  timestamp: string;
+  timestamp_tehran: string;
+  timestamp_jalali: string;
+  checked_at: string;
+  source: string;
+  stale: boolean;
+  quality: string[];
+}
+
+interface Candle {
+  t: string;
+  t_tehran: string;
+  date_jalali: string;
+  open: number;
+  high: number;
+  low: number;
+  close: number;
+  volume: number | null;
+  ticks: number | null;
+  origin: 'source' | 'derived';
+  quality: string[];
+}
+
+// popular.json, binance.json
+interface PriceList {
+  data: Price[];
+  meta: { published_at: string };
+}
+
+// latest.json, latest-toman.json
+interface AllPrices {
+  data: { generated_at: string; categories: Record&lt;Category, Price[]&gt; };
+  meta: { published_at: string };
+}
+
+// history/{SYMBOL}.json
+interface History {
+  data: Candle[];
+  meta: { symbol: string; currency: Price['currency']; count: number; published_at: string };
+}</code></pre></div>
+</section>
+
+<section id="limits">
+<h2>چند وقت یک بار بگیریم؟</h2>
+<ul>
+<li>فایل‌ها هر ۳۰ دقیقه عوض می‌شوند؛ هر ۱۰ دقیقه یک بار گرفتن کافی است.</li>
+<li>هدر <code>ETag</code> پاسخ را نگه دارید و دفعهٔ بعد در <code>If-None-Match</code> بفرستید. اگر فایل عوض نشده باشد، جواب <code>304</code> است و چیزی دانلود نمی‌شود.</li>
+<li>GitHub دانلود بدون حساب را محدود می‌کند و عددش را اعلام نکرده است. اگر جواب <code>429</code> گرفتید، چند دقیقه صبر کنید.</li>
+<li>اگر اپلیکیشن شما کاربر زیادی دارد، بگذارید سرور خودتان فایل را بگیرد و به کاربران بدهد.</li>
+</ul>
+<p>این قیمت‌ها لحظه‌ای نیستند و برای معاملهٔ خودکار مناسب نیستند.</p>
+</section>
+
+<section id="sources">
+<h2>منبع قیمت‌ها</h2>
+<p>هر قیمت از منبعی می‌آید که برای آن نماد اولویت دارد. اگر آن منبع قطع شود یا قیمتش بی‌حرکت بماند و منبع دیگری قیمت تازه‌تری داشته باشد، قیمت از منبع بعدی می‌آید. نام منبع در فیلد <code>source</code> همان ردیف است و ممکن است از یک انتشار به انتشار بعدی عوض شود.</p>
+<div class="table-box"><table class="sources stack">
+<thead><tr><th scope="col"><code>source</code></th><th scope="col">منبع</th><th scope="col">برای چه</th><th scope="col">میزبان</th></tr></thead>
+<tbody>
+<tr><td><code>tgju</code></td><td>TGJU</td><td>بیشتر نمادها؛ و همهٔ فایل‌های تاریخچه</td><td>ایران</td></tr>
+<tr><td><code>nobitex</code> <code>wallex</code></td><td>نوبیتکس، والکس</td><td>رمزارز به ریال</td><td>ایران</td></tr>
+<tr><td><code>bitpin</code></td><td>بیت‌پین</td><td>پشتیبان رمزارز</td><td>ایران</td></tr>
+<tr><td><code>alanchand</code></td><td>الان‌چند</td><td>پشتیبان ارز، طلا، سکه و تتر</td><td>خارج</td></tr>
+<tr><td><code>bonbast</code></td><td>بن‌بست</td><td>پشتیبان ارز، طلا و سکه</td><td>خارج</td></tr>
+<tr><td><code>talair</code></td><td>tala.ir</td><td>پشتیبان طلا و سکه</td><td>ایران</td></tr>
+<tr><td><code>goldapps</code></td><td>شش پلتفرم آنلاین طلا</td><td>پشتیبان طلای ۱۸ عیار</td><td>ایران</td></tr>
+<tr><td><code>binance</code></td><td>بایننس</td><td>پشتیبان رمزارز به دلار؛ و نمادهای <code>BINANCE_*</code></td><td>خارج</td></tr>
+<tr><td><code>livedata</code></td><td>LiveData.ir</td><td>پشتیبان فلزات، انرژی، غلات، شاخص‌ها و جفت‌ارزهای جهانی</td><td>خارج</td></tr>
+<tr><td><code>iranmarket</code></td><td>محاسبهٔ خود ما</td><td>رمزارز به ریال، فقط وقتی هیچ منبع دیگری قیمت تازه ندارد</td><td>خارج</td></tr>
+</tbody>
+</table></div>
+</section>
+
+<section id="stability">
+<h2>چه چیزی عوض نمی‌شود</h2>
+<ul>
+<li>نام و مسیر فایل‌ها، نام و نوع فیلدها و شناسهٔ نمادها عوض یا حذف نمی‌شوند.</li>
+<li>ممکن است فیلد، نماد یا فایل تازه‌ای اضافه شود. کدتان چیزی را که نمی‌شناسد نادیده بگیرد.</li>
+<li>ترتیب ردیف‌ها و منبع هر قیمت ثابت نیست.</li>
+<li>یک نماد ممکن است مدتی قیمت نداشته باشد. پیش از خواندن <code>price</code> ببینید ردیف پیدا شده است.</li>
+</ul>
+</section>
+
+<section id="faq">
+<h2>پرسش‌های رایج</h2>
+<h3>چرا قیمت دلار یا تتر چند ساعت است عوض نشده؟</h3>
+<p>بازار آزاد ارز شب‌ها و روزهای تعطیل معامله ندارد. معاملهٔ تتر به تومان هم به دستور بانک مرکزی از ۲۳:۳۰ تا ۱۱:۳۰ در صرافی‌های ایرانی متوقف است و در این ساعت‌ها قیمتش کم یا هیچ تکان نمی‌خورد.</p>
+<h3>چرا قیمت با سایت دیگری فرق دارد؟</h3>
+<p>بازار آزاد یک نرخ واحد ندارد و هر منبع نرخ خودش را اعلام می‌کند. <code>source</code> و <code>timestamp</code> ردیف را با همان منبع مقایسه کنید؛ اگر اختلاف زیاد بود، <a href="#report">خبر بدهید</a>.</p>
+<h3>ریال یا تومان؟</h3>
+<p><code>latest.json</code> ریال است و <code>popular.json</code>، <code>latest-toman.json</code> و تاریخچه تومان. قیمت‌های دلاری در همهٔ فایل‌ها دلار می‌مانند.</p>
+<h3>می‌شود فقط یک قیمت را گرفت؟</h3>
+<p>نه؛ فایل‌ها ثابت‌اند و پارامتر جست‌وجو ندارند. اگر نمادتان در <code>popular.json</code> هست، همان را بگیرید که ۱ کیلوبایت است.</p>
+</section>
+
+<section id="license">
+<h2>شرایط استفاده</h2>
+<ul>
+<li>از طرف این پروژه، استفاده از داده‌ها رایگان و آزاد است؛ استفادهٔ تجاری و انتشار دوباره هم همین‌طور.</li>
+<li>آوردن نام، لوگو یا لینک ما اجباری نیست، ولی اگر لینک بدهید ممنون می‌شویم.</li>
+<li>دادهٔ بازار متعلق به تولیدکنندگان اصلی آن است و ما نمی‌توانیم از طرف آن‌ها اجازه بدهیم. اینکه کار شما به ذکر نام یا اجازهٔ آن‌ها نیاز دارد یا نه، به شرایط همان منبع بستگی دارد؛ منبع هر قیمت در فیلد <code>source</code> است.</li>
+<li>داده همان‌طور که هست ارائه می‌شود. دربارهٔ درستی، به‌روز بودن و در دسترس بودن همیشگی آن تضمینی نمی‌دهیم و مسئولیت استفاده با خود شماست.</li>
+<li>کد سایت، مستندات و مثال‌ها <a href="https://github.com/iran-market/iran-market.github.io/blob/main/LICENSE">مجوز MIT</a> دارند.</li>
+</ul>
+</section>
+
+<section id="report">
+<h2>گزارش مشکل</h2>
+<p>قیمت یا نامی اشتباه است، یا نمادی که لازم دارید نیست؟ یک <a href="https://github.com/iran-market/iran-market.github.io/issues/new">Issue</a> بسازید و شناسهٔ نماد، نام فایل و <code>meta.published_at</code> را بنویسید. فایل‌های پوشهٔ <code>data</code> خودکار ساخته می‌شوند، پس اصلاحشان با pull request ممکن نیست.</p>
+</section>
+      </main>
+    </div>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>قیمت‌ها فقط برای اطلاع‌رسانی‌اند و توصیهٔ خرید یا فروش نیستند.</p>
+        <nav aria-label="پیوندهای پایین صفحه">
+          <a href="../">صفحهٔ اصلی</a>
+          <a href="https://github.com/iran-market/iran-market.github.io/issues/new">گزارش مشکل</a>
+          <a href="https://github.com/iran-market/iran-market.github.io">گیت‌هاب</a>
+        </nav>
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status"></div>
+    <script type="module" src="../assets/docs.js?v=20261222"></script>
+  </body>
+</html>

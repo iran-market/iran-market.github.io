@@ -1,20 +1,32 @@
 # Iran Market Data
 
-Public, no-auth JSON files for current and historical Iranian market prices.
+> Free JSON files with Iranian market prices (free-market currencies, gold, coins, USDT and other crypto) and world metals, energy, grains and indexes. No key, no sign-up. Prices are published every 30 minutes; daily histories are rebuilt once a day.
 
-Use raw.githubusercontent.com URLs below for current data (about 5 minutes of cache). The optional
-jsDelivr form is https://cdn.jsdelivr.net/gh/iran-market/iran-market.github.io@main/data/{FILE},
-which can cache the main branch for about 12 hours.
+Base URL of every file: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/
 
-- Website and documentation: https://iran-market.github.io/
-- All latest prices in toman: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json
-- Curated popular prices: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json
-- Complete canonical symbol guide: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/symbols.json
-- Complete published-history directory: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/index.json
-- USD/IRR daily OHLC history: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json
-- Gold 18K/IRR daily OHLC history: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_18K_IRR.json
-- Emami coin/IRR daily OHLC history: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_IRR.json
-- USDT/IRR daily OHLC history: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDT_IRR.json
-- Manifest and update metadata: https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/manifest.json
+## Files
 
-Current-price files update every 30 minutes. Daily-history files update once per day. Sources: TGJU (primary; the only source of history files), Nobitex and Wallex (primary for crypto priced in IRR), Bitpin, Bonbast, alanchand and tala.ir (fallbacks). Bonbast and alanchand are hosted outside Iran: when sources hosted in Iran are unreachable (for example during an international internet shutdown), the items they cover are published from them for as long as their prices keep updating. Each item's `source` field names where that price came from; `meta.source` lists the sources of the items in that file, most items first (e.g. "TGJU, Nobitex, Wallex"), and is "TGJU" for history files and symbols.json. Prices are informational.
+- [popular.json](https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json): USD, EUR, GBP, 18K gold, Emami coin and USDT in toman. `data` is a list.
+- [latest-toman.json](https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json): every price, Iranian ones in toman. Rows are grouped: `data.categories.<category>[]`.
+- [latest.json](https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest.json): the same rows, Iranian prices in rial (10 rials are 1 toman). Same grouping.
+- [binance.json](https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/binance.json): Binance's own dollar prices, symbols `BINANCE_*`. `data` is a list.
+- [symbols.json](https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/symbols.json): every symbol with names, category, `has_latest` and `history_file`. `data` is a list.
+- [history/index.json](https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/index.json): the 128 symbols with a daily history, their currency and period.
+- [history/USD_IRR_FREE.json](https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json): example of `history/{SYMBOL}.json`; daily candles, oldest first.
+- [manifest.json](https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/manifest.json): every published file with row count and unit.
+
+## Reading a price
+
+- Find the row by `symbol`, e.g. `USD_IRR_FREE`, `EUR_IRR_FREE`, `GOLD_18K_IRR`, `COIN_EMAMI_IRR`, `USDT_IRR`, `BTC_USD`, `XAU_USD`.
+- Read the unit from `currency`: IRT toman, IRR rial, USD dollar, POINTS for indexes and ratios. World prices stay in USD in both latest files.
+- `stale: true` means the price is outdated. `timestamp` is the time of the price (UTC), `checked_at` the last time its source confirmed it, `meta.published_at` when the file was made.
+- `source` names where the price came from and may change between snapshots. File names, field names, types and symbols do not change; new ones may be added.
+- Candles have `t`, `t_tehran`, `date_jalali`, `open`, `high`, `low`, `close`; their currency is in `meta.currency`.
+- Raw GitHub caches a file for about 5 minutes. Fetching every 10 minutes is enough. Backup host, up to 12 hours behind: https://cdn.jsdelivr.net/gh/iran-market/iran-market.github.io@main/data/
+
+## Documentation
+
+- [Full documentation, in Persian](https://iran-market.github.io/docs/): every field, outages, samples for JavaScript, Python, PHP, WordPress, Google Sheets and pandas.
+- [README, with an English section](https://github.com/iran-market/iran-market.github.io#english)
+
+Prices are for information only. They belong to their original providers; the project itself puts no restriction on their use and gives no warranty.
