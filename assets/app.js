@@ -1,440 +1,524 @@
-/* global document, window */
+/* The home page: price board, price table, one price's details, history chart, code samples. */
 
-// Keep JSON traffic off GitHub Pages. Raw GitHub's shorter cache window is preferable
-// to the optional jsDelivr mirror for these frequently refreshed market snapshots.
-const PUBLIC_ROOT = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data';
-const DATA_ROOT = PUBLIC_ROOT;
-const POPULAR_SYMBOLS = new Set(['USD_IRR_FREE', 'GOLD_18K_IRR', 'COIN_EMAMI_IRR', 'USDT_IRR', 'EUR_IRR_FREE', 'GBP_IRR_FREE']);
+import { $, $$, RAW, ago, codeTabs, copy, currencyName, el, formatTime, getJson, highlight, icon, number, setupPage } from './common.js';
+import { createChart, plainDate } from './chart.js';
+import { historySnippets, priceSnippets, symbolSnippets } from './snippets.js';
 
+const POPULAR = ['USD_IRR_FREE', 'EUR_IRR_FREE', 'GBP_IRR_FREE', 'GOLD_18K_IRR', 'COIN_EMAMI_IRR', 'USDT_IRR'];
+const GROUPS = {
+  all: null,
+  currency: ['currency'],
+  gold: ['gold', 'coin', 'precious_metal'],
+  crypto: ['crypto'],
+  commodity: ['commodity'],
+  energy: ['energy'],
+  index: ['index'],
+  other: ['other'],
+};
+const CATEGORY_NAMES = {
+  currency: 'ارز', gold: 'طلا', coin: 'سکه', precious_metal: 'فلز گران‌بها', crypto: 'رمزارز',
+  commodity: 'کالا و فلز', energy: 'انرژی', index: 'شاخص و جفت‌ارز', other: 'سایر',
+};
+const SOURCE_NAMES = {
+  tgju: 'TGJU', nobitex: 'نوبیتکس', wallex: 'والکس', bitpin: 'بیت‌پین', bonbast: 'بن‌بست', alanchand: 'الان‌چند',
+  talair: 'tala.ir', binance: 'بایننس', livedata: 'LiveData.ir', goldapps: 'پلتفرم‌های آنلاین طلا', iranmarket: 'Iran Market',
+};
+const PAGE = 40;
+const HALF_HOUR = 30 * 60_000;
+// Raw GitHub caches a file for five minutes, so a new snapshot is looked for a bit later.
+const CACHE_MARGIN = 6 * 60_000;
+
+const params = new URLSearchParams(location.search);
 const state = {
-  all: [],
-  popular: [],
-  category: 'popular',
-  query: '',
-  historySymbol: 'USD_IRR_FREE',
-  historyRange: 365,
+  rows: [],
+  bySymbol: new Map(),
   history: new Map(),
-  historyDirectory: [],
-  endpoint: 'popular',
-  language: 'js',
-  symbols: [],
-  symbolQuery: '',
-  symbolCategory: 'all',
-  symbolLiveOnly: true,
-  symbolLimit: 80,
+  symbols: null,
+  group: GROUPS[params.get('c')] !== undefined ? params.get('c') : 'all',
+  query: params.get('q') ?? '',
+  show: 'fresh',
+  sort: 'default',
+  unit: 'toman',
+  limit: PAGE,
+  publishedAt: null,
+  reloadAt: 0,
 };
 
-const $ = (selector, root = document) => root.querySelector(selector);
-const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
-const faNumber = new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 2 });
-const faDateTime = new Intl.DateTimeFormat('fa-IR', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Tehran' });
-const escapeHtml = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' })[char]);
-const iconSvg = (name) => `<svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-${name}"></use></svg>`;
-
-async function json(path) {
-  const response = await fetch(path, { cache: 'no-store' });
-  if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
-  return response.json();
+/** Keeps the address in step with the page, so that a search or a price can be shared. */
+function remember(name, value) {
+  if (value) params.set(name, value);
+  else params.delete(name);
+  const query = params.toString();
+  window.history.replaceState(null, '', `${location.pathname}${query ? `?${query}` : ''}${location.hash}`);
 }
 
-function flattenSnapshot(payload) {
-  return Object.values(payload?.data?.categories ?? {}).flat();
+// ---- Values --------------------------------------------------------------------------------
+
+const RIAL_FIELDS = ['price', 'bid', 'ask', 'open', 'high', 'low', 'prev_close', 'change'];
+
+/** The row as latest.json has it (rial) or as latest-toman.json has it, by the unit picked. */
+function inUnit(row) {
+  if (state.unit === 'toman' || row.currency !== 'IRT') return row;
+  const rial = { ...row, currency: 'IRR' };
+  for (const field of RIAL_FIELDS) if (rial[field] != null) rial[field] = Number((rial[field] * 10).toPrecision(15));
+  return rial;
 }
 
-function showToast(message = 'کپی شد') {
-  const toast = $('#toast');
-  toast.querySelector('span').textContent = message;
-  toast.classList.add('show');
-  clearTimeout(showToast.timer);
-  showToast.timer = setTimeout(() => toast.classList.remove('show'), 1700);
+const hasName = (row) => Boolean(row.name_fa && row.name_fa !== row.symbol);
+const title = (row) => (hasName(row) ? row.name_fa : row.name_en || row.symbol);
+
+/** Folds spelling differences: Arabic letters, digits, half-spaces and letter case. */
+function fold(text) {
+  return text
+    .toLowerCase()
+    .replaceAll('ي', 'ی').replaceAll('ك', 'ک').replaceAll('ۀ', 'ه').replaceAll('ٔ', '').replaceAll('آ', 'ا')
+    .replace(/[۰-۹]/g, (digit) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(digit)))
+    .replaceAll('\u200c', '');
 }
 
-async function copy(text) {
-  try {
-    await navigator.clipboard.writeText(text);
-    showToast();
-  } catch {
-    const area = document.createElement('textarea');
-    area.value = text;
-    document.body.append(area);
-    area.select();
-    document.execCommand('copy');
-    area.remove();
-    showToast();
+function change(row) {
+  const value = row.change_pct;
+  if (value == null) return el('span', { class: 'change flat' }, '—');
+  const direction = value > 0 ? 'up' : value < 0 ? 'down' : 'flat';
+  const word = { up: 'افزایش', down: 'کاهش', flat: 'بدون تغییر' }[direction];
+  return el(
+    'span',
+    { class: `change ${direction}` },
+    direction !== 'flat' && icon(direction),
+    el('span', { class: 'sr-only' }, word),
+    ` ${number(Math.abs(value))}٪`,
+  );
+}
+
+function when(value) {
+  return el('time', { dateTime: value, title: formatTime(value) }, ago(value));
+}
+
+// ---- Board ---------------------------------------------------------------------------------
+
+function renderBoard(rows) {
+  for (const row of rows) {
+    const item = $(`#board [data-symbol="${row.symbol}"]`);
+    if (!item) continue;
+    $('.board-price', item).textContent = number(row.price);
+    $('.board-change', item).replaceChildren(change(row));
+    item.classList.toggle('is-stale', row.stale);
   }
 }
 
-function iconFor(symbol) {
-  const known = { USD_IRR_FREE: '$', EUR_IRR_FREE: '€', GBP_IRR_FREE: '£', GOLD_18K_IRR: 'Au', COIN_EMAMI_IRR: 'IR', USDT_IRR: '₮' };
-  return known[symbol] ?? symbol.split('_')[0].slice(0, 2);
+function renderFreshness() {
+  if (!state.publishedAt) return;
+  const next = (Math.floor(state.publishedAt / HALF_HOUR) + 1) * HALF_HOUR;
+  const clock = new Intl.DateTimeFormat('fa-IR', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Tehran' });
+  const late = Date.now() > next + 20 * 60_000;
+  $('#freshness').textContent = `آخرین انتشار: ${ago(state.publishedAt)}${late ? '' : `؛ انتشار بعدی حدود ساعت ${clock.format(next)}`}`;
+  $('#board-time').textContent = `به تومان، ساعت ${clock.format(state.publishedAt)} تهران`;
 }
 
-function categoryMatches(item, category) {
-  if (category === 'popular') return POPULAR_SYMBOLS.has(item.symbol);
-  if (category === 'all') return true;
-  if (category === 'gold') return ['gold', 'coin', 'precious_metal'].includes(item.category);
-  if (category === 'commodity') return ['commodity', 'energy', 'index'].includes(item.category);
-  return item.category === category;
+// ---- Table ---------------------------------------------------------------------------------
+
+/** Well-known prices first: the popular six, then the ones with a history file, then the named. */
+function rank(row) {
+  const popular = POPULAR.indexOf(row.symbol);
+  if (popular >= 0) return popular;
+  const history = state.history.get(row.symbol)?.rank;
+  if (history !== undefined) return 100 + history;
+  return hasName(row) ? 1000 : 2000;
 }
 
-function filteredQuotes() {
-  const source = state.category === 'popular' ? state.popular : state.all;
-  const query = state.query.trim().toLocaleLowerCase('fa');
-  return source.filter((item) => {
-    const categoryOk = state.category === 'popular' || categoryMatches(item, state.category);
-    const haystack = `${item.symbol} ${item.name_fa ?? ''} ${item.name_en ?? ''}`.toLocaleLowerCase('fa');
-    return categoryOk && (!query || haystack.includes(query));
+const SORTS = {
+  default: (a, b) => a.rank - b.rank || title(a.row).localeCompare(title(b.row), 'fa'),
+  up: (a, b) => b.row.change_pct - a.row.change_pct,
+  down: (a, b) => a.row.change_pct - b.row.change_pct,
+  recent: (a, b) => Date.parse(b.row.timestamp) - Date.parse(a.row.timestamp),
+};
+
+function matching() {
+  const words = fold(state.query).split(/\s+/).filter(Boolean);
+  const categories = GROUPS[state.group];
+  return state.rows.filter((row) => {
+    if (categories && !categories.includes(row.category)) return false;
+    if (!words.length) return true;
+    row.text ??= fold(`${row.symbol} ${row.symbol.replaceAll('_', ' ')} ${row.name_fa ?? ''} ${row.name_en ?? ''}`);
+    return words.every((word) => row.text.includes(word));
   });
 }
 
-function quoteCard(item) {
-  const change = Number(item.change_pct ?? 0);
-  const direction = change > 0 ? 'up' : change < 0 ? 'down' : 'flat';
-  const sign = change > 0 ? '+' : '';
-  const currency = item.currency === 'IRT' ? 'تومان' : item.currency === 'IRR' ? 'ریال' : item.currency;
-  return `<article class="market-card">
-    <div class="card-head">
-      <span class="symbol-icon">${escapeHtml(iconFor(item.symbol))}</span>
-      <span class="card-name"><b>${escapeHtml(item.name_fa || item.symbol)}</b><small>${escapeHtml(item.symbol)}</small></span>
-      <span class="change ${direction}">${sign}${faNumber.format(change)}%</span>
-    </div>
-    <div class="card-price">${item.price == null ? '—' : faNumber.format(item.price)} <small>${escapeHtml(currency)}</small></div>
-  </article>`;
+function visible(rows) {
+  if (state.show === 'symbols') return rows;
+  return rows.filter((row) => row.price != null && (state.show === 'all' || !row.stale));
 }
 
-function renderMarket() {
-  const items = filteredQuotes();
-  const grid = $('#market-grid');
-  grid.innerHTML = items.length ? items.slice(0, 12).map(quoteCard).join('') : '<div class="empty">نمادی با این عبارت پیدا نشد.</div>';
-  $('#result-count').textContent = items.length > 12 ? `نمایش ۱۲ مورد از ${faNumber.format(items.length)} نماد` : `${faNumber.format(items.length)} نماد`;
+function tableRow(original) {
+  const row = inUnit(original);
+  const priced = row.price != null;
+  const open = el('button', { type: 'button', class: 'row-open' }, title(row));
+  const line = el(
+    'tr',
+    { class: row.stale ? 'is-stale' : null },
+    el('td', { class: 'cell-name' }, open, el('code', {}, row.symbol)),
+    el('td', { class: 'cell-price' }, priced ? [number(row.price), ' ', el('small', {}, currencyName(row.currency))] : 'بدون قیمت'),
+    el('td', { class: 'cell-change' }, priced && change(row)),
+    el('td', { class: 'cell-range' }, priced && `${number(row.low)} تا ${number(row.high)}`),
+    el('td', { class: 'cell-time' }, priced && [when(row.timestamp), row.stale && el('span', { class: 'tag' }, 'قدیمی')]),
+    el('td', { class: 'cell-source' }, SOURCE_NAMES[row.source] ?? row.source ?? ''),
+  );
+  line.addEventListener('click', () => {
+    if (!String(getSelection())) openDetails(original);
+  });
+  return line;
 }
 
-function relativeFreshness(date) {
-  const minutes = Math.max(0, Math.round((Date.now() - date.getTime()) / 60000));
-  if (minutes < 2) return 'همین حالا به‌روزرسانی شده';
-  if (minutes < 60) return `${faNumber.format(minutes)} دقیقه پیش به‌روزرسانی شده`;
-  return `آخرین انتشار: ${faDateTime.format(date)}`;
-}
-
-async function loadMarkets() {
-  try {
-    const [snapshot, popular] = await Promise.all([
-      json(`${DATA_ROOT}/latest-toman.json`),
-      json(`${DATA_ROOT}/popular.json`),
-    ]);
-    state.all = flattenSnapshot(snapshot);
-    state.popular = popular.data ?? state.all.filter((item) => POPULAR_SYMBOLS.has(item.symbol));
-    const published = new Date(popular.meta?.published_at ?? snapshot.meta?.published_at ?? snapshot.data?.generated_at);
-    $('#freshness span:last-child').textContent = Number.isNaN(published.getTime()) ? 'دادهٔ بازار آماده است' : relativeFreshness(published);
-    $('#instrument-count').textContent = `+${faNumber.format(state.all.length)}`;
-    renderMarket();
-  } catch (error) {
-    $('#market-grid').innerHTML = '<div class="empty">دریافت داده موقتاً ممکن نیست؛ فایل JSON همچنان از لینک مستقیم قابل بررسی است.</div>';
-    $('#result-count').textContent = 'خطا در دریافت داده';
-    $('#freshness span:last-child').textContent = 'ارتباط با فایل داده برقرار نشد';
-    console.error('market data load failed', error);
+function renderTable() {
+  const found = matching();
+  const shown = visible(found);
+  // A spike is flagged as doubtful: it does not lead the biggest moves.
+  const doubtful = (row) => (row.quality?.includes('spike') || row.price == null ? 1 : 0);
+  const sorted = shown
+    .map((row) => ({ row, rank: rank(row) }))
+    .sort((a, b) => (state.sort === 'default' ? 0 : doubtful(a.row) - doubtful(b.row)) || SORTS[state.sort](a, b));
+  const hidden = found.length - shown.length;
+  const body = $('#rows');
+  if (sorted.length) {
+    body.replaceChildren(...sorted.slice(0, state.limit).map(({ row }) => tableRow(row)));
+  } else {
+    const message = hidden
+      ? [`قیمت تازه‌ای پیدا نشد، ولی ${number(hidden)} قیمت قدیمی هست. `, el('button', { type: 'button', class: 'link', onclick: showOld }, 'نشان بده')]
+      : 'چیزی پیدا نشد. نام فارسی، نام انگلیسی یا شناسه را امتحان کنید؛ مثلاً «درهم» یا AED.';
+    body.replaceChildren(el('tr', { class: 'row-empty' }, el('td', { colSpan: 6 }, message)));
   }
+  const kind = { fresh: 'قیمت تازه', all: 'قیمت', symbols: 'شناسه' }[state.show];
+  $('#count').textContent = `${number(sorted.length)} ${kind}${state.show === 'fresh' && hidden && sorted.length ? `؛ ${number(hidden)} قیمت قدیمی نشان داده نشده است` : ''}`;
+  $('#more').hidden = sorted.length <= state.limit;
 }
 
-const categoryNames = {
-  currency: 'ارز',
-  gold: 'طلا',
-  coin: 'سکه',
-  precious_metal: 'فلز گران‌بها',
-  crypto: 'رمزارز',
-  commodity: 'کالا',
-  energy: 'انرژی',
-  index: 'شاخص',
-  stock: 'سهام',
-  fund: 'صندوق',
-  bond: 'اوراق',
-  economic_indicator: 'شاخص اقتصادی',
-  other: 'سایر',
+function showOld() {
+  state.show = 'all';
+  $('#show').value = 'all';
+  renderTable();
+}
+
+function pressGroup() {
+  for (const button of $$('#groups button')) button.setAttribute('aria-pressed', String(button.dataset.group === state.group));
+}
+
+async function setShow(value) {
+  state.show = value;
+  state.limit = PAGE;
+  if (value === 'symbols' && !state.symbols) {
+    try {
+      state.symbols = (await getJson('symbols.json')).data.filter((item) => !state.bySymbol.has(item.symbol));
+      state.rows.push(...state.symbols);
+    } catch (error) {
+      console.error('symbols.json', error);
+      $('#count').textContent = 'فهرست شناسه‌ها دریافت نشد؛ کمی بعد دوباره امتحان کنید.';
+      return;
+    }
+  }
+  renderTable();
+}
+
+// ---- One price -----------------------------------------------------------------------------
+
+const QUALITY = {
+  spike: 'این قیمت پرش غیرعادی دارد و ممکن است اشتباه منبع باشد.',
+  ohlc_inconsistent: 'بیشترین و کمترین قیمت این نماد در منبع با هم نمی‌خوانند.',
 };
 
-function categoryName(category) {
-  return categoryNames[category] ?? category;
+function facts(row) {
+  const unit = currencyName(row.currency);
+  const list = [
+    ['زمان قیمت', [when(row.timestamp), ` (${formatTime(row.timestamp)})`]],
+    ['آخرین بررسی', when(row.checked_at)],
+    ['قیمت روز قبل', `${number(row.prev_close)} ${unit}`],
+    ['منبع', SOURCE_NAMES[row.source] ?? row.source],
+    ['دسته', CATEGORY_NAMES[row.category] ?? row.category],
+  ];
+  return el('dl', { class: 'facts' }, list.map(([name, value]) => el('div', {}, el('dt', {}, name), el('dd', {}, value))));
 }
 
-function filteredSymbols() {
-  const query = state.symbolQuery.trim().toLocaleLowerCase('fa');
-  return state.symbols.filter((item) => {
-    if (state.symbolLiveOnly && !item.has_latest) return false;
-    if (state.symbolCategory !== 'all' && item.category !== state.symbolCategory) return false;
-    const haystack = `${item.symbol} ${item.name_fa ?? ''} ${item.name_en ?? ''}`.toLocaleLowerCase('fa');
-    return !query || haystack.includes(query);
-  });
+function dayRange(row) {
+  if (!(row.high > row.low)) return null;
+  const share = Math.max(0, Math.min(1, (row.price - row.low) / (row.high - row.low)));
+  return el(
+    'div',
+    { class: 'day-range' },
+    el('span', {}, 'کمترین ', el('b', {}, number(row.low))),
+    el('span', { class: 'day-track', style: `--at: ${(share * 100).toFixed(1)}%` }),
+    el('span', {}, 'بیشترین ', el('b', {}, number(row.high))),
+  );
 }
 
-function symbolRow(item) {
-  const name = item.name_fa || item.name_en;
-  const unit = item.currency === 'IRR' ? 'ریال' : item.currency;
-  const latest = item.has_latest
-    ? `<a class="data-badge live" href="${PUBLIC_ROOT}/latest.json">${iconSvg('activity')}قیمت فعلی</a>`
-    : `<span class="data-badge muted">${iconSvg('circle-x')}بدون قیمت فعلی</span>`;
-  const history = item.history_file
-    ? ` <a class="data-badge history" href="${PUBLIC_ROOT}/${escapeHtml(item.history_file)}">${iconSvg('history')}تاریخچه</a>`
-    : '';
-  return `<tr>
-    <td><code>${escapeHtml(item.symbol)}</code></td>
-    <td>${name ? escapeHtml(name) : '<span class="unresolved-name">نام حل‌نشده</span>'}</td>
-    <td>${escapeHtml(categoryName(item.category))}</td>
-    <td><span dir="ltr">${escapeHtml(unit)}</span></td>
-    <td>${latest}${history}</td>
-  </tr>`;
+function staleNote(row) {
+  if (!row.stale) return null;
+  const unreachable = state.publishedAt - Date.parse(row.checked_at) > 15 * 60_000;
+  return el('p', { class: 'note' }, unreachable
+    ? 'منبع این قیمت فعلاً در دسترس نیست و آخرین قیمت دریافت‌شده نشان داده می‌شود.'
+    : 'این قیمت مدت زیادی است در منبع عوض نشده است.');
 }
 
-function renderSymbols() {
-  const items = filteredSymbols();
-  const visible = items.slice(0, state.symbolLimit);
-  $('#symbols-body').innerHTML = visible.length
-    ? visible.map(symbolRow).join('')
-    : '<tr><td colspan="5">نمادی با این فیلتر پیدا نشد.</td></tr>';
-  $('#symbol-summary').textContent = `${faNumber.format(items.length)} شناسه مطابق فیلتر؛ ${faNumber.format(state.symbols.filter((item) => item.has_latest).length)} شناسه دارای قیمت فعلی`;
-  $('#symbols-more').hidden = visible.length >= items.length;
+function openDetails(original) {
+  const row = inUnit(original);
+  const { text, ...record } = row;
+  const dialog = $('#details');
+  const history = state.history.get(row.symbol);
+  const json = el('code', {}, JSON.stringify(record, null, 2));
+  highlight(json, 'json');
+  const file = state.unit === 'rial' ? 'latest.json' : POPULAR.includes(row.symbol) ? 'popular.json' : 'latest-toman.json';
+  const priced = row.price != null;
+  $('#details-body').replaceChildren(...[
+    el('h2', { id: 'details-title' }, title(row)),
+    el('button', { type: 'button', class: 'symbol-copy', onclick: () => copy(row.symbol), title: 'کپی شناسه' }, el('code', {}, row.symbol), icon('copy')),
+    priced
+      ? el('p', { class: 'details-price' }, el('strong', {}, number(row.price)), ` ${currencyName(row.currency)} `, change(row))
+      : el('p', { class: 'note' }, 'این شناسه الان قیمت ندارد و در فایل‌های قیمت نیست.'),
+    priced && dayRange(row),
+    priced && staleNote(row),
+    ...(row.quality ?? []).filter((flag) => QUALITY[flag]).map((flag) => el('p', { class: 'note' }, QUALITY[flag])),
+    priced && facts(row),
+    history && el(
+      'p',
+      { class: 'details-links' },
+      el('button', { type: 'button', class: 'button', onclick: () => { dialog.close(); chartFor(row.symbol, true); } }, icon('chart'), 'نمودار تاریخچه'),
+      el('a', { class: 'button', href: `${RAW}/history/${row.symbol}.json` }, icon('file-json'), 'فایل تاریخچه'),
+    ),
+    priced && el('h3', {}, 'کد گرفتن این قیمت'),
+    priced && codeTabs(priceSnippets(file, row.symbol)),
+    el('details', { class: 'record' }, el('summary', {}, priced ? `این ردیف در ${file}` : 'این ردیف در symbols.json'), el('pre', { dir: 'ltr', tabIndex: 0 }, json)),
+  ].filter(Boolean));
+  remember('s', row.symbol);
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
 }
 
-async function loadSymbols() {
-  try {
-    const payload = await json(`${DATA_ROOT}/symbols.json`);
-    state.symbols = [...(payload.data ?? [])].sort((a, b) => {
-      const aNamed = Boolean(a.name_fa || a.name_en);
-      const bNamed = Boolean(b.name_fa || b.name_en);
-      if (aNamed !== bNamed) return aNamed ? -1 : 1;
-      return a.category.localeCompare(b.category) || a.symbol.localeCompare(b.symbol);
-    });
-    const select = $('#symbol-category');
-    const categories = [...new Set(state.symbols.map((item) => item.category))].sort();
-    select.insertAdjacentHTML(
-      'beforeend',
-      categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(categoryName(category))}</option>`).join(''),
-    );
-    renderSymbols();
-  } catch (error) {
-    $('#symbols-body').innerHTML = '<tr><td colspan="5">دریافت راهنمای نمادها موقتاً ممکن نیست.</td></tr>';
-    $('#symbol-summary').textContent = 'خطا در دریافت symbols.json';
-    $('#symbols-more').hidden = true;
-    console.error('symbol catalog load failed', error);
-  }
+// ---- Chart ---------------------------------------------------------------------------------
+
+const chart = { symbol: 'USD_IRR_FREE', days: 365, log: false, candles: [], currency: '', wanted: null };
+let plot;
+
+function chartRange() {
+  if (chart.days === 'all') return chart.candles;
+  const from = Date.now() - chart.days * 86_400_000;
+  return chart.candles.filter((candle) => Date.parse(candle.t) >= from);
 }
 
-const historyNames = new Map([
-  ['USD_IRR_FREE', 'دلار آزاد'],
-  ['GOLD_18K_IRR', 'طلای ۱۸ عیار'],
-  ['COIN_EMAMI_IRR', 'سکه امامی'],
-  ['USDT_IRR', 'تتر'],
-]);
-
-function historyLabel(symbol) {
-  return historyNames.get(symbol) ?? symbol;
-}
-
-function historyCurrency(symbol) {
-  const entry = state.historyDirectory.find((item) => item.symbol === symbol);
-  const currency = entry?.currency ?? state.history.get(symbol)?.meta?.currency;
-  if (currency === 'IRT') return 'تومان';
-  if (currency === 'IRR') return 'ریال';
-  return currency || '';
-}
-
-function chartPoints() {
-  const all = state.history.get(state.historySymbol)?.data ?? [];
-  if (state.historyRange === 'all') return all;
-  return all.slice(-Number(state.historyRange));
-}
-
-function drawChart() {
-  const canvas = $('#history-chart');
-  const wrap = canvas.parentElement;
-  const points = chartPoints().filter((item) => Number.isFinite(Number(item.close)));
-  const ratio = Math.min(window.devicePixelRatio || 1, 2);
-  const width = Math.max(300, wrap.clientWidth);
-  const height = Math.max(220, wrap.clientHeight);
-  canvas.width = width * ratio;
-  canvas.height = height * ratio;
-  const ctx = canvas.getContext('2d');
-  ctx.scale(ratio, ratio);
-  ctx.clearRect(0, 0, width, height);
+function renderChart() {
+  const points = chartRange();
+  const name = $('#chart-symbol').selectedOptions[0]?.textContent ?? chart.symbol;
+  plot.draw(points, { currency: chart.currency, log: chart.log, name });
+  const unit = currencyName(chart.currency);
+  const summary = $('#chart-summary');
   if (points.length < 2) {
-    ctx.fillStyle = '#91a49d';
-    ctx.font = '13px Vazirmatn';
-    ctx.textAlign = 'center';
-    ctx.fillText('دادهٔ کافی برای نمودار موجود نیست', width / 2, height / 2);
+    summary.replaceChildren();
     return;
   }
-
-  const values = points.map((item) => Number(item.close));
-  let min = Math.min(...values);
-  let max = Math.max(...values);
-  const padding = Math.max((max - min) * 0.08, 1);
-  min -= padding;
-  max += padding;
-  const x = (index) => 10 + (index / (points.length - 1)) * (width - 20);
-  const y = (value) => 8 + ((max - value) / (max - min)) * (height - 22);
-
-  ctx.strokeStyle = 'rgba(224,255,237,.065)';
-  ctx.lineWidth = 1;
-  for (let row = 1; row < 5; row += 1) {
-    const gy = (height / 5) * row;
-    ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(width, gy); ctx.stroke();
-  }
-
-  const area = ctx.createLinearGradient(0, 0, 0, height);
-  area.addColorStop(0, 'rgba(185,255,102,.28)');
-  area.addColorStop(1, 'rgba(185,255,102,0)');
-  ctx.beginPath();
-  points.forEach((item, index) => index ? ctx.lineTo(x(index), y(Number(item.close))) : ctx.moveTo(x(index), y(Number(item.close))));
-  ctx.lineTo(width - 10, height); ctx.lineTo(10, height); ctx.closePath();
-  ctx.fillStyle = area; ctx.fill();
-
-  ctx.beginPath();
-  points.forEach((item, index) => index ? ctx.lineTo(x(index), y(Number(item.close))) : ctx.moveTo(x(index), y(Number(item.close))));
-  ctx.strokeStyle = '#b9ff66'; ctx.lineWidth = 2; ctx.lineJoin = 'round'; ctx.stroke();
-  canvas._chart = { points, x, y, width };
-
   const last = points.at(-1);
-  $('#chart-name').textContent = historyLabel(state.historySymbol);
-  $('#chart-price').textContent = `${faNumber.format(last.close)} ${historyCurrency(state.historySymbol)}`.trim();
-  $('#chart-start').textContent = points[0].date_jalali ?? points[0].t.slice(0, 10);
-  $('#chart-end').textContent = last.date_jalali ?? last.t.slice(0, 10);
+  const low = points.reduce((a, b) => (b.low < a.low ? b : a));
+  const high = points.reduce((a, b) => (b.high > a.high ? b : a));
+  const moved = points[0].close > 0 ? ((last.close - points[0].close) / points[0].close) * 100 : null;
+  const item = (label, value, detail) => el('div', {}, el('dt', {}, label), el('dd', {}, value, detail && el('small', {}, detail)));
+  summary.replaceChildren(
+    item('آخرین', `${number(last.close)} ${unit}`, plainDate(last.date_jalali)),
+    item('تغییر در این بازه', change({ change_pct: moved == null ? null : Math.round(moved * 100) / 100 })),
+    item('کمترین', number(low.low), plainDate(low.date_jalali)),
+    item('بیشترین', number(high.high), plainDate(high.date_jalali)),
+  );
+  $('#chart-table').replaceChildren(...points.slice(-15).reverse().map((candle) => el(
+    'tr',
+    {},
+    el('td', {}, plainDate(candle.date_jalali)),
+    ...['open', 'high', 'low', 'close'].map((field) => el('td', {}, number(candle[field]))),
+  )));
 }
 
-async function loadHistory(symbol) {
-  state.historySymbol = symbol;
-  if (!state.history.has(symbol)) {
-    try {
-      const payload = await json(`${DATA_ROOT}/history/${symbol}.json`);
-      state.history.set(symbol, payload);
-    } catch (error) {
-      state.history.set(symbol, { data: [], meta: {} });
-      console.error('history load failed', error);
-    }
+async function loadChart(symbol) {
+  chart.symbol = symbol;
+  chart.wanted = symbol;
+  const host = $('#chart');
+  host.setAttribute('aria-busy', 'true');
+  $('#chart-json').href = `${RAW}/history/${symbol}.json`;
+  try {
+    const payload = await getJson(`history/${symbol}.json`);
+    // Another symbol may have been picked meanwhile.
+    if (chart.wanted !== symbol) return;
+    chart.candles = payload.data;
+    chart.currency = payload.meta.currency;
+    renderChart();
+  } catch (error) {
+    if (chart.wanted !== symbol) return;
+    console.error('history', error);
+    host.replaceChildren(el('p', { class: 'empty' }, 'تاریخچه دریافت نشد؛ کمی بعد دوباره امتحان کنید.'));
+  } finally {
+    if (chart.wanted === symbol) host.removeAttribute('aria-busy');
   }
-  drawChart();
 }
 
-function chartHover(event) {
-  const chart = event.currentTarget._chart;
-  const tooltip = $('#chart-tooltip');
-  if (!chart?.points?.length) return;
-  const rect = event.currentTarget.getBoundingClientRect();
-  const relativeX = Math.max(0, Math.min(rect.width, event.clientX - rect.left));
-  const index = Math.round((relativeX / rect.width) * (chart.points.length - 1));
-  const point = chart.points[index];
-  tooltip.innerHTML = `<b>${faNumber.format(point.close)} ${escapeHtml(historyCurrency(state.historySymbol))}</b><br><span>${escapeHtml(point.date_jalali ?? point.t.slice(0, 10))}</span>`;
-  tooltip.style.display = 'block';
-  tooltip.style.left = `${Math.min(relativeX + 12, rect.width - 145)}px`;
-  tooltip.style.top = `${Math.max(8, event.clientY - rect.top - 48)}px`;
+function chartFor(symbol, scroll = false) {
+  $('#chart-symbol').value = symbol;
+  remember('h', symbol === 'USD_IRR_FREE' ? null : symbol);
+  if (scroll) $('#history').scrollIntoView();
+  return loadChart(symbol);
 }
 
-const endpointPaths = {
-  popular: 'popular.json',
-  latest: 'latest-toman.json',
-  symbols: 'symbols.json',
-  histories: 'history/index.json',
-  usd: 'history/USD_IRR_FREE.json',
-  gold: 'history/GOLD_18K_IRR.json',
+function downloadCsv() {
+  if (!chart.candles.length) return;
+  const lines = chart.candles.map((candle) => [
+    candle.t_tehran.slice(0, 10), candle.date_jalali, candle.open, candle.high, candle.low, candle.close,
+  ].join(','));
+  // The byte order mark makes Excel read the file as UTF-8.
+  const blob = new Blob(['\ufeffdate,date_jalali,open,high,low,close\r\n', lines.join('\r\n'), '\r\n'], { type: 'text/csv' });
+  const link = el('a', { href: URL.createObjectURL(blob), download: `${chart.symbol}-daily.csv` });
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
+}
+
+async function loadHistoryIndex() {
+  const { data } = await getJson('history/index.json');
+  data.forEach((entry, index) => state.history.set(entry.symbol, { ...entry, rank: index }));
+  const select = $('#chart-symbol');
+  const groups = new Map();
+  for (const entry of data) {
+    if (!groups.has(entry.category)) groups.set(entry.category, el('optgroup', { label: CATEGORY_NAMES[entry.category] ?? entry.category }));
+    groups.get(entry.category).append(el('option', { value: entry.symbol }, entry.name_fa ?? entry.name_en ?? entry.symbol));
+  }
+  select.replaceChildren(...groups.values());
+  const wanted = params.get('h');
+  select.value = state.history.has(wanted) ? wanted : chart.symbol;
+  chart.symbol = select.value;
+  $('#history-count').textContent = number(data.length);
+}
+
+// ---- Files ---------------------------------------------------------------------------------
+
+const FILE_SNIPPETS = {
+  'popular.json': () => priceSnippets('popular.json', 'USD_IRR_FREE'),
+  'latest-toman.json': () => priceSnippets('latest-toman.json', 'AED_IRR_FREE'),
+  'latest.json': () => priceSnippets('latest.json', 'AED_IRR_FREE'),
+  'history/USD_IRR_FREE.json': () => historySnippets('USD_IRR_FREE'),
+  'symbols.json': () => symbolSnippets(),
 };
 
-async function loadHistoryDirectory() {
+function renderFile() {
+  const file = $('#files input:checked').value;
+  $('#file-code').replaceChildren(codeTabs(FILE_SNIPPETS[file]()));
+}
+
+// ---- Loading -------------------------------------------------------------------------------
+
+async function loadPrices() {
+  state.reloadAt = Date.now() + CACHE_MARGIN;
   try {
-    const payload = await json(`${DATA_ROOT}/history/index.json`);
-    state.historyDirectory = [...(payload.data ?? [])].sort((a, b) => {
-      const categoryOrder = ['currency', 'gold', 'coin', 'precious_metal', 'crypto', 'energy', 'commodity', 'index'];
-      const categoryDiff = categoryOrder.indexOf(a.category) - categoryOrder.indexOf(b.category);
-      return categoryDiff || historyLabel(a.symbol).localeCompare(historyLabel(b.symbol), 'fa');
-    });
-    for (const item of state.historyDirectory) {
-      historyNames.set(item.symbol, item.name_fa || item.name_en || item.symbol);
-    }
-    const select = $('#history-symbol');
-    select.innerHTML = '';
-    const grouped = new Map();
-    for (const item of state.historyDirectory) {
-      const category = item.category || 'other';
-      if (!grouped.has(category)) grouped.set(category, []);
-      grouped.get(category).push(item);
-    }
-    for (const [category, items] of grouped) {
-      const group = document.createElement('optgroup');
-      group.label = categoryName(category);
-      for (const item of items) {
-        const option = document.createElement('option');
-        option.value = item.symbol;
-        option.textContent = historyLabel(item.symbol);
-        option.selected = item.symbol === state.historySymbol;
-        group.append(option);
-      }
-      select.append(group);
-    }
+    const popular = await getJson('popular.json');
+    state.publishedAt = Date.parse(popular.meta.published_at);
+    renderBoard(popular.data);
+    renderFreshness();
+    const snapshot = await getJson('latest-toman.json');
+    state.rows = Object.values(snapshot.data.categories).flat();
+    state.bySymbol = new Map(state.rows.map((row) => [row.symbol, row]));
+    if (state.symbols) state.rows.push(...state.symbols.filter((item) => !state.bySymbol.has(item.symbol)));
+    renderTable();
+    const next = (Math.floor(state.publishedAt / HALF_HOUR) + 1) * HALF_HOUR + CACHE_MARGIN;
+    state.reloadAt = Math.max(state.reloadAt, next);
   } catch (error) {
-    console.error('history directory load failed', error);
+    console.error('prices', error);
+    if (!state.publishedAt) $('#freshness').textContent = 'قیمت‌ها دریافت نشد؛ اتصال خود را بررسی کنید.';
+    if (!state.rows.length) {
+      $('#rows').replaceChildren(el('tr', { class: 'row-empty' }, el('td', { colSpan: 6 },
+        'قیمت‌ها دریافت نشد. ', el('button', { type: 'button', class: 'link', onclick: loadPrices }, 'دوباره امتحان کن'))));
+      $('#count').textContent = '';
+    }
   }
 }
 
-function usageSnippet() {
-  const url = `${PUBLIC_ROOT}/${endpointPaths[state.endpoint]}`;
-  if (state.language === 'python') return `import requests\n\npayload = requests.get(\n    "${url}",\n    timeout=15,\n).json()\n\nprint(payload["data"][0])`;
-  if (state.language === 'curl') return `curl --fail --silent \\\n  '${url}' | jq '.data[0]'`;
-  return `const response = await fetch(\n  '${url}'\n);\nconst payload = await response.json();\n\nconsole.log(payload.data[0]);`;
+function tick() {
+  if (document.hidden) return;
+  renderFreshness();
+  if (Date.now() > state.reloadAt) loadPrices();
 }
 
-function renderUsage() {
-  $('#usage-code').textContent = usageSnippet();
+function bind() {
+  const search = $('#search');
+  search.value = state.query;
+  search.addEventListener('input', () => {
+    state.query = search.value;
+    state.limit = PAGE;
+    remember('q', state.query.trim());
+    renderTable();
+  });
+  $('#groups').addEventListener('click', (event) => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    state.group = button.dataset.group;
+    state.limit = PAGE;
+    remember('c', state.group === 'all' ? null : state.group);
+    pressGroup();
+    renderTable();
+  });
+  $('#show').addEventListener('change', (event) => setShow(event.target.value));
+  $('#sort').addEventListener('change', (event) => {
+    state.sort = event.target.value;
+    state.limit = PAGE;
+    renderTable();
+  });
+  $('#units').addEventListener('change', (event) => {
+    state.unit = event.target.value;
+    renderTable();
+  });
+  $('#more').addEventListener('click', () => {
+    state.limit += PAGE;
+    renderTable();
+  });
+  $('#board').addEventListener('click', (event) => {
+    const row = state.bySymbol.get(event.target.closest('[data-symbol]')?.dataset.symbol);
+    if (row) openDetails(row);
+  });
+
+  const dialog = $('#details');
+  dialog.addEventListener('close', () => remember('s', null));
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog || event.target.closest('.dialog-close')) dialog.close();
+  });
+
+  $('#chart-symbol').addEventListener('change', (event) => chartFor(event.target.value));
+  $('#chart-range').addEventListener('change', (event) => {
+    chart.days = event.target.value === 'all' ? 'all' : Number(event.target.value);
+    renderChart();
+  });
+  $('#chart-log').addEventListener('change', (event) => {
+    chart.log = event.target.checked;
+    renderChart();
+  });
+  $('#chart-csv').addEventListener('click', downloadCsv);
+  $('#files').addEventListener('change', renderFile);
+
+  let width = 0;
+  new ResizeObserver(([entry]) => {
+    if (Math.abs(entry.contentRect.width - width) < 2) return;
+    width = entry.contentRect.width;
+    if (chart.candles.length) renderChart();
+  }).observe($('#chart'));
+  document.addEventListener('visibilitychange', tick);
+  setInterval(tick, 60_000);
 }
 
-function bindEvents() {
-  $$('.tab').forEach((button) => button.addEventListener('click', () => {
-    $$('.tab').forEach((item) => item.classList.remove('active'));
-    button.classList.add('active');
-    state.category = button.dataset.category;
-    renderMarket();
-  }));
-  $('#market-search').addEventListener('input', (event) => { state.query = event.target.value; renderMarket(); });
-  $('#symbol-search').addEventListener('input', (event) => {
-    state.symbolQuery = event.target.value;
-    state.symbolLimit = 80;
-    renderSymbols();
-  });
-  $('#symbol-category').addEventListener('change', (event) => {
-    state.symbolCategory = event.target.value;
-    state.symbolLimit = 80;
-    renderSymbols();
-  });
-  $('#symbol-live-only').addEventListener('change', (event) => {
-    state.symbolLiveOnly = event.target.checked;
-    state.symbolLimit = 80;
-    renderSymbols();
-  });
-  $('#symbols-more').addEventListener('click', () => {
-    state.symbolLimit += 80;
-    renderSymbols();
-  });
-  $('#history-symbol').addEventListener('change', (event) => loadHistory(event.target.value));
-  $$('.chart-range button').forEach((button) => button.addEventListener('click', () => {
-    $$('.chart-range button').forEach((item) => item.classList.remove('active'));
-    button.classList.add('active');
-    state.historyRange = button.dataset.range === 'all' ? 'all' : Number(button.dataset.range);
-    drawChart();
-  }));
-  $('#history-chart').addEventListener('mousemove', chartHover);
-  $('#history-chart').addEventListener('mouseleave', () => { $('#chart-tooltip').style.display = 'none'; });
-  $$('.endpoint').forEach((button) => button.addEventListener('click', () => {
-    $$('.endpoint').forEach((item) => item.classList.remove('active'));
-    button.classList.add('active'); state.endpoint = button.dataset.endpoint; renderUsage();
-  }));
-  $$('.language-tabs button').forEach((button) => button.addEventListener('click', () => {
-    $$('.language-tabs button').forEach((item) => item.classList.remove('active'));
-    button.classList.add('active'); state.language = button.dataset.lang; renderUsage();
-  }));
-  $$('[data-copy]').forEach((button) => button.addEventListener('click', () => copy(button.dataset.copy)));
-  $('#copy-usage').addEventListener('click', () => copy(usageSnippet()));
-  let resizeTimer;
-  window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(drawChart, 120); });
-}
+setupPage();
+plot = createChart($('#chart'));
+pressGroup();
+bind();
+renderFile();
 
-bindEvents();
-renderUsage();
-loadMarkets();
-loadSymbols();
-loadHistoryDirectory().finally(() => loadHistory(state.historySymbol));
+const indexed = loadHistoryIndex().catch((error) => console.error('history index', error));
+const priced = loadPrices();
+Promise.all([indexed, priced]).then(() => {
+  // The index orders the table and says which prices have a chart.
+  if (state.rows.length) renderTable();
+  const row = state.bySymbol.get(params.get('s'));
+  if (row) openDetails(row);
+});
+
+// The history file is the largest one: it is read once the chart is near the screen.
+new IntersectionObserver((entries, observer) => {
+  if (!entries.some((entry) => entry.isIntersecting)) return;
+  observer.disconnect();
+  indexed.then(() => loadChart(chart.symbol));
+}, { rootMargin: '400px' }).observe($('#history'));

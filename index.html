@@ -1,42 +1,47 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<html lang="fa" dir="rtl" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>API رایگان قیمت دلار، طلا و سکه | Iran Market Data</title>
     <meta
       name="description"
-      content="API و فایل JSON رایگان قیمت لحظه‌ای دلار، طلا، سکه، تتر و تاریخچه بازار ایران؛ بدون ثبت‌نام و مناسب JavaScript، Python و اپلیکیشن‌ها."
-    />
-    <meta
-      name="keywords"
-      content="API رایگان قیمت دلار, API قیمت طلا, قیمت لحظه ای سکه, JSON قیمت ارز, تاریخچه قیمت دلار, Iran market API, free currency API Iran, TGJU API"
+      content="API رایگان قیمت دلار، یورو، طلا، سکه، تتر و رمزارز در فایل‌های JSON، با تاریخچهٔ روزانه؛ بدون ثبت‌نام و کلید، آمادهٔ استفاده در JavaScript، Python، PHP و اپلیکیشن‌ها."
     />
     <meta name="author" content="Iran Market" />
     <meta name="google-site-verification" content="ldW4rFqDgbdR46jFqGJREjSHYkQdgPwjdxbTS6_ZxFs" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <meta name="theme-color" content="#08110f" />
     <link rel="canonical" href="https://iran-market.github.io/" />
-    <link rel="icon" href="assets/favicon.png" type="image/svg+xml" />
+    <link rel="icon" href="assets/icon-48.png" sizes="48x48" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
     <link rel="manifest" href="site.webmanifest" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="fa_IR" />
-    <meta property="og:title" content="دادهٔ رایگان بازار ایران؛ دلار، طلا، سکه و تاریخچه" />
+    <meta property="og:title" content="API رایگان قیمت دلار، طلا، سکه و بازار ایران" />
     <meta
       property="og:description"
-      content="فایل‌های JSON رایگان و آمادهٔ استفاده برای توسعه‌دهندگان، با به‌روزرسانی خودکار هر ۳۰ دقیقه."
+      content="فایل‌های JSON رایگان با قیمت‌های روز و تاریخچهٔ روزانه؛ هر ۳۰ دقیقه به‌روز می‌شوند."
     />
     <meta property="og:url" content="https://iran-market.github.io/" />
     <meta property="og:site_name" content="Iran Market Data" />
-    <meta name="twitter:card" content="summary" />
-    <link rel="stylesheet" href="assets/styles.css" />
+    <meta property="og:image" content="https://iran-market.github.io/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch {}
+    </script>
+    <link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
+    <link rel="stylesheet" href="assets/styles.css?v=20261222" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Dataset",
         "name": "Iran Market Data",
         "alternateName": "API رایگان قیمت دلار و طلا",
-        "description": "قیمت لحظه‌ای و تاریخچه دلار، طلا، سکه و ارزهای دیجیتال بازار ایران در قالب JSON",
+        "description": "قیمت روز و تاریخچهٔ روزانهٔ دلار، طلا، سکه، ارز، رمزارز و کالا در بازار ایران در قالب JSON، با به‌روزرسانی هر ۳۰ دقیقه",
         "url": "https://iran-market.github.io/",
         "isAccessibleForFree": true,
         "creator": { "@type": "Organization", "name": "Iran Market" },
@@ -84,200 +89,261 @@
     </script>
   </head>
   <body>
-    <div class="ambient ambient-one" aria-hidden="true"></div>
-    <div class="ambient ambient-two" aria-hidden="true"></div>
-
-    <header class="topbar shell">
-      <a class="brand" href="#top" aria-label="Iran Market Data">
-        <img src="assets/logo.webp" alt="ایران مارکت" width="150">
-      </a>
-      <nav aria-label="منوی اصلی">
-        <a href="#prices"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-activity"></use></svg>قیمت‌ها</a>
-        <a href="#symbols"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-tags"></use></svg>راهنمای نمادها</a>
-        <a href="#history"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-history"></use></svg>تاریخچه</a>
-        <a href="#docs"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-book-open"></use></svg>راهنما</a>
-        <a class="github-link" href="https://github.com/iran-market/iran-market.github.io"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg>GitHub</a>
-      </nav>
+    <a class="skip" href="#main">رفتن به محتوا</a>
+    <header class="site-head">
+      <div class="wrap head-row">
+        <a class="brand" href="./"><img src="assets/logo.webp" alt="ایران مارکت" width="132" height="35" /></a>
+        <nav class="head-nav" aria-label="بخش‌های سایت">
+          <a href="#prices">قیمت‌ها</a>
+          <a href="#history">نمودار</a>
+          <a href="#start">شروع سریع</a>
+          <a href="docs/">مستندات</a>
+        </nav>
+        <div class="head-tools">
+          <button class="tool" id="theme" type="button" aria-label="حالت روشن"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-sun"></use></svg></button>
+          <a class="tool" href="https://github.com/iran-market/iran-market.github.io" aria-label="مخزن گیت‌هاب" title="مخزن گیت‌هاب"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg></a>
+        </div>
+      </div>
     </header>
 
-    <main id="top">
-      <section class="hero shell">
-        <div class="hero-copy">
-          <div class="eyebrow"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-braces"></use></svg> دادهٔ باز برای توسعه‌دهندگان</div>
-          <h1>قیمت بازار ایران،<br /><em>آمادهٔ استفاده.</em></h1>
-          <p>
-            دلار، طلا، سکه و رمزارزها را با یک درخواست سادهٔ JSON دریافت کنید؛ رایگان، بدون
-            ثبت‌نام و با تاریخچهٔ روزانه.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="#docs"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-rocket"></use></svg>شروع سریع</a>
-            <a class="button ghost" href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-json"></use></svg>مشاهده JSON</a>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <h1>قیمت بازار ایران، <em>آمادهٔ استفاده.</em></h1>
+            <p>
+              دلار، طلا، سکه، رمزارز و کالا در فایل‌های JSON ساده که هر ۳۰ دقیقه به‌روز می‌شوند.
+              رایگان، بدون ثبت‌نام و بدون کلید.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#start">شروع سریع</a>
+              <a class="button" href="docs/">مستندات</a>
+            </div>
+            <p class="freshness" id="freshness" role="status">در حال دریافت قیمت‌ها…</p>
           </div>
-          <div class="freshness" id="freshness" role="status">
-            <span class="pulse"></span>
-            <span>در حال دریافت آخرین داده…</span>
-          </div>
-        </div>
-        <div class="terminal-card" aria-label="نمونه استفاده از API رایگان">
-          <div class="terminal-head">
-            <span></span><span></span><span></span>
-            <b>fetch-market.js</b>
-          </div>
-          <pre><code><span class="code-purple">const</span> res = <span class="code-purple">await</span> fetch(
-  <span class="code-green">'https://raw.githubusercontent.com/iran-market/
-   iran-market.github.io/main/data/popular.json'</span>
-);
-
-<span class="code-purple">const</span> { data } = <span class="code-purple">await</span> res.json();
-<span class="code-purple">const</span> usd = data.find(
-  item => item.symbol === <span class="code-green">'USD_IRR_FREE'</span>
-);
-
-console.log(usd.price); <span class="code-comment">// تومان</span></code></pre>
-          <button class="copy-code" data-copy="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-copy"></use></svg>کپی لینک فایل</button>
+          <section class="board" aria-labelledby="board-title">
+            <header>
+              <h2 id="board-title">قیمت‌های پرکاربرد</h2>
+              <p id="board-time">به تومان</p>
+            </header>
+            <ul id="board">
+            <li data-symbol="USD_IRR_FREE">
+              <button type="button">
+                <span class="board-name">دلار</span>
+                <span class="board-change"></span>
+                <span class="board-price">—</span>
+              </button>
+            </li>
+            <li data-symbol="EUR_IRR_FREE">
+              <button type="button">
+                <span class="board-name">یورو</span>
+                <span class="board-change"></span>
+                <span class="board-price">—</span>
+              </button>
+            </li>
+            <li data-symbol="GBP_IRR_FREE">
+              <button type="button">
+                <span class="board-name">پوند</span>
+                <span class="board-change"></span>
+                <span class="board-price">—</span>
+              </button>
+            </li>
+            <li data-symbol="GOLD_18K_IRR">
+              <button type="button">
+                <span class="board-name">طلای ۱۸ عیار</span>
+                <span class="board-change"></span>
+                <span class="board-price">—</span>
+              </button>
+            </li>
+            <li data-symbol="COIN_EMAMI_IRR">
+              <button type="button">
+                <span class="board-name">سکهٔ امامی</span>
+                <span class="board-change"></span>
+                <span class="board-price">—</span>
+              </button>
+            </li>
+            <li data-symbol="USDT_IRR">
+              <button type="button">
+                <span class="board-name">تتر</span>
+                <span class="board-change"></span>
+                <span class="board-price">—</span>
+              </button>
+            </li>
+            </ul>
+            <p class="board-hint">روی هر قیمت بزنید تا جزئیات و کد گرفتنش را ببینید.</p>
+          </section>
         </div>
       </section>
 
-      <section class="stats-strip" aria-label="ویژگی‌های سرویس">
-        <div class="shell stats-grid">
-          <div><span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-database"></use></svg></span><span class="stat-copy"><strong id="instrument-count">+۹۰۰</strong><small>نماد بازار</small></span></div>
-          <div><span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-refresh"></use></svg></span><span class="stat-copy"><strong>۳۰ دقیقه</strong><small>فاصلهٔ بروزرسانی</small></span></div>
-          <div><span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-braces"></use></svg></span><span class="stat-copy"><strong>JSON</strong><small>بدون کلید API</small></span></div>
-          <div><span class="stat-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-badge-check"></use></svg></span><span class="stat-copy"><strong>رایگان</strong><small>مناسب پروژه‌های عمومی</small></span></div>
+      <section class="section wrap" id="prices">
+        <div class="section-head" id="symbols">
+          <h2>همهٔ قیمت‌ها</h2>
+          <p>هر ردیف یک نماد با شناسهٔ ثابت است. آن را باز کنید تا کد آمادهٔ گرفتن همان قیمت را بردارید.</p>
         </div>
-      </section>
-
-      <section class="section shell" id="prices">
-        <div class="section-heading">
-          <div><span class="kicker">MARKET PULSE</span><h2><span class="heading-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-activity"></use></svg></span>نبض بازار در یک نگاه</h2></div>
-          <label class="search-box">
+        <div class="toolbar">
+          <label class="search">
             <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
-            <input id="market-search" type="search" placeholder="جست‌وجوی دلار، طلا، تتر…" autocomplete="off" />
+            <span class="sr-only">جست‌وجوی نماد</span>
+            <input id="search" type="search" placeholder="دلار، سکه، بیت‌کوین، AED…" autocomplete="off" spellcheck="false" />
+          </label>
+          <fieldset class="segmented" id="units">
+            <legend class="sr-only">واحد قیمت‌های داخلی</legend>
+            <label><input type="radio" name="unit" value="toman" checked /><span>تومان</span></label>
+            <label><input type="radio" name="unit" value="rial" /><span>ریال</span></label>
+          </fieldset>
+          <label class="select">
+            <span class="sr-only">کدام ردیف‌ها</span>
+            <select id="show">
+              <option value="fresh">قیمت‌های تازه</option>
+              <option value="all">تازه و قدیمی</option>
+              <option value="symbols">همهٔ شناسه‌ها</option>
+            </select>
+          </label>
+          <label class="select">
+            <span class="sr-only">ترتیب</span>
+            <select id="sort">
+              <option value="default">ترتیب پیش‌فرض</option>
+              <option value="up">بیشترین رشد امروز</option>
+              <option value="down">بیشترین افت امروز</option>
+              <option value="recent">تازه‌ترین قیمت‌ها</option>
+            </select>
           </label>
         </div>
-        <div class="tabs" role="tablist" aria-label="دسته بازار">
-          <button class="tab active" data-category="popular" role="tab"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-star"></use></svg>منتخب</button>
-          <button class="tab" data-category="all" role="tab"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-layout-grid"></use></svg>همه</button>
-          <button class="tab" data-category="currency" role="tab"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-badge-dollar"></use></svg>ارز</button>
-          <button class="tab" data-category="gold" role="tab"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-gem"></use></svg>طلا، سکه و فلزات</button>
-          <button class="tab" data-category="crypto" role="tab"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-bitcoin"></use></svg>رمزارز</button>
-          <button class="tab" data-category="commodity" role="tab"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-boxes"></use></svg>انرژی و کالا</button>
+        <div class="groups" id="groups" role="group" aria-label="دستهٔ نماد">
+            <button type="button" data-group="all" aria-pressed="true">همه</button>
+            <button type="button" data-group="currency" aria-pressed="false">ارز</button>
+            <button type="button" data-group="gold" aria-pressed="false">طلا و سکه</button>
+            <button type="button" data-group="crypto" aria-pressed="false">رمزارز</button>
+            <button type="button" data-group="commodity" aria-pressed="false">کالا و فلز</button>
+            <button type="button" data-group="energy" aria-pressed="false">انرژی</button>
+            <button type="button" data-group="index" aria-pressed="false">شاخص و جفت‌ارز</button>
+            <button type="button" data-group="other" aria-pressed="false">سایر</button>
         </div>
-        <div class="market-grid" id="market-grid" aria-live="polite">
-          <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+        <p class="count" id="count" role="status">در حال دریافت قیمت‌ها…</p>
+        <div class="table-box">
+          <table class="prices">
+            <thead>
+              <tr>
+                <th scope="col">نماد</th>
+                <th scope="col">قیمت</th>
+                <th scope="col">تغییر روز</th>
+                <th scope="col">کمترین تا بیشترین</th>
+                <th scope="col">زمان قیمت</th>
+                <th scope="col">منبع</th>
+              </tr>
+            </thead>
+            <tbody id="rows">
+              <tr class="row-empty"><td colspan="6">در حال دریافت قیمت‌ها…</td></tr>
+            </tbody>
+          </table>
         </div>
-        <div class="section-foot">
-          <span id="result-count">در حال بارگذاری…</span>
-          <a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/latest-toman.json"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-download"></use></svg>دریافت همهٔ قیمت‌ها</a>
-        </div>
+        <button class="button more" id="more" type="button" hidden>نمایش ردیف‌های بیشتر</button>
         <aside class="prices-aside"><div id="pos-article-display-124701"></div></aside>
       </section>
 
-      <section class="section symbols-section" id="symbols">
-        <div class="shell">
-          <div class="section-heading symbols-heading">
-            <div>
-              <span class="kicker">SYMBOL DIRECTORY</span>
-              <h2><span class="heading-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-tags"></use></svg></span>راهنمای کامل شناسه‌ها</h2>
-              <p>نام‌ها و دسته‌بندی‌ها مستقیماً از دادهٔ مرجع ساخته می‌شوند؛ موارد حل‌نشده بدون نام نمایش داده می‌شوند، نه با حدس.</p>
+      <section class="section wrap" id="history">
+        <div class="section-head">
+          <h2>تاریخچهٔ روزانه</h2>
+          <p>قیمت روزانهٔ <span id="history-count">۱۲۸</span> نماد؛ بعضی از سال ۱۳۸۹. هر کدام یک فایل JSON دارد و خروجی CSV آن در اکسل باز می‌شود.</p>
+        </div>
+        <div class="toolbar">
+          <label class="select grow">
+            <span class="sr-only">نماد نمودار</span>
+            <select id="chart-symbol"><option value="USD_IRR_FREE">دلار آمریکا (بازار آزاد)</option></select>
+          </label>
+          <fieldset class="segmented" id="chart-range">
+            <legend class="sr-only">بازهٔ نمودار</legend>
+            <label><input type="radio" name="range" value="31" /><span>۱ ماه</span></label>
+            <label><input type="radio" name="range" value="92" /><span>۳ ماه</span></label>
+            <label><input type="radio" name="range" value="365" checked /><span>۱ سال</span></label>
+            <label><input type="radio" name="range" value="1826" /><span>۵ سال</span></label>
+            <label><input type="radio" name="range" value="all" /><span>همه</span></label>
+          </fieldset>
+          <label class="check"><input type="checkbox" id="chart-log" />مقیاس لگاریتمی</label>
+        </div>
+        <div class="chart-card">
+          <dl class="chart-summary" id="chart-summary"></dl>
+          <div class="chart" id="chart" dir="ltr" tabindex="0" role="img" aria-label="نمودار قیمت"><p class="empty">در حال دریافت تاریخچه…</p></div>
+          <div class="chart-foot">
+            <details>
+              <summary>جدول ۱۵ روز آخر</summary>
+              <div class="table-box">
+                <table class="candles">
+                  <thead><tr><th scope="col">روز</th><th scope="col">باز</th><th scope="col">بیشترین</th><th scope="col">کمترین</th><th scope="col">بسته</th></tr></thead>
+                  <tbody id="chart-table"></tbody>
+                </table>
+              </div>
+            </details>
+            <div class="chart-files">
+              <button class="button" id="chart-csv" type="button"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-download"></use></svg>دانلود CSV</button>
+              <a class="button" id="chart-json" href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-json"></use></svg>فایل JSON</a>
             </div>
-            <a class="button ghost" href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/symbols.json"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-download"></use></svg>دریافت symbols.json</a>
-          </div>
-          <div class="symbol-tools">
-            <label class="search-box symbol-search">
-              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg>
-              <input id="symbol-search" type="search" placeholder="نام یا شناسه؛ مثال USD_IRR_FREE" autocomplete="off" />
-            </label>
-            <select id="symbol-category" aria-label="فیلتر دسته نماد">
-              <option value="all">همهٔ دسته‌ها</option>
-            </select>
-            <label class="availability-filter"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-filter"></use></svg><input id="symbol-live-only" type="checkbox" checked /> فقط دارای قیمت فعلی</label>
-          </div>
-          <div class="symbol-summary" id="symbol-summary">در حال دریافت فهرست نمادها…</div>
-          <div class="symbols-table-wrap">
-            <table class="symbols-table">
-              <thead><tr><th>شناسه</th><th>نام معتبر</th><th>دسته</th><th>واحد قیمت</th><th>دسترسی</th></tr></thead>
-              <tbody id="symbols-body"><tr><td colspan="5">در حال بارگذاری…</td></tr></tbody>
-            </table>
-          </div>
-          <div class="symbols-actions">
-            <button class="button ghost" id="symbols-more" type="button"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chevron-down"></use></svg>نمایش موارد بیشتر</button>
-            <a href="https://github.com/iran-market/iran-market.github.io/blob/main/SYMBOLS.md"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg>توضیح قواعد شناسه‌ها در GitHub<svg class="icon external-icon" aria-hidden="true"><use href="assets/icons.svg#icon-external-link"></use></svg></a>
           </div>
         </div>
       </section>
 
-      <section class="section history-section" id="history">
-        <div class="shell">
-          <div class="section-heading">
-            <div><span class="kicker">HISTORICAL DATA</span><h2><span class="heading-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-chart"></use></svg></span>تاریخچه‌ای که آمادهٔ تحلیل است</h2><p>ده‌ها فایل روزانه از ارز، طلا، سکه، رمزارز، انرژی، قهوه، غلات و فلزات.</p></div>
-            <select id="history-symbol" aria-label="انتخاب نمودار تاریخچه">
-              <option value="USD_IRR_FREE">دلار آزاد</option>
-              <option value="GOLD_18K_IRR">طلای ۱۸ عیار</option>
-              <option value="COIN_EMAMI_IRR">سکه امامی</option>
-              <option value="USDT_IRR">تتر</option>
-            </select>
-          </div>
-          <div class="chart-card">
-            <div class="chart-meta">
-              <div><span id="chart-name">دلار آزاد</span><strong id="chart-price">—</strong></div>
-              <div class="chart-range"><button data-range="90">۳ ماه</button><button data-range="365" class="active">۱ سال</button><button data-range="all">همه</button></div>
-            </div>
-            <div class="chart-wrap"><canvas id="history-chart" role="img" aria-label="نمودار تاریخچه قیمت"></canvas><div id="chart-tooltip"></div></div>
-            <div class="chart-axis"><span id="chart-start">—</span><span id="chart-end">—</span></div>
-          </div>
+      <section class="section wrap" id="start">
+        <div class="section-head" id="docs">
+          <h2>شروع سریع</h2>
+          <p>یک فایل انتخاب کنید و کدش را بردارید. توضیح همهٔ فیلدها، زمان به‌روزرسانی و مثال‌های وردپرس و گوگل‌شیت در <a href="docs/">مستندات</a> است.</p>
+        </div>
+        <div class="start-grid">
+          <fieldset class="files" id="files">
+            <legend class="sr-only">فایل</legend>
+              <label class="file">
+                <input type="radio" name="file" value="popular.json" checked />
+                <span><b>شش قیمت پرکاربرد</b><code>popular.json</code><small>دلار، یورو، پوند، طلای ۱۸ عیار، سکهٔ امامی و تتر، به تومان</small></span>
+              </label>
+              <label class="file">
+                <input type="radio" name="file" value="latest-toman.json" />
+                <span><b>همهٔ قیمت‌ها به تومان</b><code>latest-toman.json</code><small>بیش از هزار قیمت؛ قیمت‌های جهانی دلاری می‌مانند</small></span>
+              </label>
+              <label class="file">
+                <input type="radio" name="file" value="latest.json" />
+                <span><b>همهٔ قیمت‌ها به ریال</b><code>latest.json</code><small>همان ردیف‌ها، با قیمت‌های داخلی به ریال</small></span>
+              </label>
+              <label class="file">
+                <input type="radio" name="file" value="history/USD_IRR_FREE.json" />
+                <span><b>تاریخچهٔ روزانهٔ یک نماد</b><code>history/USD_IRR_FREE.json</code><small>قیمت باز، بیشترین، کمترین و بستهٔ هر روز</small></span>
+              </label>
+              <label class="file">
+                <input type="radio" name="file" value="symbols.json" />
+                <span><b>فهرست نمادها</b><code>symbols.json</code><small>شناسه، نام، دسته و تاریخچهٔ هر نماد</small></span>
+              </label>
+          </fieldset>
+          <div id="file-code"></div>
         </div>
       </section>
 
-      <section class="section shell" id="docs">
-        <div class="section-heading docs-heading">
-          <div><span class="kicker">ZERO AUTH · CORS READY</span><h2><span class="heading-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-terminal"></use></svg></span>از صفر تا داده در چند خط</h2></div>
-          <p>فایل‌ها UTF-8، عمومی و قابل استفاده در مرورگر، Node.js، Python، PHP و موبایل هستند. <a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json">Raw GitHub</a> مسیر پیشنهادی است (کش کوتاه‌تر، حدود ۵ دقیقه)؛ <a href="https://cdn.jsdelivr.net/gh/iran-market/iran-market.github.io@main/data/popular.json">jsDelivr</a> با کش حدود ۱۲ ساعت برای داده‌ای مناسب است که تازگی کمتر اهمیت دارد.</p>
-        </div>
-        <div class="docs-layout">
-          <aside class="endpoint-list" aria-label="فایل‌های قابل دریافت">
-            <button class="endpoint active" data-endpoint="popular"><span class="endpoint-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-star"></use></svg></span><span class="endpoint-copy"><b>قیمت‌های منتخب</b><code>/data/popular.json</code></span></button>
-            <button class="endpoint" data-endpoint="latest"><span class="endpoint-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-database"></use></svg></span><span class="endpoint-copy"><b>همه قیمت‌ها</b><code>/data/latest-toman.json</code></span></button>
-            <button class="endpoint" data-endpoint="symbols"><span class="endpoint-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-tags"></use></svg></span><span class="endpoint-copy"><b>راهنمای نمادها</b><code>/data/symbols.json</code></span></button>
-            <button class="endpoint" data-endpoint="histories"><span class="endpoint-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-file-chart"></use></svg></span><span class="endpoint-copy"><b>فهرست تاریخچه‌ها</b><code>/data/history/index.json</code></span></button>
-            <button class="endpoint" data-endpoint="usd"><span class="endpoint-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-badge-dollar"></use></svg></span><span class="endpoint-copy"><b>تاریخچه دلار</b><code>/data/history/USD_IRR_FREE.json</code></span></button>
-            <button class="endpoint" data-endpoint="gold"><span class="endpoint-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-gem"></use></svg></span><span class="endpoint-copy"><b>تاریخچه طلا</b><code>/data/history/GOLD_18K_IRR.json</code></span></button>
-          </aside>
-          <div class="code-panel">
-            <div class="language-tabs"><button class="active" data-lang="js">JavaScript</button><button data-lang="python">Python</button><button data-lang="curl">cURL</button></div>
-            <pre><code id="usage-code"></code></pre>
-            <button class="copy-code" id="copy-usage"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-copy"></use></svg>کپی کد</button>
-          </div>
-        </div>
-        <div class="feature-grid">
-          <article><span class="feature-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-fingerprint"></use></svg><small>01</small></span><h3>شناسه‌های پایدار</h3><p>فهرست ماشین‌خوان، نام‌های منبع‌محور و فیلدهای مشخص؛ مناسب cache، نمودار و تحلیل.</p></article>
-          <article><span class="feature-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-clock"></use></svg><small>02</small></span><h3>زمان فارسی و UTC</h3><p>timestamp استاندارد در کنار تاریخ و ساعت تهران و تاریخ جلالی.</p></article>
-          <article><span class="feature-mark"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-candlestick"></use></svg><small>03</small></span><h3>تاریخچهٔ OHLC</h3><p>کندل روزانه با open، high، low و close؛ مرتب‌شده برای پردازش مستقیم.</p></article>
-        </div>
-      </section>
-
-      <section class="seo-copy shell">
+      <section class="section wrap about">
         <h2>API رایگان قیمت دلار و بازار ایران برای برنامه‌نویسان</h2>
         <p>
-          Iran Market Data راهی ساده برای دریافت قیمت لحظه‌ای دلار آزاد، طلای ۱۸ عیار، سکه
-          امامی، تتر و صدها نماد دیگر است. به‌جای scraping و نگه‌داری crawler، فایل JSON آماده را
-          مستقیماً در وب‌سایت، ربات، داشبورد یا پروژهٔ دانشگاهی خود مصرف کنید. تاریخچهٔ روزانهٔ
-          ارزها، طلا و سکه، رمزارزها، نفت و گاز، قهوه، کاکائو، غلات و فلزات نیز برای رسم نمودار،
-          تحلیل روند و بک‌تست در دسترس است.
+          Iran Market Data قیمت روز دلار آزاد، یورو، طلای ۱۸ عیار، سکهٔ امامی، تتر و صدها نماد دیگر
+          را از چند منبع جمع می‌کند و به‌صورت فایل JSON در اختیار همه می‌گذارد. برای سایت، ربات،
+          داشبورد، اپلیکیشن یا پروژهٔ دانشگاهی کافی است همان فایل را بخوانید؛ لازم نیست خودتان
+          سایت‌ها را scrape کنید. تاریخچهٔ روزانهٔ ارز، طلا، سکه، رمزارز، نفت، قهوه، غلات و فلزات هم
+          برای رسم نمودار و تحلیل آماده است.
         </p>
       </section>
     </main>
 
-    <footer>
-      <div class="shell footer-grid">
-        <div class="brand">
-           <img src="assets/logo.webp" alt="ایران مارکت" width="150">
-        </div>
-        <p>داده‌ها صرفاً جهت اطلاع‌رسانی‌اند و توصیهٔ خرید یا فروش نیستند.</p>
-        <div><a href="https://github.com/iran-market/iran-market.github.io"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-code"></use></svg>GitHub</a><a href="#symbols"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-tags"></use></svg>Symbols</a></div>
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>قیمت‌ها فقط برای اطلاع‌رسانی‌اند و توصیهٔ خرید یا فروش نیستند.</p>
+        <nav aria-label="پیوندهای پایین صفحه">
+          <a href="docs/">مستندات</a>
+          <a href="docs/#license">شرایط استفاده</a>
+          <a href="https://github.com/iran-market/iran-market.github.io/issues/new">گزارش مشکل</a>
+          <a href="https://github.com/iran-market/iran-market.github.io">گیت‌هاب</a>
+        </nav>
       </div>
     </footer>
-    <div class="toast" id="toast" role="status"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-badge-check"></use></svg><span>کپی شد</span></div>
-    <script src="assets/app.js" defer></script>
+
+    <dialog id="details" aria-labelledby="details-title">
+      <button class="tool dialog-close" type="button" aria-label="بستن"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#icon-x"></use></svg></button>
+      <div id="details-body"></div>
+    </dialog>
+    <div class="toast" id="toast" role="status"></div>
+    <script type="module" src="assets/app.js?v=20261222"></script>
   </body>
 </html>
