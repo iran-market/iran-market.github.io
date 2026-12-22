@@ -61,7 +61,12 @@ export function number(value) {
   return (Math.abs(value) >= 1000 || Number.isInteger(value) ? wide : fine).format(value);
 }
 
-const CURRENCIES = { IRT: 'تومان', IRR: 'ریال', USD: 'دلار', POINTS: 'واحد' };
+const CURRENCIES = {
+  IRT: 'تومان', IRR: 'ریال', USD: 'دلار', POINTS: 'واحد',
+  // World commodities in the currency of their own market.
+  CNY: 'یوان', EUR: 'یورو', GBP: 'پوند', INR: 'روپیهٔ هند', MYR: 'رینگیت',
+  CAD: 'دلار کانادا', AUD: 'دلار استرالیا', NOK: 'کرون نروژ', BRL: 'رئال برزیل',
+};
 export const currencyName = (currency) => CURRENCIES[currency] ?? currency ?? '';
 
 const fullTime = new Intl.DateTimeFormat('fa-IR', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Asia/Tehran' });

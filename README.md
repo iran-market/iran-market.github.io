@@ -69,7 +69,7 @@ print(item["price"], item["currency"], item["timestamp_tehran"])
 
 <ul dir="rtl" align="right">
   <li>در <code>latest.json</code> و <code>latest-toman.json</code> ردیف‌ها بر اساس دسته جدا شده‌اند و در <code>data.categories</code> هستند. در بقیهٔ فایل‌های قیمت، نماد و تاریخچه <code>data</code> یک آرایه است.</li>
-  <li>ردیف را با <code>symbol</code> پیدا کنید و واحد پول را از <code>currency</code> همان ردیف بخوانید: <code>IRT</code> تومان، <code>IRR</code> ریال، <code>USD</code> دلار. قیمت‌های جهانی در هر دو فایل دلاری‌اند.</li>
+  <li>ردیف را با <code>symbol</code> پیدا کنید و واحد پول را از <code>currency</code> همان ردیف بخوانید: <code>IRT</code> تومان، <code>IRR</code> ریال، <code>USD</code> دلار. قیمت‌های جهانی در هر دو فایل به ارز خودشان‌اند؛ بیشترشان به دلار.</li>
   <li><code>stale: true</code> یعنی قیمت قدیمی است. کنار چنین قیمتی زمانش (<code>timestamp</code>) را هم نشان بدهید.</li>
   <li>هر ۱۰ دقیقه یک بار گرفتن فایل کافی است؛ برای هر بازدید سایت آن را از نو نگیرید.</li>
   <li>نام فایل‌ها، نام و نوع فیلدها و شناسهٔ نمادها عوض یا حذف نمی‌شوند؛ فقط ممکن است چیزی اضافه شود.</li>
@@ -123,7 +123,7 @@ Every file is under `https://raw.githubusercontent.com/iran-market/iran-market.g
 | [`manifest.json`](https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/manifest.json) | Every published file with its row count and unit |
 
 - In `latest.json` and `latest-toman.json` the rows are grouped under `data.categories`; in the other price, symbol and history files `data` is a list.
-- Find a row by `symbol` and read its unit from `currency`: `IRT` toman, `IRR` rial, `USD`, or `POINTS` for indexes and ratios.
+- Find a row by `symbol` and read its unit from `currency`: `IRT` toman, `IRR` rial, `USD`, `POINTS` for indexes, pairs and ratios, or the currency of a commodity's own market such as `CNY`.
 - `stale: true` marks an outdated price. `timestamp` is the time of the price itself, `checked_at` the last time its source confirmed it.
 - File names, field names, field types and symbols do not change; new ones may be added.
 - Fetching a file every 10 minutes is enough. Send the `ETag` back in `If-None-Match` to get an empty 304 when nothing changed.

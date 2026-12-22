@@ -18,7 +18,7 @@ Base URL of every file: https://raw.githubusercontent.com/iran-market/iran-marke
 ## Reading a price
 
 - Find the row by `symbol`, e.g. `USD_IRR_FREE`, `EUR_IRR_FREE`, `GOLD_18K_IRR`, `COIN_EMAMI_IRR`, `USDT_IRR`, `BTC_USD`, `XAU_USD`.
-- Read the unit from `currency`: IRT toman, IRR rial, USD dollar, POINTS for indexes and ratios. World prices stay in USD in both latest files.
+- Read the unit from `currency`: IRT toman, IRR rial, USD dollar, POINTS for indexes, pairs and ratios. World prices are never converted: most are in USD, some commodities in the currency of their own market (CNY, EUR, GBP, INR, MYR, CAD, AUD, NOK, BRL). American grains, softs, cattle, soybean oil and rubber are in US cents.
 - `stale: true` means the price is outdated. `timestamp` is the time of the price (UTC), `checked_at` the last time its source confirmed it, `meta.published_at` when the file was made.
 - `source` names where the price came from and may change between snapshots. File names, field names, types and symbols do not change; new ones may be added.
 - Candles have `t`, `t_tehran`, `date_jalali`, `open`, `high`, `low`, `close`; their currency is in `meta.currency`.

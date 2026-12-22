@@ -245,7 +245,7 @@ foreach (['USD_IRR_FREE', 'GOLD_18K_IRR', 'BTC_IRR', 'XAU_USD'] as $symbol) {
 <tr><td><code>name_fa</code> <code>name_en</code></td><td>نام فارسی و انگلیسی. اگر نام نمادی را نداشته باشیم، خود شناسه آمده است.</td></tr>
 <tr><td><code>category</code></td><td>دسته: <code>currency</code>، <code>gold</code>، <code>coin</code>، <code>precious_metal</code>، <code>crypto</code>، <code>commodity</code>، <code>energy</code>، <code>index</code>، <code>other</code>.</td></tr>
 <tr><td><code>market</code></td><td>بازار: <code>iran_free</code> ارز آزاد، <code>iran_gold</code> طلا و سکهٔ داخلی، <code>crypto_iran</code> رمزارز به ریال، <code>crypto</code> رمزارز به دلار، <code>global</code> بازار جهانی و <code>other</code>.</td></tr>
-<tr><td><code>currency</code></td><td>واحد پول این ردیف: <code>IRT</code> تومان، <code>IRR</code> ریال، <code>USD</code> دلار یا <code>POINTS</code> برای شاخص و نسبت. واحد را همیشه از اینجا بخوانید.</td></tr>
+<tr><td><code>currency</code></td><td>واحد پول این ردیف: <code>IRT</code> تومان، <code>IRR</code> ریال یا <code>USD</code> دلار. شاخص‌ها، نسبت‌ها و جفت‌ارزها <code>POINTS</code> دارند. چند کالای جهانی به ارز بازار خودشان‌اند: <code>CNY</code> یوان، <code>EUR</code> یورو، <code>GBP</code> پوند، <code>INR</code> روپیهٔ هند، <code>MYR</code> رینگیت، <code>CAD</code> دلار کانادا، <code>AUD</code> دلار استرالیا، <code>NOK</code> کرون نروژ و <code>BRL</code> رئال برزیل. واحد را همیشه از اینجا بخوانید.</td></tr>
 <tr><td><code>unit</code> <code>unit_size</code></td><td>قیمت برای چه مقداری است: <code>unit</code> یک واحد، <code>coin</code> یک سکه، <code>gram</code> گرم، <code>mesghal</code> مثقال، <code>troy_ounce</code> اونس یا <code>barrel</code> بشکه. <code>unit_size</code> تعداد است؛ برای ین ژاپن ۱۰۰ و برای بقیه ۱.</td></tr>
 <tr><td><code>price</code></td><td>قیمت.</td></tr>
 <tr><td><code>high</code> <code>low</code></td><td>بیشترین و کمترین قیمت روز. برای رمزارزهایی که از صرافی می‌آیند، ۲۴ ساعت گذشته.</td></tr>
@@ -259,6 +259,7 @@ foreach (['USD_IRR_FREE', 'GOLD_18K_IRR', 'BTC_IRR', 'XAU_USD'] as $symbol) {
 <tr><td><code>open</code> <code>bid</code> <code>ask</code> <code>volume</code> <code>market_status</code></td><td>فعلاً همیشه <code>null</code> هستند.</td></tr>
 </tbody>
 </table></div>
+<p>قیمت جهانی ذرت، گندم، سویا، روغن سویا، جو دوسر، پنبه، شکر، قهوه، آب پرتقال، دام زنده و کائوچو به سنت آمریکاست، نه دلار؛ <code>currency</code> این ردیف‌ها <code>USD</code> است و عدد را باید بر ۱۰۰ تقسیم کنید. استثنا: نمادهای <code>LONDON</code> به واحد کامل پول خودشان‌اند.</p>
 </section>
 
 <section id="time">
@@ -355,7 +356,7 @@ foreach (array_slice($payload['data'], -7) as $candle) {
 </tbody>
 </table></div>
 <ul>
-<li>واحد پول در <code>meta.currency</code> است: <code>IRT</code> تومان، <code>USD</code> دلار یا <code>POINTS</code>.</li>
+<li>واحد پول در <code>meta.currency</code> است، با همان کدهای <a href="#price">فیلد <code>currency</code></a>؛ قیمت‌های داخلی به تومان‌اند.</li>
 <li>روزهای تعطیل بازار در فایل نیستند. در نمودار از تاریخ هر روز استفاده کنید، نه از شمارهٔ ردیف.</li>
 <li>فایل هر نماد روزی یک بار ساخته می‌شود، پس قیمت پایانی روز جاری هنوز قطعی نیست.</li>
 </ul>
@@ -597,7 +598,9 @@ interface Price {
   name_en: string;
   category: Category;
   market: string;
-  currency: 'IRT' | 'IRR' | 'USD' | 'POINTS';
+  currency:
+    | 'IRT' | 'IRR' | 'USD' | 'POINTS'
+    | 'CNY' | 'EUR' | 'GBP' | 'INR' | 'MYR' | 'CAD' | 'AUD' | 'NOK' | 'BRL';
   unit: string;
   unit_size: number;
   price: number;
@@ -701,7 +704,7 @@ interface History {
 <h3>چرا قیمت با سایت دیگری فرق دارد؟</h3>
 <p>بازار آزاد یک نرخ واحد ندارد و هر منبع نرخ خودش را اعلام می‌کند. <code>source</code> و <code>timestamp</code> ردیف را با همان منبع مقایسه کنید؛ اگر اختلاف زیاد بود، <a href="#report">خبر بدهید</a>.</p>
 <h3>ریال یا تومان؟</h3>
-<p><code>latest.json</code> ریال است و <code>popular.json</code>، <code>latest-toman.json</code> و تاریخچه تومان. قیمت‌های دلاری در همهٔ فایل‌ها دلار می‌مانند.</p>
+<p><code>latest.json</code> ریال است و <code>popular.json</code>، <code>latest-toman.json</code> و تاریخچه تومان. قیمت‌هایی که به دلار یا ارز دیگری‌اند در هیچ فایلی تبدیل نمی‌شوند.</p>
 <h3>می‌شود فقط یک قیمت را گرفت؟</h3>
 <p>نه؛ فایل‌ها ثابت‌اند و پارامتر جست‌وجو ندارند. اگر نمادتان در <code>popular.json</code> هست، همان را بگیرید که ۱ کیلوبایت است.</p>
 </section>
