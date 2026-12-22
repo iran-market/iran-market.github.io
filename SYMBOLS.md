@@ -192,18 +192,18 @@
   <tbody>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COFFEE.json"><code>COMMODITY_LONDON_COFFEE</code></a></td><td></td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COFFEE_C.json"><code>COMMODITY_US_COFFEE_C</code></a></td><td></td><td>سنت</td><td>دی ۱۳۸۹</td></tr>
-    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COCOA.json"><code>COMMODITY_LONDON_COCOA</code></a></td><td></td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
+    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COCOA.json"><code>COMMODITY_LONDON_COCOA</code></a></td><td></td><td>پوند</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COCOA.json"><code>COMMODITY_US_COCOA</code></a></td><td></td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_SUGAR_NO11.json"><code>COMMODITY_US_SUGAR_NO11</code></a></td><td>شکر</td><td>سنت</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_CORN.json"><code>COMMODITY_CORN</code></a></td><td>ذرت</td><td>سنت</td><td>دی ۱۳۸۹</td></tr>
-    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_WHEAT.json"><code>COMMODITY_LONDON_WHEAT</code></a></td><td>گندم</td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
+    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_WHEAT.json"><code>COMMODITY_LONDON_WHEAT</code></a></td><td>گندم</td><td>پوند</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_WHEAT.json"><code>COMMODITY_US_WHEAT</code></a></td><td>گندم</td><td>سنت</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ROUGH_RICE.json"><code>COMMODITY_ROUGH_RICE</code></a></td><td>برنج</td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEANS.json"><code>COMMODITY_SOYBEANS</code></a></td><td>سویا</td><td>سنت</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_COTTON.json"><code>COMMODITY_COTTON</code></a></td><td>پنبه</td><td>سنت</td><td>دی ۱۳۸۹</td></tr>
-    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_BARLEY.json"><code>COMMODITY_BARLEY</code></a></td><td>جو</td><td>دلار</td><td>مرداد ۱۴۰۵</td></tr>
+    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_BARLEY.json"><code>COMMODITY_BARLEY</code></a></td><td>جو</td><td>روپیهٔ هند</td><td>مرداد ۱۴۰۵</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_OATS.json"><code>COMMODITY_OATS</code></a></td><td>جو دو‌سر</td><td>سنت</td><td>دی ۱۳۸۹</td></tr>
-    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_TEA.json"><code>COMMODITY_TEA</code></a></td><td></td><td>دلار</td><td>مرداد ۱۴۰۵</td></tr>
+    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_TEA.json"><code>COMMODITY_TEA</code></a></td><td></td><td>روپیهٔ هند</td><td>مرداد ۱۴۰۵</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_MEAL.json"><code>COMMODITY_SOYBEAN_MEAL</code></a></td><td>کنجاله سویا</td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LUMBER.json"><code>COMMODITY_LUMBER</code></a></td><td></td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LIVE_CATTLE.json"><code>COMMODITY_LIVE_CATTLE</code></a></td><td></td><td>سنت</td><td>دی ۱۳۸۹</td></tr>
@@ -212,11 +212,11 @@
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ORANGE_JUICE.json"><code>COMMODITY_ORANGE_JUICE</code></a></td><td></td><td>سنت</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ALUMINIUM.json"><code>ALUMINIUM</code></a></td><td>آلومینیوم</td><td>دلار</td><td>خرداد ۱۳۹۳</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_COPPER2.json"><code>BASE_GLOBAL_COPPER2</code></a></td><td>مس (تن)</td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
-    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_IRON_ORE.json"><code>BASE_GLOBAL_IRON_ORE</code></a></td><td>سنگ آهن</td><td>دلار</td><td>مرداد ۱۴۰۵</td></tr>
+    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_IRON_ORE.json"><code>BASE_GLOBAL_IRON_ORE</code></a></td><td>سنگ آهن</td><td>یوان</td><td>مرداد ۱۴۰۵</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_NICKEL.json"><code>BASE_GLOBAL_NICKEL</code></a></td><td>نیکل (تن)</td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_ZINC.json"><code>BASE_GLOBAL_ZINC</code></a></td><td>روی (تن)</td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json"><code>BASE_GLOBAL_LEAD</code></a></td><td>سرب (تن)</td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
-    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_TIN.json"><code>BASE_GLOBAL_TIN</code></a></td><td>base_global_tin</td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
+    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_TIN.json"><code>BASE_GLOBAL_TIN</code></a></td><td>قلع</td><td>دلار</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json"><code>BASE_US_STEEL_COIL</code></a></td><td></td><td>دلار</td><td>مرداد ۱۳۹۲</td></tr>
   </tbody>
 </table>
