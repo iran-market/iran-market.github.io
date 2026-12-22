@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:30:01.941Z",
+  "generated_at": "2026-12-22T20:00:01.890Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Tala.ir, Bonbast",
+  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Tala.ir",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -387,28 +387,28 @@
       "path": "history/COIN_GRAMI_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_BUBBLE_IRR.json",
       "description": "Daily OHLC history for COIN_GRAMI_BUBBLE_IRR",
-      "records": 2036,
+      "records": 2037,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_MELTED_WHOLESALE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_WHOLESALE.json",
       "description": "Daily OHLC history for GOLD_MELTED_WHOLESALE",
-      "records": 2552,
+      "records": 2553,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_17.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17.json",
       "description": "Daily OHLC history for GOLD_17",
-      "records": 2548,
+      "records": 2549,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_FUTURES.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_FUTURES.json",
       "description": "Daily OHLC history for GOLD_FUTURES",
-      "records": 2272,
+      "records": 2273,
       "unit": "IRT"
     },
     {
@@ -717,7 +717,7 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COCOA.json",
       "description": "Daily OHLC history for COMMODITY_LONDON_COCOA",
       "records": 3981,
-      "unit": "USD"
+      "unit": "GBP"
     },
     {
       "path": "history/COMMODITY_US_COCOA.json",
@@ -745,7 +745,7 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_WHEAT.json",
       "description": "Daily OHLC history for COMMODITY_LONDON_WHEAT",
       "records": 3939,
-      "unit": "USD"
+      "unit": "GBP"
     },
     {
       "path": "history/COMMODITY_US_WHEAT.json",
@@ -780,7 +780,7 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_BARLEY.json",
       "description": "Daily OHLC history for COMMODITY_BARLEY",
       "records": 36,
-      "unit": "USD"
+      "unit": "INR"
     },
     {
       "path": "history/COMMODITY_OATS.json",
@@ -794,7 +794,7 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_TEA.json",
       "description": "Daily OHLC history for COMMODITY_TEA",
       "records": 11,
-      "unit": "USD"
+      "unit": "INR"
     },
     {
       "path": "history/COMMODITY_SOYBEAN_MEAL.json",
@@ -864,7 +864,7 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_IRON_ORE.json",
       "description": "Daily OHLC history for BASE_GLOBAL_IRON_ORE",
       "records": 55,
-      "unit": "USD"
+      "unit": "CNY"
     },
     {
       "path": "history/BASE_GLOBAL_NICKEL.json",

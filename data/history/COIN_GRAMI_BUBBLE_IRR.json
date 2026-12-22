@@ -26514,17 +26514,30 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 5405000,
+      "open": 5225000,
       "high": 5511000,
       "low": 5200000,
       "close": 5405000,
       "volume": null,
       "ticks": 982,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/09/30"
+    },
+    {
+      "t": "2026-12-21T20:30:00.000Z",
+      "t_tehran": "2026-12-22T00:00:00+03:30",
+      "open": 5749000,
+      "high": 5807000,
+      "low": 5487000,
+      "close": 5574000,
+      "volume": null,
+      "ticks": 1218,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/09/30"
+      "date_jalali": "1405/10/01"
     }
   ],
   "meta": {
@@ -26532,9 +26545,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2036,
+    "count": 2037,
     "next_cursor": null,
-    "published_at": "2026-12-22T00:00:01.605Z",
+    "published_at": "2026-12-22T20:00:01.890Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_BUBBLE_IRR.json",
     "currency": "IRT"
