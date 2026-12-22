@@ -40,7 +40,8 @@ const state = {
   sort: 'default',
   unit: 'toman',
   limit: PAGE,
-  publishedAt: null,
+  publishedAt: null, // the popular prices
+  snapshotAt: null, // every other row
   reloadAt: 0,
 };
 
@@ -253,7 +254,8 @@ function dayRange(row) {
 
 function staleNote(row) {
   if (!row.stale) return null;
-  const unreachable = state.publishedAt - Date.parse(row.checked_at) > 15 * 60_000;
+  const published = POPULAR.includes(row.symbol) ? state.publishedAt : state.snapshotAt;
+  const unreachable = published - Date.parse(row.checked_at) > 15 * 60_000;
   return el('p', { class: 'note' }, unreachable
     ? 'منبع این قیمت فعلاً در دسترس نیست و آخرین قیمت دریافت‌شده نشان داده می‌شود.'
     : 'این قیمت مدت زیادی است در منبع عوض نشده است.');
@@ -414,7 +416,18 @@ async function loadPrices() {
     renderBoard(popular.data);
     renderFreshness();
     const snapshot = await getJson('latest-toman.json');
+    state.snapshotAt = Date.parse(snapshot.meta.published_at);
     state.rows = Object.values(snapshot.data.categories).flat();
+    // The two files are cached apart, so just after a publish one of them can be the older one:
+    // the popular prices are the newer file's, on the board and in the table alike.
+    if (state.snapshotAt > state.publishedAt) {
+      state.publishedAt = state.snapshotAt;
+      renderBoard(state.rows.filter((row) => POPULAR.includes(row.symbol)));
+      renderFreshness();
+    } else if (state.snapshotAt < state.publishedAt) {
+      const newer = new Map(popular.data.map((row) => [row.symbol, row]));
+      state.rows = state.rows.map((row) => newer.get(row.symbol) ?? row);
+    }
     state.bySymbol = new Map(state.rows.map((row) => [row.symbol, row]));
     if (state.symbols) state.rows.push(...state.symbols.filter((item) => !state.bySymbol.has(item.symbol)));
     renderTable();
