@@ -87,7 +87,7 @@ print(item["price"], item["currency"], item["timestamp_tehran"])
 </p>
 
 <ul dir="rtl" align="right">
-  <li><code>tgju</code>: بیشتر نمادها، و همهٔ فایل‌های تاریخچه</li>
+  <li><code>tgju</code>: بیشتر نمادها، و فایل‌های تاریخچه (فقط روزهای جاافتادهٔ <code>TON_USD</code> و <code>USDC_USD</code> از <code>binance</code> می‌آید)</li>
   <li><code>nobitex</code>، <code>wallex</code> و <code>bitpin</code>: رمزارز به ریال</li>
   <li><code>alanchand</code> و <code>bonbast</code>: پشتیبان ارز، طلا و سکه؛ میزبانشان بیرون از ایران است</li>
   <li><code>talair</code> (tala.ir) و <code>goldapps</code> (شش پلتفرم آنلاین طلا): پشتیبان طلا</li>
