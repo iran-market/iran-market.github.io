@@ -54605,6 +54605,21 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/28"
+    },
+    {
+      "t": "2026-12-20T20:30:00.000Z",
+      "t_tehran": "2026-12-21T00:00:00+03:30",
+      "open": 3.52,
+      "high": 3.52,
+      "low": 3.52,
+      "close": 3.52,
+      "volume": null,
+      "ticks": 3,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/09/30"
     }
   ],
   "meta": {
@@ -54612,9 +54627,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4200,
+    "count": 4201,
     "next_cursor": null,
-    "published_at": "2026-12-21T07:30:01.793Z",
+    "published_at": "2026-12-22T03:30:01.662Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_NATURAL_GAS.json",
     "currency": "USD"
