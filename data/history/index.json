@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-22T19:00:02.080Z",
+    "published_at": "2026-12-22T19:30:01.941Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU",
     "total": 128,
@@ -586,11 +586,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_BUBBLE_IRR.json",
-      "records": 2065,
+      "records": 2066,
       "currency": "IRT",
       "from": "2019-01-04T20:30:00.000Z",
-      "to": "2026-12-20T20:30:00.000Z",
-      "history_published_at": "2026-12-21T23:30:01.762Z"
+      "to": "2026-12-21T20:30:00.000Z",
+      "history_published_at": "2026-12-22T19:30:01.941Z"
     },
     {
       "symbol": "COIN_BAHAR_BUBBLE_IRR",
@@ -599,11 +599,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_BUBBLE_IRR.json",
-      "records": 2036,
+      "records": 2037,
       "currency": "IRT",
       "from": "2019-02-11T20:30:00.000Z",
-      "to": "2026-12-20T20:30:00.000Z",
-      "history_published_at": "2026-12-21T23:30:01.762Z"
+      "to": "2026-12-21T20:30:00.000Z",
+      "history_published_at": "2026-12-22T19:30:01.941Z"
     },
     {
       "symbol": "COIN_HALF_BUBBLE_IRR",
@@ -612,11 +612,11 @@
       "category": "coin",
       "file": "history/COIN_HALF_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_BUBBLE_IRR.json",
-      "records": 2034,
+      "records": 2035,
       "currency": "IRT",
       "from": "2019-02-11T20:30:00.000Z",
-      "to": "2026-12-20T20:30:00.000Z",
-      "history_published_at": "2026-12-21T23:30:01.762Z"
+      "to": "2026-12-21T20:30:00.000Z",
+      "history_published_at": "2026-12-22T19:30:01.941Z"
     },
     {
       "symbol": "COIN_QUARTER_BUBBLE_IRR",
@@ -625,11 +625,11 @@
       "category": "coin",
       "file": "history/COIN_QUARTER_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_BUBBLE_IRR.json",
-      "records": 2035,
+      "records": 2036,
       "currency": "IRT",
       "from": "2019-02-11T20:30:00.000Z",
-      "to": "2026-12-20T20:30:00.000Z",
-      "history_published_at": "2026-12-21T23:30:01.762Z"
+      "to": "2026-12-21T20:30:00.000Z",
+      "history_published_at": "2026-12-22T19:30:01.941Z"
     },
     {
       "symbol": "COIN_GRAMI_BUBBLE_IRR",
@@ -1250,7 +1250,7 @@
       "file": "history/COMMODITY_LONDON_COCOA.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COCOA.json",
       "records": 3981,
-      "currency": "USD",
+      "currency": "GBP",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-09-24T20:30:00.000Z",
       "history_published_at": "2026-12-22T04:00:01.812Z"
@@ -1302,7 +1302,7 @@
       "file": "history/COMMODITY_LONDON_WHEAT.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_WHEAT.json",
       "records": 3939,
-      "currency": "USD",
+      "currency": "GBP",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-10-15T20:30:00.000Z",
       "history_published_at": "2026-12-22T04:30:01.680Z"
@@ -1367,7 +1367,7 @@
       "file": "history/COMMODITY_BARLEY.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_BARLEY.json",
       "records": 36,
-      "currency": "USD",
+      "currency": "INR",
       "from": "2026-07-24T20:30:00.000Z",
       "to": "2026-10-16T20:30:00.000Z",
       "history_published_at": "2026-12-22T05:30:01.639Z"
@@ -1393,7 +1393,7 @@
       "file": "history/COMMODITY_TEA.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_TEA.json",
       "records": 11,
-      "currency": "USD",
+      "currency": "INR",
       "from": "2026-07-24T20:30:00.000Z",
       "to": "2026-10-11T20:30:00.000Z",
       "history_published_at": "2026-12-22T06:00:01.940Z"
@@ -1523,7 +1523,7 @@
       "file": "history/BASE_GLOBAL_IRON_ORE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_IRON_ORE.json",
       "records": 55,
-      "currency": "USD",
+      "currency": "CNY",
       "from": "2026-07-24T20:30:00.000Z",
       "to": "2026-10-15T20:30:00.000Z",
       "history_published_at": "2026-12-22T07:00:02.036Z"
@@ -1569,7 +1569,7 @@
     },
     {
       "symbol": "BASE_GLOBAL_TIN",
-      "name_fa": "base_global_tin",
+      "name_fa": "قلع",
       "name_en": "Tin",
       "category": "commodity",
       "file": "history/BASE_GLOBAL_TIN.json",
