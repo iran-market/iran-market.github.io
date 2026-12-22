@@ -63508,10 +63508,10 @@
     {
       "t": "2026-12-19T20:30:00.000Z",
       "t_tehran": "2026-12-20T00:00:00+03:30",
-      "open": 0.79023365,
-      "high": 0.7993091,
-      "low": 0.77865057,
-      "close": 0.78957428,
+      "open": 0.7902,
+      "high": 0.7993,
+      "low": 0.7787,
+      "close": 0.7896,
       "volume": null,
       "ticks": 572,
       "origin": "source",
@@ -63521,30 +63521,43 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 0.75017286,
-      "high": 0.78646719,
+      "open": 0.77054522,
+      "high": 0.77057961,
       "low": 0.74708886,
       "close": 0.75017286,
       "volume": null,
-      "ticks": 245,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 247,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/09/30"
     },
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 0.75045642,
-      "high": 0.75045642,
-      "low": 0.74684508,
-      "close": 0.7491622,
+      "open": 0.75217391,
+      "high": 0.75217391,
+      "low": 0.73622341,
+      "close": 0.75217391,
       "volume": null,
-      "ticks": 10,
+      "ticks": 356,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-22T20:30:00.000Z",
+      "t_tehran": "2026-12-23T00:00:00+03:30",
+      "open": 0.75482969,
+      "high": 0.77574058,
+      "low": 0.75482969,
+      "close": 0.77574058,
+      "volume": null,
+      "ticks": 12,
       "origin": "derived",
       "quality": [],
-      "date_jalali": "1405/10/01"
+      "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
@@ -63552,9 +63565,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4888,
+    "count": 4889,
     "next_cursor": null,
-    "published_at": "2026-12-22T01:30:01.643Z",
+    "published_at": "2026-12-22T21:30:01.750Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XRP_USD.json",
     "currency": "USD"
