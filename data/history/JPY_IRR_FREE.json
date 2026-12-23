@@ -42463,12 +42463,12 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 179922,
+      "open": 179605,
       "high": 180375,
       "low": 179329,
-      "close": 179460,
+      "close": 179605,
       "volume": null,
-      "ticks": 967,
+      "ticks": 1226,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -42483,7 +42483,7 @@
     "unit": "toman",
     "count": 3250,
     "next_cursor": null,
-    "published_at": "2026-12-22T14:30:01.848Z",
+    "published_at": "2026-12-23T10:30:01.693Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/JPY_IRR_FREE.json",
     "currency": "IRT"
