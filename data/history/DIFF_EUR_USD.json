@@ -67254,13 +67254,28 @@
       "t_tehran": "2026-12-22T00:00:00+03:30",
       "open": 1.0701,
       "high": 1.0718,
-      "low": 1.0693,
-      "close": 1.0697,
+      "low": 1.0688,
+      "close": 1.0698,
       "volume": null,
-      "ticks": 80,
-      "origin": "derived",
+      "ticks": 214,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-22T20:30:00.000Z",
+      "t_tehran": "2026-12-23T00:00:00+03:30",
+      "open": 1.0701,
+      "high": 1.0703,
+      "low": 1.0674,
+      "close": 1.0683,
+      "volume": null,
+      "ticks": 186,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
@@ -67268,9 +67283,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 5174,
+    "count": 5175,
     "next_cursor": null,
-    "published_at": "2026-12-22T12:00:01.874Z",
+    "published_at": "2026-12-23T08:00:01.739Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_EUR_USD.json",
     "currency": "POINTS"
