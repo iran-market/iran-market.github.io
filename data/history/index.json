@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-23T06:30:01.678Z",
+    "published_at": "2026-12-23T07:00:01.658Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance",
     "total": 128,
@@ -1405,11 +1405,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_SOYBEAN_MEAL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_MEAL.json",
-      "records": 4034,
+      "records": 4073,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-10-16T20:30:00.000Z",
-      "history_published_at": "2026-12-22T11:00:01.829Z"
+      "to": "2026-12-20T20:30:00.000Z",
+      "history_published_at": "2026-12-23T07:00:01.658Z"
     },
     {
       "symbol": "COMMODITY_LUMBER",
@@ -1418,11 +1418,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_LUMBER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LUMBER.json",
-      "records": 4041,
+      "records": 4095,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-10-16T20:30:00.000Z",
-      "history_published_at": "2026-12-22T11:00:01.829Z"
+      "to": "2026-12-22T20:30:00.000Z",
+      "history_published_at": "2026-12-23T07:00:01.658Z"
     },
     {
       "symbol": "COMMODITY_LIVE_CATTLE",
@@ -1431,11 +1431,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_LIVE_CATTLE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LIVE_CATTLE.json",
-      "records": 4014,
+      "records": 4068,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-10-16T20:30:00.000Z",
-      "history_published_at": "2026-12-22T11:00:01.829Z"
+      "to": "2026-12-22T20:30:00.000Z",
+      "history_published_at": "2026-12-23T07:00:01.658Z"
     },
     {
       "symbol": "COMMODITY_FEED_CATTLE",
@@ -1444,11 +1444,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_FEED_CATTLE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_FEED_CATTLE.json",
-      "records": 4011,
+      "records": 4066,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-10-16T20:30:00.000Z",
-      "history_published_at": "2026-12-22T11:00:01.829Z"
+      "to": "2026-12-22T20:30:00.000Z",
+      "history_published_at": "2026-12-23T07:00:01.658Z"
     },
     {
       "symbol": "COMMODITY_LONDON_SUGAR",
