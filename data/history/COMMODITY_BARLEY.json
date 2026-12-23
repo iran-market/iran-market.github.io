@@ -1040,11 +1040,24 @@
       "close": 3113,
       "volume": null,
       "ticks": 5,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-22T20:30:00.000Z",
+      "t_tehran": "2026-12-23T00:00:00+03:30",
+      "open": 3110,
+      "high": 3110,
+      "low": 3110,
+      "close": 3110,
+      "volume": null,
+      "ticks": 3,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/01"
+      "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
@@ -1052,9 +1065,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 80,
+    "count": 81,
     "next_cursor": null,
-    "published_at": "2026-12-23T01:30:01.703Z",
+    "published_at": "2026-12-23T21:30:02.109Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_BARLEY.json",
     "currency": "INR"
