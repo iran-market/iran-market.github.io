@@ -51873,7 +51873,9 @@
       "volume": null,
       "ticks": null,
       "origin": "source",
-      "quality": [],
+      "quality": [
+        "gap_before"
+      ],
       "date_jalali": "1405/08/11"
     },
     {
@@ -52334,17 +52336,28 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 4726.3,
-      "high": 4726.3,
-      "low": 4726.3,
+      "open": 4788,
+      "high": 4797,
+      "low": 4716,
       "close": 4726.3,
       "volume": null,
-      "ticks": 3,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 5,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-22T20:30:00.000Z",
+      "t_tehran": "2026-12-23T00:00:00+03:30",
+      "open": 4715.3,
+      "high": 4834.3,
+      "low": 4615.3,
+      "close": 4751.3,
+      "volume": null,
+      "ticks": 147,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
@@ -52352,9 +52365,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4018,
+    "count": 4019,
     "next_cursor": null,
-    "published_at": "2026-12-23T00:00:01.874Z",
+    "published_at": "2026-12-23T20:00:01.699Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COCOA.json",
     "currency": "GBP"

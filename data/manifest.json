@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T19:30:01.690Z",
+  "generated_at": "2026-12-23T20:00:01.699Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Bonbast, Tala.ir, CoinLore",
+  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Bonbast, Online gold platforms, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -702,28 +702,28 @@
       "path": "history/COMMODITY_LONDON_COFFEE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COFFEE.json",
       "description": "Daily OHLC history for COMMODITY_LONDON_COFFEE",
-      "records": 4060,
+      "records": 4061,
       "unit": "USD"
     },
     {
       "path": "history/COMMODITY_US_COFFEE_C.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COFFEE_C.json",
       "description": "Daily OHLC history for COMMODITY_US_COFFEE_C",
-      "records": 4062,
+      "records": 4063,
       "unit": "USD"
     },
     {
       "path": "history/COMMODITY_LONDON_COCOA.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COCOA.json",
       "description": "Daily OHLC history for COMMODITY_LONDON_COCOA",
-      "records": 4018,
+      "records": 4019,
       "unit": "GBP"
     },
     {
       "path": "history/COMMODITY_US_COCOA.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COCOA.json",
       "description": "Daily OHLC history for COMMODITY_US_COCOA",
-      "records": 4060,
+      "records": 4061,
       "unit": "USD"
     },
     {
