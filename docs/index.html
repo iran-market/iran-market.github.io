@@ -360,6 +360,7 @@ foreach (array_slice($payload['data'], -7) as $candle) {
 <li>واحد پول در <code>meta.currency</code> است، با همان کدهای <a href="#price">فیلد <code>currency</code></a>؛ قیمت‌های داخلی به تومان‌اند.</li>
 <li>روزهای تعطیل بازار در فایل نیستند. در نمودار از تاریخ هر روز استفاده کنید، نه از شمارهٔ ردیف.</li>
 <li>فایل هر نماد روزی یک بار ساخته می‌شود، پس قیمت پایانی روز جاری هنوز قطعی نیست.</li>
+<li>فایل‌های ریالی رمزارزها (مثل <code>BTC_IRR.json</code>) که پیش از ۳ دی ۱۴۰۵ ساخته شده‌اند، بیشتر روزهای تا ۱۷ مرداد ۱۴۰۴ را با تاریخ یک روز زودتر دارند. اشتباه از منبع بود و اصلاح شد؛ اگر نسخهٔ قدیمی را نگه داشته‌اید، دوباره دریافتش کنید.</li>
 </ul>
 </section>
 
@@ -674,7 +675,7 @@ interface History {
 <div class="table-box"><table class="sources stack">
 <thead><tr><th scope="col"><code>source</code></th><th scope="col">منبع</th><th scope="col">برای چه</th><th scope="col">میزبان</th></tr></thead>
 <tbody>
-<tr><td><code>tgju</code></td><td>TGJU</td><td>بیشتر نمادها؛ و فایل‌های تاریخچه (در رمزارزها، روزهای جاافتاده یا ناقصش از کندل روزانهٔ نوبیتکس، والکس و بایننس می‌آید)</td><td>ایران</td></tr>
+<tr><td><code>tgju</code></td><td>TGJU</td><td>بیشتر نمادها؛ و فایل‌های تاریخچه (در رمزارزها، روزهای جاافتاده، ناقص یا نادرستش از کندل روزانهٔ نوبیتکس، والکس و بایننس می‌آید)</td><td>ایران</td></tr>
 <tr><td><code>nobitex</code> <code>wallex</code></td><td>نوبیتکس، والکس</td><td>رمزارز به ریال</td><td>ایران</td></tr>
 <tr><td><code>bitpin</code></td><td>بیت‌پین</td><td>پشتیبان رمزارز</td><td>ایران</td></tr>
 <tr><td><code>alanchand</code></td><td>الان‌چند</td><td>پشتیبان ارز، طلا، سکه و تتر</td><td>خارج</td></tr>
