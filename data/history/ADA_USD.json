@@ -42368,6 +42368,19 @@
       "date_jalali": "1405/06/11"
     },
     {
+      "t": "2026-09-02T20:30:00.000Z",
+      "t_tehran": "2026-09-03T00:00:00+03:30",
+      "open": 0.1978,
+      "high": 0.225,
+      "low": 0.1975,
+      "close": 0.2233,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/06/12"
+    },
+    {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
       "open": 0.2217,
@@ -43774,10 +43787,10 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 0.1301102,
-      "high": 0.13022903,
-      "low": 0.12508853,
-      "close": 0.12508853,
+      "open": 0.1301,
+      "high": 0.1302,
+      "low": 0.1251,
+      "close": 0.1251,
       "volume": null,
       "ticks": 253,
       "origin": "source",
@@ -43787,40 +43800,40 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 0.12451493,
-      "high": 0.12594535,
-      "low": 0.12208627,
-      "close": 0.12451493,
+      "open": 0.123,
+      "high": 0.1259,
+      "low": 0.1221,
+      "close": 0.1245,
       "volume": null,
       "ticks": 349,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     },
     {
       "t": "2026-12-22T20:30:00.000Z",
       "t_tehran": "2026-12-23T00:00:00+03:30",
       "open": 0.12493814,
-      "high": 0.12819441,
-      "low": 0.12493814,
-      "close": 0.12817353,
+      "high": 0.13349819,
+      "low": 0.12443905,
+      "close": 0.1264092,
       "volume": null,
-      "ticks": 12,
+      "ticks": 528,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
     "symbol": "ADA_USD",
     "interval": "1d",
-    "source": "TGJU",
+    "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3370,
+    "count": 3371,
     "next_cursor": null,
-    "published_at": "2026-12-22T21:30:01.750Z",
+    "published_at": "2026-12-23T18:00:05.209Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ADA_USD.json",
     "currency": "USD"

@@ -62115,6 +62115,19 @@
       "date_jalali": "1405/06/11"
     },
     {
+      "t": "2026-09-02T20:30:00.000Z",
+      "t_tehran": "2026-09-03T00:00:00+03:30",
+      "open": 1.3486,
+      "high": 1.4835,
+      "low": 1.3401,
+      "close": 1.4813,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/06/12"
+    },
+    {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
       "open": 1.45,
@@ -63521,10 +63534,10 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 0.77054522,
-      "high": 0.77057961,
-      "low": 0.74708886,
-      "close": 0.75017286,
+      "open": 0.7705,
+      "high": 0.7706,
+      "low": 0.7471,
+      "close": 0.7502,
       "volume": null,
       "ticks": 247,
       "origin": "source",
@@ -63534,40 +63547,40 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 0.75217391,
-      "high": 0.75217391,
-      "low": 0.73622341,
-      "close": 0.75217391,
+      "open": 0.7423,
+      "high": 0.7522,
+      "low": 0.7362,
+      "close": 0.7522,
       "volume": null,
       "ticks": 356,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     },
     {
       "t": "2026-12-22T20:30:00.000Z",
       "t_tehran": "2026-12-23T00:00:00+03:30",
       "open": 0.75482969,
-      "high": 0.77574058,
+      "high": 0.79716677,
       "low": 0.75482969,
-      "close": 0.77574058,
+      "close": 0.76711877,
       "volume": null,
-      "ticks": 12,
+      "ticks": 530,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
     "symbol": "XRP_USD",
     "interval": "1d",
-    "source": "TGJU",
+    "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 4889,
+    "count": 4890,
     "next_cursor": null,
-    "published_at": "2026-12-22T21:30:01.750Z",
+    "published_at": "2026-12-23T18:00:05.209Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XRP_USD.json",
     "currency": "USD"
