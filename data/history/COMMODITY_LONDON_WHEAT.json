@@ -52321,7 +52321,9 @@
       "volume": null,
       "ticks": null,
       "origin": "source",
-      "quality": [],
+      "quality": [
+        "gap_before"
+      ],
       "date_jalali": "1405/08/11"
     },
     {
@@ -52782,17 +52784,28 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 208.2,
-      "high": 208.2,
-      "low": 208.2,
+      "open": 206.8,
+      "high": 210.6,
+      "low": 206.8,
       "close": 208.2,
       "volume": null,
-      "ticks": 3,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 5,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-22T20:30:00.000Z",
+      "t_tehran": "2026-12-23T00:00:00+03:30",
+      "open": 208,
+      "high": 209.6,
+      "low": 204.8,
+      "close": 208,
+      "volume": null,
+      "ticks": 50,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
@@ -52800,9 +52813,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3976,
+    "count": 3977,
     "next_cursor": null,
-    "published_at": "2026-12-23T00:30:01.661Z",
+    "published_at": "2026-12-23T20:30:01.940Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_WHEAT.json",
     "currency": "GBP"
