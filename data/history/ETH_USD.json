@@ -52586,6 +52586,19 @@
       "date_jalali": "1405/06/11"
     },
     {
+      "t": "2026-09-02T20:30:00.000Z",
+      "t_tehran": "2026-09-03T00:00:00+03:30",
+      "open": 2391.56,
+      "high": 2529.84,
+      "low": 2370.14,
+      "close": 2510.17,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/06/12"
+    },
+    {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
       "open": 2525,
@@ -54005,40 +54018,40 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 1477.59,
+      "open": 1453.78,
       "high": 1496.62,
       "low": 1453.13,
       "close": 1496.62,
       "volume": null,
-      "ticks": 342,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 343,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     },
     {
       "t": "2026-12-22T20:30:00.000Z",
       "t_tehran": "2026-12-23T00:00:00+03:30",
       "open": 1507.13,
-      "high": 1523.99,
-      "low": 1507.13,
-      "close": 1523.99,
+      "high": 1581.38,
+      "low": 1486.53,
+      "close": 1509.98,
       "volume": null,
-      "ticks": 5,
+      "ticks": 513,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
     "symbol": "ETH_USD",
     "interval": "1d",
-    "source": "TGJU",
+    "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 4156,
+    "count": 4157,
     "next_cursor": null,
-    "published_at": "2026-12-22T21:00:01.967Z",
+    "published_at": "2026-12-23T17:30:01.755Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
     "currency": "USD"
