@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T04:30:01.737Z",
+  "generated_at": "2026-12-23T05:00:01.628Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Binance, Nobitex, Bonbast, Alanchand, LiveData.ir, Online gold platforms, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -583,28 +583,28 @@
       "path": "history/AVAX_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_USD.json",
       "description": "Daily OHLC history for AVAX_USD",
-      "records": 2282,
+      "records": 2283,
       "unit": "USD"
     },
     {
       "path": "history/TON_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TON_USD.json",
       "description": "Daily OHLC history for TON_USD",
-      "records": 1752,
+      "records": 1945,
       "unit": "USD"
     },
     {
       "path": "history/BTC_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_IRR.json",
       "description": "Daily OHLC history for BTC_IRR",
-      "records": 2093,
+      "records": 2094,
       "unit": "IRT"
     },
     {
       "path": "history/BNB_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_IRR.json",
       "description": "Daily OHLC history for BNB_IRR",
-      "records": 2091,
+      "records": 2092,
       "unit": "IRT"
     },
     {
