@@ -30585,6 +30585,40 @@
         "ohlc_repaired"
       ],
       "date_jalali": "1405/09/28"
+    },
+    {
+      "t": "2026-12-21T20:30:00.000Z",
+      "t_tehran": "2026-12-22T00:00:00+03:30",
+      "open": 0.00000314,
+      "high": 0.00000314,
+      "low": 0.00000314,
+      "close": 0.00000314,
+      "volume": null,
+      "ticks": 175,
+      "origin": "derived",
+      "quality": [
+        "spike",
+        "out_of_order",
+        "ohlc_repaired"
+      ],
+      "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-22T20:30:00.000Z",
+      "t_tehran": "2026-12-23T00:00:00+03:30",
+      "open": 0.00000315,
+      "high": 0.0000033,
+      "low": 0.00000315,
+      "close": 0.00000318,
+      "volume": null,
+      "ticks": 102,
+      "origin": "derived",
+      "quality": [
+        "spike",
+        "out_of_order",
+        "ohlc_repaired"
+      ],
+      "date_jalali": "1405/10/02"
     }
   ],
   "meta": {
@@ -30592,9 +30626,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2332,
+    "count": 2334,
     "next_cursor": null,
-    "published_at": "2026-12-22T08:00:02.066Z",
+    "published_at": "2026-12-23T04:30:01.737Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SHIB_USD.json",
     "currency": "USD"
