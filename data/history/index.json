@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-23T13:00:01.770Z",
+    "published_at": "2026-12-23T13:30:01.876Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -382,7 +382,7 @@
       "currency": "IRT",
       "from": "2013-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-22T17:30:02.034Z"
+      "history_published_at": "2026-12-23T13:30:01.876Z"
     },
     {
       "symbol": "XAU_USD",
@@ -391,11 +391,11 @@
       "category": "precious_metal",
       "file": "history/XAU_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XAU_USD.json",
-      "records": 4195,
+      "records": 4196,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-22T17:30:02.034Z"
+      "to": "2026-12-22T20:30:00.000Z",
+      "history_published_at": "2026-12-23T13:30:01.876Z"
     },
     {
       "symbol": "SILVER",
@@ -404,11 +404,11 @@
       "category": "precious_metal",
       "file": "history/SILVER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER.json",
-      "records": 4201,
+      "records": 4202,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-22T17:30:02.034Z"
+      "to": "2026-12-22T20:30:00.000Z",
+      "history_published_at": "2026-12-23T13:30:01.876Z"
     },
     {
       "symbol": "SILVER_999_IRR",
@@ -421,7 +421,7 @@
       "currency": "IRT",
       "from": "2020-10-30T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-22T17:30:02.034Z"
+      "history_published_at": "2026-12-23T13:30:01.876Z"
     },
     {
       "symbol": "PLATINUM",
