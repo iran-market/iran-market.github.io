@@ -27296,9 +27296,11 @@
       "low": 290270,
       "close": 290290,
       "volume": null,
-      "ticks": 11,
+      "ticks": 95,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/10/01"
     }
   ],
@@ -27309,7 +27311,7 @@
     "unit": "toman",
     "count": 2097,
     "next_cursor": null,
-    "published_at": "2026-12-22T10:00:02.135Z",
+    "published_at": "2026-12-23T06:00:01.672Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDC_IRR.json",
     "currency": "IRT"
