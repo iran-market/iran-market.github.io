@@ -44136,16 +44136,14 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 155980,
+      "open": 155650,
       "high": 156430,
-      "low": 155790,
-      "close": 156140,
+      "low": 155650,
+      "close": 156130,
       "volume": null,
-      "ticks": 1019,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 1207,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     }
   ],
@@ -44156,7 +44154,7 @@
     "unit": "toman",
     "count": 3390,
     "next_cursor": null,
-    "published_at": "2026-12-22T15:00:01.649Z",
+    "published_at": "2026-12-23T11:00:02.074Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/NZD_IRR_FREE.json",
     "currency": "IRT"

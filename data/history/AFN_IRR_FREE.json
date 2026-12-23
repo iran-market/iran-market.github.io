@@ -43604,16 +43604,14 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 4335,
+      "open": 4326,
       "high": 4377,
       "low": 4321,
-      "close": 4360,
+      "close": 4327,
       "volume": null,
-      "ticks": 813,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 904,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     }
   ],
@@ -43624,7 +43622,7 @@
     "unit": "toman",
     "count": 3350,
     "next_cursor": null,
-    "published_at": "2026-12-22T15:00:01.649Z",
+    "published_at": "2026-12-23T11:00:02.074Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AFN_IRR_FREE.json",
     "currency": "IRT"
