@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-23T07:00:01.658Z",
+    "published_at": "2026-12-23T07:30:01.802Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance",
     "total": 128,
@@ -1457,11 +1457,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_LONDON_SUGAR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_SUGAR.json",
-      "records": 3957,
+      "records": 3966,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-09-24T20:30:00.000Z",
-      "history_published_at": "2026-12-22T11:30:01.717Z"
+      "to": "2026-11-11T20:30:00.000Z",
+      "history_published_at": "2026-12-23T07:30:01.802Z"
     },
     {
       "symbol": "COMMODITY_ORANGE_JUICE",
@@ -1470,11 +1470,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_ORANGE_JUICE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ORANGE_JUICE.json",
-      "records": 4007,
+      "records": 4062,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-10-16T20:30:00.000Z",
-      "history_published_at": "2026-12-22T11:30:01.717Z"
+      "to": "2026-12-22T20:30:00.000Z",
+      "history_published_at": "2026-12-23T07:30:01.802Z"
     },
     {
       "symbol": "COMMODITY_SOYBEAN_OIL",
@@ -1483,11 +1483,11 @@
       "category": "energy",
       "file": "history/COMMODITY_SOYBEAN_OIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_OIL.json",
-      "records": 4051,
+      "records": 4104,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-10-16T20:30:00.000Z",
-      "history_published_at": "2026-12-22T11:30:01.717Z"
+      "to": "2026-12-22T20:30:00.000Z",
+      "history_published_at": "2026-12-23T07:30:01.802Z"
     },
     {
       "symbol": "ALUMINIUM",
@@ -1561,11 +1561,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_LEAD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json",
-      "records": 3949,
+      "records": 3996,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-10-15T20:30:00.000Z",
-      "history_published_at": "2026-12-22T11:30:01.717Z"
+      "to": "2026-12-22T20:30:00.000Z",
+      "history_published_at": "2026-12-23T07:30:01.802Z"
     },
     {
       "symbol": "BASE_GLOBAL_TIN",
