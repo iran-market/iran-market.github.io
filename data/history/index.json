@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-23T17:30:01.755Z",
+    "published_at": "2026-12-23T17:34:22.815Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -14,11 +14,11 @@
       "category": "currency",
       "file": "history/USD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json",
-      "records": 4036,
+      "records": 4035,
       "currency": "IRT",
-      "from": "2011-11-25T20:30:00.000Z",
+      "from": "2011-11-26T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T09:00:01.818Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "EUR_IRR_FREE",
@@ -27,11 +27,11 @@
       "category": "currency",
       "file": "history/EUR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/EUR_IRR_FREE.json",
-      "records": 3804,
+      "records": 3803,
       "currency": "IRT",
-      "from": "2012-06-27T19:30:00.000Z",
+      "from": "2012-06-28T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T09:00:01.818Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GBP_IRR_FREE",
@@ -40,11 +40,11 @@
       "category": "currency",
       "file": "history/GBP_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GBP_IRR_FREE.json",
-      "records": 3799,
+      "records": 3798,
       "currency": "IRT",
-      "from": "2012-08-31T19:30:00.000Z",
+      "from": "2012-09-01T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T09:00:01.818Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "AED_IRR_FREE",
@@ -53,11 +53,11 @@
       "category": "currency",
       "file": "history/AED_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AED_IRR_FREE.json",
-      "records": 3734,
+      "records": 3733,
       "currency": "IRT",
-      "from": "2012-08-31T19:30:00.000Z",
+      "from": "2012-09-01T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T09:00:01.818Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "TRY_IRR_FREE",
@@ -66,11 +66,11 @@
       "category": "currency",
       "file": "history/TRY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRY_IRR_FREE.json",
-      "records": 3234,
+      "records": 3233,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T10:00:01.843Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "CAD_IRR_FREE",
@@ -79,11 +79,11 @@
       "category": "currency",
       "file": "history/CAD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CAD_IRR_FREE.json",
-      "records": 3296,
+      "records": 3295,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T10:00:01.843Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "CHF_IRR_FREE",
@@ -92,11 +92,11 @@
       "category": "currency",
       "file": "history/CHF_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CHF_IRR_FREE.json",
-      "records": 3284,
+      "records": 3283,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T10:00:01.843Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "CNY_IRR_FREE",
@@ -105,11 +105,11 @@
       "category": "currency",
       "file": "history/CNY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CNY_IRR_FREE.json",
-      "records": 3259,
+      "records": 3258,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T10:00:01.843Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "JPY_IRR_FREE",
@@ -120,9 +120,9 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/JPY_IRR_FREE.json",
       "records": 3250,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T10:30:01.693Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "IQD_IRR_FREE",
@@ -133,9 +133,9 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/IQD_IRR_FREE.json",
       "records": 2877,
       "currency": "IRT",
-      "from": "2014-07-22T19:30:00.000Z",
+      "from": "2014-07-23T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T10:30:01.693Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "AUD_IRR_FREE",
@@ -144,11 +144,11 @@
       "category": "currency",
       "file": "history/AUD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AUD_IRR_FREE.json",
-      "records": 3293,
+      "records": 3292,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T10:30:01.693Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "SGD_IRR_FREE",
@@ -157,11 +157,11 @@
       "category": "currency",
       "file": "history/SGD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SGD_IRR_FREE.json",
-      "records": 3397,
+      "records": 3396,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T10:30:01.693Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "NZD_IRR_FREE",
@@ -170,11 +170,11 @@
       "category": "currency",
       "file": "history/NZD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/NZD_IRR_FREE.json",
-      "records": 3390,
+      "records": 3389,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T11:00:02.074Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "HKD_IRR_FREE",
@@ -183,11 +183,11 @@
       "category": "currency",
       "file": "history/HKD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/HKD_IRR_FREE.json",
-      "records": 3377,
+      "records": 3376,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T11:00:02.074Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "AFN_IRR_FREE",
@@ -198,9 +198,9 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AFN_IRR_FREE.json",
       "records": 3350,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T11:00:02.074Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "PKR_IRR_FREE",
@@ -209,11 +209,11 @@
       "category": "currency",
       "file": "history/PKR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PKR_IRR_FREE.json",
-      "records": 3346,
+      "records": 3345,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T11:00:02.074Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "RUB_IRR_FREE",
@@ -222,11 +222,11 @@
       "category": "currency",
       "file": "history/RUB_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/RUB_IRR_FREE.json",
-      "records": 3319,
+      "records": 3318,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T11:30:01.947Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "INR_IRR_FREE",
@@ -235,11 +235,11 @@
       "category": "currency",
       "file": "history/INR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/INR_IRR_FREE.json",
-      "records": 3305,
+      "records": 3304,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T11:30:01.947Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "SAR_IRR_FREE",
@@ -248,11 +248,11 @@
       "category": "currency",
       "file": "history/SAR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SAR_IRR_FREE.json",
-      "records": 3303,
+      "records": 3302,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T11:30:01.947Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "QAR_IRR_FREE",
@@ -261,11 +261,11 @@
       "category": "currency",
       "file": "history/QAR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/QAR_IRR_FREE.json",
-      "records": 3301,
+      "records": 3300,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T11:30:01.947Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "BHD_IRR_FREE",
@@ -274,11 +274,11 @@
       "category": "currency",
       "file": "history/BHD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BHD_IRR_FREE.json",
-      "records": 3299,
+      "records": 3298,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T12:00:01.898Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "AZN_IRR_FREE",
@@ -287,11 +287,11 @@
       "category": "currency",
       "file": "history/AZN_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AZN_IRR_FREE.json",
-      "records": 3295,
+      "records": 3294,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T12:00:01.898Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "OMR_IRR_FREE",
@@ -300,11 +300,11 @@
       "category": "currency",
       "file": "history/OMR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OMR_IRR_FREE.json",
-      "records": 3291,
+      "records": 3290,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T12:00:01.898Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "KWD_IRR_FREE",
@@ -313,11 +313,11 @@
       "category": "currency",
       "file": "history/KWD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/KWD_IRR_FREE.json",
-      "records": 3288,
+      "records": 3287,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T12:00:01.898Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "NOK_IRR_FREE",
@@ -326,11 +326,11 @@
       "category": "currency",
       "file": "history/NOK_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/NOK_IRR_FREE.json",
-      "records": 3248,
+      "records": 3247,
       "currency": "IRT",
-      "from": "2014-07-20T19:30:00.000Z",
+      "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T12:30:01.992Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_18K_IRR",
@@ -339,11 +339,11 @@
       "category": "gold",
       "file": "history/GOLD_18K_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_18K_IRR.json",
-      "records": 3588,
+      "records": 3587,
       "currency": "IRT",
-      "from": "2013-07-21T19:30:00.000Z",
+      "from": "2013-07-22T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T12:30:01.992Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_24K_IRR",
@@ -352,11 +352,11 @@
       "category": "gold",
       "file": "history/GOLD_24K_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_24K_IRR.json",
-      "records": 3447,
+      "records": 3446,
       "currency": "IRT",
-      "from": "2014-05-01T19:30:00.000Z",
+      "from": "2014-05-02T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T12:30:01.992Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_USED_IRR",
@@ -365,11 +365,11 @@
       "category": "gold",
       "file": "history/GOLD_USED_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_USED_IRR.json",
-      "records": 2268,
+      "records": 2267,
       "currency": "IRT",
-      "from": "2018-03-16T20:30:00.000Z",
+      "from": "2018-03-17T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T12:30:01.992Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_MESGHAL_IRR",
@@ -378,11 +378,11 @@
       "category": "gold",
       "file": "history/GOLD_MESGHAL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MESGHAL_IRR.json",
-      "records": 3590,
+      "records": 3589,
       "currency": "IRT",
-      "from": "2013-07-21T19:30:00.000Z",
+      "from": "2013-07-22T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T13:30:01.876Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "XAU_USD",
@@ -417,11 +417,11 @@
       "category": "precious_metal",
       "file": "history/SILVER_999_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER_999_IRR.json",
-      "records": 1749,
+      "records": 1745,
       "currency": "IRT",
-      "from": "2020-10-30T20:30:00.000Z",
+      "from": "2020-10-31T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T13:30:01.876Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "PLATINUM",
@@ -456,11 +456,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_IRR.json",
-      "records": 4197,
+      "records": 4196,
       "currency": "IRT",
-      "from": "2010-12-31T20:30:00.000Z",
+      "from": "2011-01-01T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T14:00:01.683Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_BAHAR_IRR",
@@ -469,11 +469,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_IRR.json",
-      "records": 3569,
+      "records": 3568,
       "currency": "IRT",
-      "from": "2013-07-21T19:30:00.000Z",
+      "from": "2013-07-22T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T14:00:01.683Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_HALF_IRR",
@@ -482,11 +482,11 @@
       "category": "coin",
       "file": "history/COIN_HALF_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_IRR.json",
-      "records": 3511,
+      "records": 3510,
       "currency": "IRT",
-      "from": "2013-07-21T19:30:00.000Z",
+      "from": "2013-07-22T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T14:30:01.824Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_QUARTER_IRR",
@@ -495,11 +495,11 @@
       "category": "coin",
       "file": "history/COIN_QUARTER_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_IRR.json",
-      "records": 3496,
+      "records": 3495,
       "currency": "IRT",
-      "from": "2013-07-21T19:30:00.000Z",
+      "from": "2013-07-22T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T14:30:01.824Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_GRAMI_IRR",
@@ -508,11 +508,11 @@
       "category": "coin",
       "file": "history/COIN_GRAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_IRR.json",
-      "records": 3431,
+      "records": 3430,
       "currency": "IRT",
-      "from": "2013-07-21T19:30:00.000Z",
+      "from": "2013-07-22T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T14:30:01.824Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_EMAMI_RETAIL_IRR",
@@ -521,11 +521,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_RETAIL_IRR.json",
-      "records": 2446,
+      "records": 2445,
       "currency": "IRT",
-      "from": "2017-07-04T19:30:00.000Z",
+      "from": "2017-07-05T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T14:30:01.824Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_BAHAR_RETAIL_IRR",
@@ -534,11 +534,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_RETAIL_IRR.json",
-      "records": 2422,
+      "records": 2421,
       "currency": "IRT",
-      "from": "2017-07-04T19:30:00.000Z",
+      "from": "2017-07-05T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T15:30:01.774Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_HALF_RETAIL_IRR",
@@ -547,11 +547,11 @@
       "category": "coin",
       "file": "history/COIN_HALF_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_RETAIL_IRR.json",
-      "records": 2376,
+      "records": 2375,
       "currency": "IRT",
-      "from": "2017-07-04T19:30:00.000Z",
+      "from": "2017-07-05T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T15:30:01.774Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_QUARTER_RETAIL_IRR",
@@ -560,11 +560,11 @@
       "category": "coin",
       "file": "history/COIN_QUARTER_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_RETAIL_IRR.json",
-      "records": 2364,
+      "records": 2363,
       "currency": "IRT",
-      "from": "2017-07-04T19:30:00.000Z",
+      "from": "2017-07-05T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T15:30:01.774Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_GRAMI_RETAIL_IRR",
@@ -573,11 +573,11 @@
       "category": "coin",
       "file": "history/COIN_GRAMI_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_RETAIL_IRR.json",
-      "records": 2327,
+      "records": 2326,
       "currency": "IRT",
-      "from": "2017-07-04T19:30:00.000Z",
+      "from": "2017-07-05T19:30:00.000Z",
       "to": "2026-12-19T20:30:00.000Z",
-      "history_published_at": "2026-12-23T15:30:01.774Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_EMAMI_BUBBLE_IRR",
@@ -586,11 +586,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_BUBBLE_IRR.json",
-      "records": 2066,
+      "records": 2065,
       "currency": "IRT",
-      "from": "2019-01-04T20:30:00.000Z",
+      "from": "2019-01-05T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T16:00:01.824Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_BAHAR_BUBBLE_IRR",
@@ -599,11 +599,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_BUBBLE_IRR.json",
-      "records": 2037,
+      "records": 2036,
       "currency": "IRT",
-      "from": "2019-02-11T20:30:00.000Z",
+      "from": "2019-02-12T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T16:00:01.824Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_HALF_BUBBLE_IRR",
@@ -612,11 +612,11 @@
       "category": "coin",
       "file": "history/COIN_HALF_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_BUBBLE_IRR.json",
-      "records": 2035,
+      "records": 2034,
       "currency": "IRT",
-      "from": "2019-02-11T20:30:00.000Z",
+      "from": "2019-02-12T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T16:00:01.824Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_QUARTER_BUBBLE_IRR",
@@ -625,11 +625,11 @@
       "category": "coin",
       "file": "history/COIN_QUARTER_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_BUBBLE_IRR.json",
-      "records": 2036,
+      "records": 2035,
       "currency": "IRT",
-      "from": "2019-02-11T20:30:00.000Z",
+      "from": "2019-02-12T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T16:00:01.824Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "COIN_GRAMI_BUBBLE_IRR",
@@ -638,11 +638,11 @@
       "category": "coin",
       "file": "history/COIN_GRAMI_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_BUBBLE_IRR.json",
-      "records": 2037,
+      "records": 2036,
       "currency": "IRT",
-      "from": "2019-02-11T20:30:00.000Z",
+      "from": "2019-02-12T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T16:30:01.938Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_MELTED_WHOLESALE",
@@ -651,11 +651,11 @@
       "category": "gold",
       "file": "history/GOLD_MELTED_WHOLESALE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_WHOLESALE.json",
-      "records": 2553,
+      "records": 2552,
       "currency": "IRT",
-      "from": "2017-04-06T19:30:00.000Z",
+      "from": "2017-04-07T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T16:30:01.938Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_17",
@@ -664,11 +664,11 @@
       "category": "gold",
       "file": "history/GOLD_17.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17.json",
-      "records": 2549,
+      "records": 2548,
       "currency": "IRT",
-      "from": "2017-04-06T19:30:00.000Z",
+      "from": "2017-04-07T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T16:30:01.938Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_FUTURES",
@@ -677,11 +677,11 @@
       "category": "gold",
       "file": "history/GOLD_FUTURES.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_FUTURES.json",
-      "records": 2273,
+      "records": 2272,
       "currency": "IRT",
-      "from": "2018-03-16T20:30:00.000Z",
+      "from": "2018-03-17T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T16:30:01.938Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_WORLD_FUTURES",
@@ -690,11 +690,11 @@
       "category": "gold",
       "file": "history/GOLD_WORLD_FUTURES.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_WORLD_FUTURES.json",
-      "records": 2272,
+      "records": 2271,
       "currency": "IRT",
-      "from": "2018-03-16T20:30:00.000Z",
+      "from": "2018-03-17T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T17:00:01.800Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_18K_740_IRR",
@@ -703,11 +703,11 @@
       "category": "gold",
       "file": "history/GOLD_18K_740_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_18K_740_IRR.json",
-      "records": 2268,
+      "records": 2267,
       "currency": "IRT",
-      "from": "2018-03-16T20:30:00.000Z",
+      "from": "2018-03-17T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T17:00:01.800Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_17_COIN",
@@ -716,11 +716,11 @@
       "category": "gold",
       "file": "history/GOLD_17_COIN.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17_COIN.json",
-      "records": 2267,
+      "records": 2266,
       "currency": "IRT",
-      "from": "2018-03-17T20:30:00.000Z",
+      "from": "2018-03-18T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T17:00:01.800Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "GOLD_MELTED_TRANSFER",
@@ -729,11 +729,11 @@
       "category": "gold",
       "file": "history/GOLD_MELTED_TRANSFER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_TRANSFER.json",
-      "records": 1741,
+      "records": 1740,
       "currency": "IRT",
-      "from": "2017-04-06T19:30:00.000Z",
+      "from": "2017-04-07T19:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T17:00:01.800Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "USDT_IRR",
@@ -1158,11 +1158,11 @@
       "category": "energy",
       "file": "history/BRENT_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BRENT_USD.json",
-      "records": 4565,
+      "records": 4561,
       "currency": "USD",
-      "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-22T22:00:01.623Z"
+      "from": "2011-01-02T20:30:00.000Z",
+      "to": "2026-12-22T20:30:00.000Z",
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "OIL",
@@ -1171,11 +1171,11 @@
       "category": "energy",
       "file": "history/OIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OIL.json",
-      "records": 4552,
+      "records": 4548,
       "currency": "USD",
-      "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-20T20:30:00.000Z",
-      "history_published_at": "2026-12-22T23:30:01.793Z"
+      "from": "2011-01-02T20:30:00.000Z",
+      "to": "2026-12-21T20:30:00.000Z",
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "ENERGY_NATURAL_GAS",
@@ -1197,11 +1197,11 @@
       "category": "energy",
       "file": "history/OPEC_BASKET_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OPEC_BASKET_USD.json",
-      "records": 2635,
+      "records": 2634,
       "currency": "USD",
-      "from": "2015-03-06T20:30:00.000Z",
+      "from": "2015-03-07T20:30:00.000Z",
       "to": "2026-12-20T20:30:00.000Z",
-      "history_published_at": "2026-12-22T23:30:01.793Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "ENERGY_GASOLINE_RBOB",
@@ -1537,9 +1537,9 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_NICKEL.json",
       "records": 4005,
       "currency": "USD",
-      "from": "2011-01-02T20:30:00.000Z",
+      "from": "2011-01-03T20:30:00.000Z",
       "to": "2026-12-22T20:30:00.000Z",
-      "history_published_at": "2026-12-23T03:30:01.772Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "BASE_GLOBAL_ZINC",
@@ -1550,9 +1550,9 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_ZINC.json",
       "records": 3997,
       "currency": "USD",
-      "from": "2011-01-02T20:30:00.000Z",
+      "from": "2011-01-03T20:30:00.000Z",
       "to": "2026-12-22T20:30:00.000Z",
-      "history_published_at": "2026-12-23T03:30:01.772Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "BASE_GLOBAL_LEAD",
@@ -1563,9 +1563,9 @@
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json",
       "records": 3996,
       "currency": "USD",
-      "from": "2011-01-02T20:30:00.000Z",
+      "from": "2011-01-03T20:30:00.000Z",
       "to": "2026-12-22T20:30:00.000Z",
-      "history_published_at": "2026-12-23T07:30:01.802Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "BASE_GLOBAL_TIN",
@@ -1587,11 +1587,11 @@
       "category": "commodity",
       "file": "history/BASE_US_STEEL_COIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json",
-      "records": 3536,
+      "records": 3533,
       "currency": "USD",
-      "from": "2013-08-17T19:30:00.000Z",
+      "from": "2013-08-18T19:30:00.000Z",
       "to": "2026-12-22T20:30:00.000Z",
-      "history_published_at": "2026-12-23T08:00:01.739Z"
+      "history_published_at": "2026-12-23T17:34:22.815Z"
     },
     {
       "symbol": "DIFF_EUR_USD",
