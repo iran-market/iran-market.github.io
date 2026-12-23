@@ -90,9 +90,11 @@ print(item["price"], item["currency"], item["timestamp_tehran"])
   <li><code>tgju</code>: بیشتر نمادها، و فایل‌های تاریخچه (فقط روزهای جاافتادهٔ <code>TON_USD</code> و <code>USDC_USD</code> از <code>binance</code> می‌آید)</li>
   <li><code>nobitex</code>، <code>wallex</code> و <code>bitpin</code>: رمزارز به ریال</li>
   <li><code>alanchand</code> و <code>bonbast</code>: پشتیبان ارز، طلا و سکه؛ میزبانشان بیرون از ایران است</li>
-  <li><code>talair</code> (tala.ir) و <code>goldapps</code> (شش پلتفرم آنلاین طلا): پشتیبان طلا</li>
+  <li><code>talair</code> (tala.ir) و <code>goldapps</code> (شش پلتفرم آنلاین طلا): پشتیبان طلا و نقره</li>
   <li><code>binance</code> و <code>livedata</code> (LiveData.ir): پشتیبان رمزارز، فلزات، انرژی، غلات و شاخص‌های جهانی؛ میزبانشان بیرون از ایران است</li>
+  <li><code>coinlore</code>: قیمت دلاری تتر، مونرو و چند رمزارز کوچک، از <a href="https://www.coinlore.com">CoinLore</a>؛ میزبانش بیرون از ایران است</li>
   <li><code>iranmarket</code>: نرخ ریالی رمزارزها که از قیمت دلاری و نرخ تتر محاسبه می‌شود، فقط وقتی هیچ منبع دیگری قیمت تازه ندارد</li>
+  <li><code>worldrates</code>: نرخ ارزهای کم‌معامله که از دلار آزاد و نرخ‌های روزانهٔ <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">بانک مرکزی اروپا</a> و <a href="https://github.com/fawazahmed0/exchange-api">currency-api</a> محاسبه می‌شود، فقط وقتی هیچ منبع دیگری قیمت تازه ندارد</li>
 </ul>
 
 <p dir="rtl" align="right">
@@ -125,6 +127,7 @@ Every file is under `https://raw.githubusercontent.com/iran-market/iran-market.g
 - In `latest.json` and `latest-toman.json` the rows are grouped under `data.categories`; in the other price, symbol and history files `data` is a list.
 - Find a row by `symbol` and read its unit from `currency`: `IRT` toman, `IRR` rial, `USD`, `POINTS` for indexes, pairs and ratios, or the currency of a commodity's own market such as `CNY`.
 - `stale: true` marks an outdated price. `timestamp` is the time of the price itself, `checked_at` the last time its source confirmed it.
+- `source` names where a price came from. `coinlore` rows come from [CoinLore](https://www.coinlore.com). `worldrates` rows are our own calculation from the free-market dollar and the daily rates of the [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) and [currency-api](https://github.com/fawazahmed0/exchange-api); they are not the ECB's figures.
 - File names, field names, field types and symbols do not change; new ones may be added.
 - Fetching a file every 10 minutes is enough. Send the `ETag` back in `If-None-Match` to get an empty 304 when nothing changed.
 - The full documentation is in Persian: https://iran-market.github.io/docs/

@@ -22,6 +22,7 @@ const CATEGORY_NAMES = {
 const SOURCE_NAMES = {
   tgju: 'TGJU', nobitex: 'نوبیتکس', wallex: 'والکس', bitpin: 'بیت‌پین', bonbast: 'بن‌بست', alanchand: 'الان‌چند',
   talair: 'tala.ir', binance: 'بایننس', livedata: 'LiveData.ir', goldapps: 'پلتفرم‌های آنلاین طلا', iranmarket: 'Iran Market',
+  coinlore: 'CoinLore', worldrates: 'نرخ روز جهانی',
 };
 const PAGE = 40;
 const HALF_HOUR = 30 * 60_000;

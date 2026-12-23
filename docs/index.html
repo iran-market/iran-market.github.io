@@ -291,7 +291,8 @@ foreach (['USD_IRR_FREE', 'GOLD_18K_IRR', 'BTC_IRR', 'XAU_USD'] as $symbol) {
 <p>بخشی از منبع‌ها داخل ایران هستند و در قطعی از دسترس خارج می‌شوند. فایل‌ها همچنان هر ۳۰ دقیقه منتشر می‌شوند:</p>
 <ul>
 <li>ارز، طلا و سکه از منبع‌هایی می‌آیند که بیرون از ایران میزبانی می‌شوند، تا وقتی خود آن‌ها به‌روز باشند.</li>
-<li>قیمت دلاری رمزارزها از بایننس می‌آید و فلزات، نفت، غلات و شاخص‌های جهانی از LiveData.ir.</li>
+<li>ارزهای کم‌معامله، مثل شیلینگ کنیا، از قیمت دلار آزاد و نرخ روز جهانی محاسبه می‌شوند. <code>source</code> این ردیف‌ها <code>worldrates</code> است.</li>
+<li>قیمت دلاری رمزارزها از بایننس و CoinLore می‌آید و فلزات، نفت، غلات و شاخص‌های جهانی از LiveData.ir.</li>
 <li>قیمت ریالی رمزارزها از قیمت دلاری بایننس و نرخ تتر محاسبه می‌شود. <code>source</code> این ردیف‌ها <code>iranmarket</code> است.</li>
 <li>قیمتی که هیچ منبع تازه‌ای ندارد حذف نمی‌شود؛ آخرین مقدارش با <code>stale: true</code> می‌ماند.</li>
 </ul>
@@ -679,12 +680,15 @@ interface History {
 <tr><td><code>alanchand</code></td><td>الان‌چند</td><td>پشتیبان ارز، طلا، سکه و تتر</td><td>خارج</td></tr>
 <tr><td><code>bonbast</code></td><td>بن‌بست</td><td>پشتیبان ارز، طلا و سکه</td><td>خارج</td></tr>
 <tr><td><code>talair</code></td><td>tala.ir</td><td>پشتیبان طلا و سکه</td><td>ایران</td></tr>
-<tr><td><code>goldapps</code></td><td>شش پلتفرم آنلاین طلا</td><td>پشتیبان طلای ۱۸ عیار</td><td>ایران</td></tr>
+<tr><td><code>goldapps</code></td><td>شش پلتفرم آنلاین طلا</td><td>پشتیبان طلا و نقره</td><td>ایران</td></tr>
 <tr><td><code>binance</code></td><td>بایننس</td><td>پشتیبان رمزارز به دلار؛ و نمادهای <code>BINANCE_*</code></td><td>خارج</td></tr>
 <tr><td><code>livedata</code></td><td>LiveData.ir</td><td>پشتیبان فلزات، انرژی، غلات، شاخص‌ها و جفت‌ارزهای جهانی</td><td>خارج</td></tr>
+<tr><td><code>coinlore</code></td><td><a href="https://www.coinlore.com">CoinLore</a></td><td>قیمت دلاری تتر، مونرو و چند رمزارز کوچک</td><td>خارج</td></tr>
 <tr><td><code>iranmarket</code></td><td>محاسبهٔ خود ما</td><td>رمزارز به ریال، فقط وقتی هیچ منبع دیگری قیمت تازه ندارد</td><td>خارج</td></tr>
+<tr><td><code>worldrates</code></td><td>محاسبهٔ خود ما</td><td>ارزهای کم‌معامله و چند جفت‌ارز، فقط وقتی هیچ منبع دیگری قیمت تازه ندارد</td><td>خارج</td></tr>
 </tbody>
 </table></div>
+<p>ردیف‌های <code>worldrates</code> را خودمان حساب می‌کنیم: نرخ روزانهٔ هر ارز از <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">بانک مرکزی اروپا</a> و <a href="https://github.com/fawazahmed0/exchange-api">currency-api</a>، ضرب در قیمت دلار بازار آزاد ایران، با یک تصحیح کوچک برای اختلافی که بازار ایران معمولاً با این عدد دارد. پس این‌ها نرخ رسمی آن بانک نیستند.</p>
 </section>
 
 <section id="stability">
