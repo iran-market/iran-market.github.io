@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T17:00:01.801Z",
+  "generated_at": "2026-12-24T17:30:03.771Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Bonbast, Binance, Nobitex, LiveData.ir, Alanchand, Tala.ir, CoinLore",
+  "source": "TGJU, Binance, Nobitex, Alanchand, Bonbast, LiveData.ir, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -51,168 +51,168 @@
       "path": "history/USD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json",
       "description": "Daily OHLC history for USD_IRR_FREE",
-      "records": 4036,
+      "records": 4039,
       "unit": "IRT"
     },
     {
       "path": "history/EUR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/EUR_IRR_FREE.json",
       "description": "Daily OHLC history for EUR_IRR_FREE",
-      "records": 3804,
+      "records": 3807,
       "unit": "IRT"
     },
     {
       "path": "history/GBP_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GBP_IRR_FREE.json",
       "description": "Daily OHLC history for GBP_IRR_FREE",
-      "records": 3799,
+      "records": 3802,
       "unit": "IRT"
     },
     {
       "path": "history/AED_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AED_IRR_FREE.json",
       "description": "Daily OHLC history for AED_IRR_FREE",
-      "records": 3734,
+      "records": 3737,
       "unit": "IRT"
     },
     {
       "path": "history/TRY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRY_IRR_FREE.json",
       "description": "Daily OHLC history for TRY_IRR_FREE",
-      "records": 3234,
+      "records": 3237,
       "unit": "IRT"
     },
     {
       "path": "history/CAD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CAD_IRR_FREE.json",
       "description": "Daily OHLC history for CAD_IRR_FREE",
-      "records": 3296,
+      "records": 3299,
       "unit": "IRT"
     },
     {
       "path": "history/CHF_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CHF_IRR_FREE.json",
       "description": "Daily OHLC history for CHF_IRR_FREE",
-      "records": 3284,
+      "records": 3287,
       "unit": "IRT"
     },
     {
       "path": "history/CNY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CNY_IRR_FREE.json",
       "description": "Daily OHLC history for CNY_IRR_FREE",
-      "records": 3259,
+      "records": 3262,
       "unit": "IRT"
     },
     {
       "path": "history/JPY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/JPY_IRR_FREE.json",
       "description": "Daily OHLC history for JPY_IRR_FREE",
-      "records": 3251,
+      "records": 3254,
       "unit": "IRT"
     },
     {
       "path": "history/IQD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/IQD_IRR_FREE.json",
       "description": "Daily OHLC history for IQD_IRR_FREE",
-      "records": 2878,
+      "records": 2881,
       "unit": "IRT"
     },
     {
       "path": "history/AUD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AUD_IRR_FREE.json",
       "description": "Daily OHLC history for AUD_IRR_FREE",
-      "records": 3293,
+      "records": 3296,
       "unit": "IRT"
     },
     {
       "path": "history/SGD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SGD_IRR_FREE.json",
       "description": "Daily OHLC history for SGD_IRR_FREE",
-      "records": 3397,
+      "records": 3400,
       "unit": "IRT"
     },
     {
       "path": "history/NZD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/NZD_IRR_FREE.json",
       "description": "Daily OHLC history for NZD_IRR_FREE",
-      "records": 3390,
+      "records": 3393,
       "unit": "IRT"
     },
     {
       "path": "history/HKD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/HKD_IRR_FREE.json",
       "description": "Daily OHLC history for HKD_IRR_FREE",
-      "records": 3377,
+      "records": 3380,
       "unit": "IRT"
     },
     {
       "path": "history/AFN_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AFN_IRR_FREE.json",
       "description": "Daily OHLC history for AFN_IRR_FREE",
-      "records": 3351,
+      "records": 3354,
       "unit": "IRT"
     },
     {
       "path": "history/PKR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PKR_IRR_FREE.json",
       "description": "Daily OHLC history for PKR_IRR_FREE",
-      "records": 3346,
+      "records": 3349,
       "unit": "IRT"
     },
     {
       "path": "history/RUB_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/RUB_IRR_FREE.json",
       "description": "Daily OHLC history for RUB_IRR_FREE",
-      "records": 3319,
+      "records": 3322,
       "unit": "IRT"
     },
     {
       "path": "history/INR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/INR_IRR_FREE.json",
       "description": "Daily OHLC history for INR_IRR_FREE",
-      "records": 3305,
+      "records": 3308,
       "unit": "IRT"
     },
     {
       "path": "history/SAR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SAR_IRR_FREE.json",
       "description": "Daily OHLC history for SAR_IRR_FREE",
-      "records": 3303,
+      "records": 3306,
       "unit": "IRT"
     },
     {
       "path": "history/QAR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/QAR_IRR_FREE.json",
       "description": "Daily OHLC history for QAR_IRR_FREE",
-      "records": 3301,
+      "records": 3304,
       "unit": "IRT"
     },
     {
       "path": "history/BHD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BHD_IRR_FREE.json",
       "description": "Daily OHLC history for BHD_IRR_FREE",
-      "records": 3299,
+      "records": 3302,
       "unit": "IRT"
     },
     {
       "path": "history/AZN_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AZN_IRR_FREE.json",
       "description": "Daily OHLC history for AZN_IRR_FREE",
-      "records": 3295,
+      "records": 3298,
       "unit": "IRT"
     },
     {
       "path": "history/OMR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OMR_IRR_FREE.json",
       "description": "Daily OHLC history for OMR_IRR_FREE",
-      "records": 3291,
+      "records": 3294,
       "unit": "IRT"
     },
     {
       "path": "history/KWD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/KWD_IRR_FREE.json",
       "description": "Daily OHLC history for KWD_IRR_FREE",
-      "records": 3288,
+      "records": 3291,
       "unit": "IRT"
     },
     {
@@ -247,7 +247,7 @@
       "path": "history/GOLD_MESGHAL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MESGHAL_IRR.json",
       "description": "Daily OHLC history for GOLD_MESGHAL_IRR",
-      "records": 3589,
+      "records": 3593,
       "unit": "IRT"
     },
     {
@@ -268,7 +268,7 @@
       "path": "history/SILVER_999_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER_999_IRR.json",
       "description": "Daily OHLC history for SILVER_999_IRR",
-      "records": 1745,
+      "records": 1764,
       "unit": "IRT"
     },
     {
@@ -289,154 +289,154 @@
       "path": "history/COIN_EMAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_IRR.json",
       "description": "Daily OHLC history for COIN_EMAMI_IRR",
-      "records": 4196,
+      "records": 4200,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_BAHAR_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_IRR.json",
       "description": "Daily OHLC history for COIN_BAHAR_IRR",
-      "records": 3568,
+      "records": 3572,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_HALF_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_IRR.json",
       "description": "Daily OHLC history for COIN_HALF_IRR",
-      "records": 3510,
+      "records": 3514,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_QUARTER_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_IRR.json",
       "description": "Daily OHLC history for COIN_QUARTER_IRR",
-      "records": 3495,
+      "records": 3499,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_GRAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_IRR.json",
       "description": "Daily OHLC history for COIN_GRAMI_IRR",
-      "records": 3430,
+      "records": 3434,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_EMAMI_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_EMAMI_RETAIL_IRR",
-      "records": 2445,
+      "records": 2449,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_BAHAR_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_BAHAR_RETAIL_IRR",
-      "records": 2421,
+      "records": 2425,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_HALF_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_HALF_RETAIL_IRR",
-      "records": 2375,
+      "records": 2379,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_QUARTER_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_QUARTER_RETAIL_IRR",
-      "records": 2363,
+      "records": 2367,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_GRAMI_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_GRAMI_RETAIL_IRR",
-      "records": 2326,
+      "records": 2330,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_EMAMI_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_BUBBLE_IRR.json",
       "description": "Daily OHLC history for COIN_EMAMI_BUBBLE_IRR",
-      "records": 2065,
+      "records": 2069,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_BAHAR_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_BUBBLE_IRR.json",
       "description": "Daily OHLC history for COIN_BAHAR_BUBBLE_IRR",
-      "records": 2036,
+      "records": 2040,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_HALF_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_BUBBLE_IRR.json",
       "description": "Daily OHLC history for COIN_HALF_BUBBLE_IRR",
-      "records": 2034,
+      "records": 2038,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_QUARTER_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_BUBBLE_IRR.json",
       "description": "Daily OHLC history for COIN_QUARTER_BUBBLE_IRR",
-      "records": 2035,
+      "records": 2039,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_GRAMI_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_BUBBLE_IRR.json",
       "description": "Daily OHLC history for COIN_GRAMI_BUBBLE_IRR",
-      "records": 2036,
+      "records": 2040,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_MELTED_WHOLESALE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_WHOLESALE.json",
       "description": "Daily OHLC history for GOLD_MELTED_WHOLESALE",
-      "records": 2552,
+      "records": 2556,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_17.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17.json",
       "description": "Daily OHLC history for GOLD_17",
-      "records": 2548,
+      "records": 2552,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_FUTURES.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_FUTURES.json",
       "description": "Daily OHLC history for GOLD_FUTURES",
-      "records": 2272,
+      "records": 2276,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_WORLD_FUTURES.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_WORLD_FUTURES.json",
       "description": "Daily OHLC history for GOLD_WORLD_FUTURES",
-      "records": 2271,
+      "records": 2275,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_18K_740_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_18K_740_IRR.json",
       "description": "Daily OHLC history for GOLD_18K_740_IRR",
-      "records": 2267,
+      "records": 2271,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_17_COIN.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17_COIN.json",
       "description": "Daily OHLC history for GOLD_17_COIN",
-      "records": 2266,
+      "records": 2270,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_MELTED_TRANSFER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_TRANSFER.json",
       "description": "Daily OHLC history for GOLD_MELTED_TRANSFER",
-      "records": 1740,
+      "records": 1741,
       "unit": "IRT"
     },
     {
@@ -471,21 +471,21 @@
       "path": "history/SOL_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_USD.json",
       "description": "Daily OHLC history for SOL_USD",
-      "records": 2449,
+      "records": 2450,
       "unit": "USD"
     },
     {
       "path": "history/XRP_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XRP_USD.json",
       "description": "Daily OHLC history for XRP_USD",
-      "records": 4890,
+      "records": 4891,
       "unit": "USD"
     },
     {
       "path": "history/BNB_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_USD.json",
       "description": "Daily OHLC history for BNB_USD",
-      "records": 3439,
+      "records": 3440,
       "unit": "USD"
     },
     {
@@ -618,7 +618,7 @@
       "path": "history/ADA_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ADA_IRR.json",
       "description": "Daily OHLC history for ADA_IRR",
-      "records": 2219,
+      "records": 2232,
       "unit": "IRT"
     },
     {
@@ -632,7 +632,7 @@
       "path": "history/SOL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_IRR.json",
       "description": "Daily OHLC history for SOL_IRR",
-      "records": 1910,
+      "records": 1918,
       "unit": "IRT"
     },
     {
@@ -646,35 +646,35 @@
       "path": "history/AVAX_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_IRR.json",
       "description": "Daily OHLC history for AVAX_IRR",
-      "records": 2164,
+      "records": 2190,
       "unit": "IRT"
     },
     {
       "path": "history/LINK_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LINK_IRR.json",
       "description": "Daily OHLC history for LINK_IRR",
-      "records": 2216,
+      "records": 2232,
       "unit": "IRT"
     },
     {
       "path": "history/USDC_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDC_IRR.json",
       "description": "Daily OHLC history for USDC_IRR",
-      "records": 2103,
+      "records": 2125,
       "unit": "IRT"
     },
     {
       "path": "history/BRENT_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BRENT_USD.json",
       "description": "Daily OHLC history for BRENT_USD",
-      "records": 4561,
+      "records": 4583,
       "unit": "USD"
     },
     {
       "path": "history/OIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OIL.json",
       "description": "Daily OHLC history for OIL",
-      "records": 4548,
+      "records": 4571,
       "unit": "USD"
     },
     {
@@ -688,7 +688,7 @@
       "path": "history/OPEC_BASKET_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OPEC_BASKET_USD.json",
       "description": "Daily OHLC history for OPEC_BASKET_USD",
-      "records": 2634,
+      "records": 2642,
       "unit": "USD"
     },
     {
@@ -870,21 +870,21 @@
       "path": "history/BASE_GLOBAL_NICKEL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_NICKEL.json",
       "description": "Daily OHLC history for BASE_GLOBAL_NICKEL",
-      "records": 4005,
+      "records": 4007,
       "unit": "USD"
     },
     {
       "path": "history/BASE_GLOBAL_ZINC.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_ZINC.json",
       "description": "Daily OHLC history for BASE_GLOBAL_ZINC",
-      "records": 3997,
+      "records": 3999,
       "unit": "USD"
     },
     {
       "path": "history/BASE_GLOBAL_LEAD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json",
       "description": "Daily OHLC history for BASE_GLOBAL_LEAD",
-      "records": 3996,
+      "records": 3998,
       "unit": "USD"
     },
     {
@@ -898,14 +898,14 @@
       "path": "history/BASE_US_STEEL_COIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json",
       "description": "Daily OHLC history for BASE_US_STEEL_COIL",
-      "records": 3533,
+      "records": 3550,
       "unit": "USD"
     },
     {
       "path": "history/DIFF_EUR_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_EUR_USD.json",
       "description": "Daily OHLC history for DIFF_EUR_USD",
-      "records": 4666,
+      "records": 4667,
       "unit": "POINTS"
     },
     {
@@ -933,7 +933,7 @@
       "path": "history/DIFF_AUD_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_AUD_USD.json",
       "description": "Daily OHLC history for DIFF_AUD_USD",
-      "records": 4702,
+      "records": 4703,
       "unit": "POINTS"
     },
     {

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-24T17:00:01.801Z",
+    "published_at": "2026-12-24T17:30:03.771Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -729,11 +729,11 @@
       "category": "gold",
       "file": "history/GOLD_MELTED_TRANSFER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_TRANSFER.json",
-      "records": 1740,
+      "records": 1741,
       "currency": "IRT",
       "from": "2017-04-07T19:30:00.000Z",
-      "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-23T17:34:22.815Z"
+      "to": "2026-12-23T20:30:00.000Z",
+      "history_published_at": "2026-12-24T17:30:03.771Z"
     },
     {
       "symbol": "USDT_IRR",
@@ -794,11 +794,11 @@
       "category": "crypto",
       "file": "history/SOL_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_USD.json",
-      "records": 2449,
+      "records": 2450,
       "currency": "USD",
       "from": "2020-04-09T19:30:00.000Z",
-      "to": "2026-12-22T20:30:00.000Z",
-      "history_published_at": "2026-12-23T18:00:05.209Z"
+      "to": "2026-12-23T20:30:00.000Z",
+      "history_published_at": "2026-12-24T17:30:03.771Z"
     },
     {
       "symbol": "XRP_USD",
@@ -807,11 +807,11 @@
       "category": "crypto",
       "file": "history/XRP_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XRP_USD.json",
-      "records": 4890,
+      "records": 4891,
       "currency": "USD",
       "from": "2013-08-03T19:30:00.000Z",
-      "to": "2026-12-22T20:30:00.000Z",
-      "history_published_at": "2026-12-23T18:00:05.209Z"
+      "to": "2026-12-23T20:30:00.000Z",
+      "history_published_at": "2026-12-24T17:30:03.771Z"
     },
     {
       "symbol": "BNB_USD",
@@ -820,11 +820,11 @@
       "category": "crypto",
       "file": "history/BNB_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_USD.json",
-      "records": 3439,
+      "records": 3440,
       "currency": "USD",
       "from": "2017-07-24T19:30:00.000Z",
-      "to": "2026-12-22T20:30:00.000Z",
-      "history_published_at": "2026-12-23T18:00:05.209Z"
+      "to": "2026-12-23T20:30:00.000Z",
+      "history_published_at": "2026-12-24T17:30:03.771Z"
     },
     {
       "symbol": "ADA_USD",
