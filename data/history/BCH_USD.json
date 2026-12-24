@@ -43278,6 +43278,19 @@
       "date_jalali": "1405/06/11"
     },
     {
+      "t": "2026-09-02T20:30:00.000Z",
+      "t_tehran": "2026-09-03T00:00:00+03:30",
+      "open": 244.9,
+      "high": 260.3,
+      "low": 242,
+      "close": 258,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/06/12"
+    },
+    {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
       "open": 260.1,
@@ -44697,16 +44710,14 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 178.96,
+      "open": 176.08,
       "high": 179.36,
-      "low": 173.39,
+      "low": 175.34,
       "close": 178.96,
       "volume": null,
       "ticks": 329,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     },
     {
@@ -44715,24 +44726,37 @@
       "open": 179.66,
       "high": 189.45,
       "low": 179.13,
-      "close": 179.18,
+      "close": 182.26,
       "volume": null,
-      "ticks": 180,
+      "ticks": 576,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 182.55,
+      "high": 183.24,
+      "low": 181.51,
+      "close": 183.04,
+      "volume": null,
+      "ticks": 76,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
     "symbol": "BCH_USD",
     "interval": "1d",
-    "source": "TGJU",
+    "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3440,
+    "count": 3442,
     "next_cursor": null,
-    "published_at": "2026-12-23T04:00:01.956Z",
+    "published_at": "2026-12-24T00:00:01.753Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BCH_USD.json",
     "currency": "USD"

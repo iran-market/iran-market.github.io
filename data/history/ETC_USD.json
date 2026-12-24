@@ -48010,6 +48010,19 @@
       "date_jalali": "1405/06/11"
     },
     {
+      "t": "2026-09-02T20:30:00.000Z",
+      "t_tehran": "2026-09-03T00:00:00+03:30",
+      "open": 7.25,
+      "high": 7.7,
+      "low": 7.22,
+      "close": 7.62,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/06/12"
+    },
+    {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
       "open": 7.66,
@@ -48272,16 +48285,14 @@
     {
       "t": "2026-09-23T20:30:00.000Z",
       "t_tehran": "2026-09-24T00:00:00+03:30",
-      "open": 8.72,
-      "high": 10,
-      "low": 8.72,
-      "close": 9.78,
+      "open": 8.71,
+      "high": 10.42,
+      "low": 8.65,
+      "close": 9.79,
       "volume": null,
       "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/07/02"
     },
     {
@@ -49431,42 +49442,53 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 4.73,
+      "open": 4.77,
       "high": 4.94,
-      "low": 4.72,
+      "low": 4.75,
       "close": 4.85,
       "volume": null,
       "ticks": 115,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     },
     {
       "t": "2026-12-22T20:30:00.000Z",
       "t_tehran": "2026-12-23T00:00:00+03:30",
-      "open": 4.86,
+      "open": 4.89,
       "high": 5.12,
-      "low": 4.86,
-      "close": 4.9,
+      "low": 4.8,
+      "close": 4.89,
       "volume": null,
-      "ticks": 71,
+      "ticks": 162,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 4.9,
+      "high": 4.95,
+      "low": 4.89,
+      "close": 4.95,
+      "volume": null,
+      "ticks": 25,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
     "symbol": "ETC_USD",
     "interval": "1d",
-    "source": "TGJU",
+    "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3804,
+    "count": 3806,
     "next_cursor": null,
-    "published_at": "2026-12-23T04:00:01.956Z",
+    "published_at": "2026-12-24T00:00:01.753Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETC_USD.json",
     "currency": "USD"

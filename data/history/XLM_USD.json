@@ -57357,6 +57357,19 @@
       "date_jalali": "1405/06/11"
     },
     {
+      "t": "2026-09-02T20:30:00.000Z",
+      "t_tehran": "2026-09-03T00:00:00+03:30",
+      "open": 0.1748,
+      "high": 0.1881,
+      "low": 0.1737,
+      "close": 0.1875,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/06/12"
+    },
+    {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
       "open": 0.18514853,
@@ -58776,16 +58789,14 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 0.11211824,
+      "open": 0.11031335,
       "high": 0.1121393,
       "low": 0.11030241,
       "close": 0.11211824,
       "volume": null,
       "ticks": 363,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     },
     {
@@ -58794,24 +58805,37 @@
       "open": 0.11238303,
       "high": 0.11789518,
       "low": 0.11238303,
-      "close": 0.11313605,
+      "close": 0.11465788,
       "volume": null,
-      "ticks": 181,
+      "ticks": 613,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 0.11471871,
+      "high": 0.11531131,
+      "low": 0.11388533,
+      "close": 0.11531131,
+      "volume": null,
+      "ticks": 85,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
     "symbol": "XLM_USD",
     "interval": "1d",
-    "source": "TGJU",
+    "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 4523,
+    "count": 4525,
     "next_cursor": null,
-    "published_at": "2026-12-23T04:00:01.956Z",
+    "published_at": "2026-12-24T00:00:01.753Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XLM_USD.json",
     "currency": "USD"
