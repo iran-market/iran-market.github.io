@@ -47921,9 +47921,9 @@
     {
       "t": "2026-08-26T20:30:00.000Z",
       "t_tehran": "2026-08-27T00:00:00+03:30",
-      "open": 7.82,
-      "high": 7.97,
-      "low": 7.78,
+      "open": 7.64,
+      "high": 7.99,
+      "low": 7.62,
       "close": 7.82,
       "volume": null,
       "ticks": null,
@@ -48883,12 +48883,12 @@
     {
       "t": "2026-11-08T20:30:00.000Z",
       "t_tehran": "2026-11-09T00:00:00+03:30",
-      "open": 6.61,
-      "high": 6.98,
-      "low": 6.6,
-      "close": 6.89,
+      "open": 6.83,
+      "high": 6.99,
+      "low": 6.5,
+      "close": 6.88,
       "volume": null,
-      "ticks": 443,
+      "ticks": null,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/08/18"
@@ -49429,12 +49429,12 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 4.92,
-      "high": 4.93,
-      "low": 4.72,
-      "close": 4.74,
+      "open": 5.09,
+      "high": 5.1,
+      "low": 4.7,
+      "close": 4.71,
       "volume": null,
-      "ticks": 92,
+      "ticks": 1416,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/30"
@@ -49468,17 +49468,32 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 4.9,
+      "open": 4.92,
       "high": 5.13,
       "low": 4.89,
-      "close": 5.03,
+      "close": 4.92,
       "volume": null,
-      "ticks": 126,
+      "ticks": 155,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 4.93,
+      "high": 4.95,
+      "low": 4.93,
+      "close": 4.94,
+      "volume": null,
+      "ticks": 7,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -49486,9 +49501,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3806,
+    "count": 3807,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:19:33.313Z",
+    "published_at": "2026-12-24T21:21:06.768Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETC_USD.json",
     "currency": "USD"

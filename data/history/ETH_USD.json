@@ -52601,10 +52601,10 @@
     {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
-      "open": 2525,
-      "high": 2525,
-      "low": 2385.46,
-      "close": 2385.46,
+      "open": 2510.18,
+      "high": 2546.66,
+      "low": 2431.61,
+      "close": 2453.21,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -53459,12 +53459,12 @@
     {
       "t": "2026-11-08T20:30:00.000Z",
       "t_tehran": "2026-11-09T00:00:00+03:30",
-      "open": 2085,
-      "high": 2149.34,
-      "low": 2085,
-      "close": 2130.37,
+      "open": 2230.48,
+      "high": 2230.91,
+      "low": 2060,
+      "close": 2130.62,
       "volume": null,
-      "ticks": 796,
+      "ticks": null,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/08/18"
@@ -54044,17 +54044,32 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 1519.34,
+      "open": 1535.77,
       "high": 1599.47,
       "low": 1513.71,
-      "close": 1568.15,
+      "close": 1535.77,
       "volume": null,
-      "ticks": 423,
+      "ticks": 498,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 1542.15,
+      "high": 1546.71,
+      "low": 1542.15,
+      "close": 1544.16,
+      "volume": null,
+      "ticks": 10,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -54062,9 +54077,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 4158,
+    "count": 4159,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:19:33.313Z",
+    "published_at": "2026-12-24T21:21:06.768Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
     "currency": "USD"

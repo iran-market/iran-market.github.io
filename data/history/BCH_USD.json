@@ -43293,10 +43293,10 @@
     {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
-      "open": 260.1,
-      "high": 260.2,
-      "low": 245.32,
-      "close": 245.32,
+      "open": 257.9,
+      "high": 261.4,
+      "low": 247.4,
+      "close": 253,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -44151,12 +44151,12 @@
     {
       "t": "2026-11-08T20:30:00.000Z",
       "t_tehran": "2026-11-09T00:00:00+03:30",
-      "open": 237.15,
-      "high": 244.57,
-      "low": 237.15,
-      "close": 240.86,
+      "open": 246,
+      "high": 246.6,
+      "low": 235.6,
+      "close": 240.8,
       "volume": null,
-      "ticks": 783,
+      "ticks": null,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/08/18"
@@ -44697,12 +44697,12 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 180.33,
-      "high": 180.39,
-      "low": 172.79,
-      "close": 174.3,
+      "open": 184.7,
+      "high": 184.7,
+      "low": 172.3,
+      "close": 173.3,
       "volume": null,
-      "ticks": 242,
+      "ticks": 1416,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/30"
@@ -44736,17 +44736,32 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 182.55,
+      "open": 181.62,
       "high": 186.97,
-      "low": 181.51,
-      "close": 185.44,
+      "low": 181.36,
+      "close": 181.62,
       "volume": null,
-      "ticks": 399,
+      "ticks": 468,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 182.23,
+      "high": 182.59,
+      "low": 182.18,
+      "close": 182.18,
+      "volume": null,
+      "ticks": 10,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -44754,9 +44769,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3442,
+    "count": 3443,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:19:33.313Z",
+    "published_at": "2026-12-24T21:21:06.768Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BCH_USD.json",
     "currency": "USD"

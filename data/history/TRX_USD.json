@@ -42617,10 +42617,10 @@
     {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
-      "open": 0.32965866,
-      "high": 0.33197379,
-      "low": 0.32444811,
-      "close": 0.32444811,
+      "open": 0.3318,
+      "high": 0.332,
+      "low": 0.3276,
+      "close": 0.3315,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -44047,10 +44047,10 @@
     {
       "t": "2026-12-22T20:30:00.000Z",
       "t_tehran": "2026-12-23T00:00:00+03:30",
-      "open": 0.2811,
-      "high": 0.2849,
-      "low": 0.281,
-      "close": 0.2835,
+      "open": 0.28110659,
+      "high": 0.28490915,
+      "low": 0.2810442,
+      "close": 0.28350821,
       "volume": null,
       "ticks": 597,
       "origin": "source",
@@ -44060,17 +44060,32 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 0.28371188,
+      "open": 0.28639187,
       "high": 0.2871823,
       "low": 0.28371188,
-      "close": 0.28710165,
+      "close": 0.28639187,
       "volume": null,
-      "ticks": 424,
+      "ticks": 498,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 0.28654627,
+      "high": 0.28661414,
+      "low": 0.28622882,
+      "close": 0.28622882,
+      "volume": null,
+      "ticks": 10,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -44078,9 +44093,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3390,
+    "count": 3391,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:19:33.313Z",
+    "published_at": "2026-12-24T21:21:06.768Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRX_USD.json",
     "currency": "USD"

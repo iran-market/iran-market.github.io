@@ -30293,10 +30293,10 @@
     {
       "t": "2026-08-26T20:30:00.000Z",
       "t_tehran": "2026-08-27T00:00:00+03:30",
-      "open": 101.1,
-      "high": 109.44,
-      "low": 101.02,
-      "close": 109.44,
+      "open": 96.74,
+      "high": 109.92,
+      "low": 96.43,
+      "close": 109.06,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -31255,12 +31255,12 @@
     {
       "t": "2026-11-08T20:30:00.000Z",
       "t_tehran": "2026-11-09T00:00:00+03:30",
-      "open": 85.6,
-      "high": 87.88,
-      "low": 85.6,
-      "close": 86.89,
+      "open": 89.53,
+      "high": 89.6,
+      "low": 85.02,
+      "close": 86.87,
       "volume": null,
-      "ticks": 766,
+      "ticks": null,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/08/18"
@@ -31801,12 +31801,12 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 59.08,
-      "high": 59.16,
-      "low": 57.17,
-      "close": 57.17,
+      "open": 60.42,
+      "high": 60.45,
+      "low": 56.29,
+      "close": 56.86,
       "volume": null,
-      "ticks": 221,
+      "ticks": 1416,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/30"
@@ -31840,17 +31840,32 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 59.35,
+      "open": 59.83,
       "high": 62.06,
       "low": 58.72,
-      "close": 61,
+      "close": 59.83,
       "volume": null,
-      "ticks": 384,
+      "ticks": 454,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 60.09,
+      "high": 60.31,
+      "low": 60.09,
+      "close": 60.21,
+      "volume": null,
+      "ticks": 10,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -31858,9 +31873,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 2450,
+    "count": 2451,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:19:33.313Z",
+    "published_at": "2026-12-24T21:21:06.768Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_USD.json",
     "currency": "USD"

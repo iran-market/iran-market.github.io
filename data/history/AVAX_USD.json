@@ -28252,10 +28252,10 @@
     {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
-      "open": 7.5,
-      "high": 7.5,
-      "low": 7.13,
-      "close": 7.13,
+      "open": 7.536,
+      "high": 7.578,
+      "low": 7.269,
+      "close": 7.373,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -28291,10 +28291,10 @@
     {
       "t": "2026-09-06T20:30:00.000Z",
       "t_tehran": "2026-09-07T00:00:00+03:30",
-      "open": 7.93,
-      "high": 8.18,
-      "low": 7.76,
-      "close": 8.07,
+      "open": 7.719,
+      "high": 8.2,
+      "low": 7.704,
+      "close": 8.067,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -29110,12 +29110,12 @@
     {
       "t": "2026-11-08T20:30:00.000Z",
       "t_tehran": "2026-11-09T00:00:00+03:30",
-      "open": 7.65,
-      "high": 8.98,
-      "low": 7.65,
-      "close": 8.73,
+      "open": 8.21,
+      "high": 9.014,
+      "low": 7.773,
+      "close": 8.744,
       "volume": null,
-      "ticks": 605,
+      "ticks": null,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/08/18"
@@ -29695,17 +29695,30 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 5.78,
-      "high": 6.11,
-      "low": 5.75,
-      "close": 5.98,
+      "open": 5.758,
+      "high": 6.115,
+      "low": 5.74,
+      "close": 5.894,
       "volume": null,
-      "ticks": 151,
+      "ticks": 1410,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 5.9,
+      "high": 5.92,
+      "low": 5.9,
+      "close": 5.91,
+      "volume": null,
+      "ticks": 7,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/03"
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -29713,9 +29726,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 2285,
+    "count": 2286,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:19:33.313Z",
+    "published_at": "2026-12-24T21:21:06.768Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_USD.json",
     "currency": "USD"

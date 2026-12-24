@@ -43267,10 +43267,10 @@
     {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
-      "open": 724.36,
-      "high": 725.56,
-      "low": 684.86,
-      "close": 684.86,
+      "open": 723.9,
+      "high": 729.9,
+      "low": 708.88,
+      "close": 719.22,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -44125,12 +44125,12 @@
     {
       "t": "2026-11-08T20:30:00.000Z",
       "t_tehran": "2026-11-09T00:00:00+03:30",
-      "open": 676,
-      "high": 691.05,
-      "low": 676,
-      "close": 690.54,
+      "open": 698.23,
+      "high": 698.3,
+      "low": 673.31,
+      "close": 690.07,
       "volume": null,
-      "ticks": 797,
+      "ticks": null,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/08/18"
@@ -44710,17 +44710,32 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 454.13,
+      "open": 457.4,
       "high": 470.46,
       "low": 452.77,
-      "close": 464.21,
+      "close": 457.4,
       "volume": null,
-      "ticks": 424,
+      "ticks": 498,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 457.87,
+      "high": 459.15,
+      "low": 457.87,
+      "close": 458.92,
+      "volume": null,
+      "ticks": 10,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -44728,9 +44743,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3440,
+    "count": 3441,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:19:33.313Z",
+    "published_at": "2026-12-24T21:21:06.768Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_USD.json",
     "currency": "USD"

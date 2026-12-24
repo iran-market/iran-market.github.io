@@ -27563,10 +27563,10 @@
     {
       "t": "2026-09-02T20:30:00.000Z",
       "t_tehran": "2026-09-03T00:00:00+03:30",
-      "open": 71170,
-      "high": 72290,
-      "low": 71160,
-      "close": 71630,
+      "open": 70951,
+      "high": 73481,
+      "low": 70601,
+      "close": 73152,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -27576,10 +27576,10 @@
     {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
-      "open": 71440,
-      "high": 73370,
-      "low": 70710,
-      "close": 71540,
+      "open": 73151,
+      "high": 73491,
+      "low": 71101,
+      "close": 72790,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -28434,12 +28434,12 @@
     {
       "t": "2026-11-08T20:30:00.000Z",
       "t_tehran": "2026-11-09T00:00:00+03:30",
-      "open": 84150,
-      "high": 84480,
-      "low": 83370,
-      "close": 83900,
+      "open": 86008,
+      "high": 86227,
+      "low": 83612,
+      "close": 84000,
       "volume": null,
-      "ticks": 702,
+      "ticks": 1113,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/08/18"
@@ -29019,17 +29019,32 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 82360,
+      "open": 83140,
       "high": 83360,
       "low": 82360,
-      "close": 83340,
+      "close": 83140,
       "volume": null,
-      "ticks": 401,
+      "ticks": 470,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 83190,
+      "high": 83200,
+      "low": 83090,
+      "close": 83090,
+      "volume": null,
+      "ticks": 9,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -29037,9 +29052,9 @@
     "interval": "1d",
     "source": "TGJU, Nobitex",
     "unit": "toman",
-    "count": 2233,
+    "count": 2234,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:19:33.313Z",
+    "published_at": "2026-12-24T21:21:06.768Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRX_IRR.json",
     "currency": "IRT"

@@ -42383,10 +42383,10 @@
     {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
-      "open": 0.2217,
-      "high": 0.2217,
-      "low": 0.1951,
-      "close": 0.1951,
+      "open": 0.2234,
+      "high": 0.2272,
+      "low": 0.2092,
+      "close": 0.2125,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -42448,10 +42448,10 @@
     {
       "t": "2026-09-08T20:30:00.000Z",
       "t_tehran": "2026-09-09T00:00:00+03:30",
-      "open": 0.2214,
-      "high": 0.2227,
-      "low": 0.2145,
-      "close": 0.2173,
+      "open": 0.2216,
+      "high": 0.2231,
+      "low": 0.212,
+      "close": 0.213,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -43241,12 +43241,12 @@
     {
       "t": "2026-11-08T20:30:00.000Z",
       "t_tehran": "2026-11-09T00:00:00+03:30",
-      "open": 0.1726,
-      "high": 0.1828,
-      "low": 0.1725,
-      "close": 0.1785,
+      "open": 0.1801,
+      "high": 0.1833,
+      "low": 0.1714,
+      "close": 0.1782,
       "volume": null,
-      "ticks": 805,
+      "ticks": null,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/08/18"
@@ -43787,12 +43787,12 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 0.1301,
-      "high": 0.1302,
-      "low": 0.1251,
-      "close": 0.1251,
+      "open": 0.1341,
+      "high": 0.1341,
+      "low": 0.1239,
+      "close": 0.1244,
       "volume": null,
-      "ticks": 253,
+      "ticks": 1416,
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/30"
@@ -43826,17 +43826,32 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 0.12678445,
+      "open": 0.12784944,
       "high": 0.1337864,
       "low": 0.12648214,
-      "close": 0.13160622,
+      "close": 0.12784944,
       "volume": null,
-      "ticks": 425,
+      "ticks": 499,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 0.12847433,
+      "high": 0.12909586,
+      "low": 0.12847433,
+      "close": 0.12901805,
+      "volume": null,
+      "ticks": 10,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -43844,9 +43859,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3372,
+    "count": 3373,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:19:33.313Z",
+    "published_at": "2026-12-24T21:21:06.768Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ADA_USD.json",
     "currency": "USD"
