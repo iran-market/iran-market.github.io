@@ -52836,12 +52836,25 @@
       "low": 17.38,
       "close": 17.69,
       "volume": null,
-      "ticks": 139,
+      "ticks": 143,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 17.67,
+      "high": 17.73,
+      "low": 17.48,
+      "close": 17.48,
+      "volume": null,
+      "ticks": 97,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/02"
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
@@ -52849,9 +52862,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4063,
+    "count": 4064,
     "next_cursor": null,
-    "published_at": "2026-12-23T20:30:01.940Z",
+    "published_at": "2026-12-24T19:00:02.454Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_SUGAR_NO11.json",
     "currency": "USD"
