@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T13:00:01.763Z",
+  "generated_at": "2026-12-24T13:30:01.615Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Binance, Nobitex, LiveData.ir, CoinLore, Alanchand, Bitpin",
+  "source": "TGJU, Binance, Nobitex, LiveData.ir, CoinLore, Alanchand, Bitpin, Bonbast",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -443,28 +443,28 @@
       "path": "history/USDT_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDT_IRR.json",
       "description": "Daily OHLC history for USDT_IRR",
-      "records": 2288,
+      "records": 2289,
       "unit": "IRT"
     },
     {
       "path": "history/BTC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_USD.json",
       "description": "Daily OHLC history for BTC_USD",
-      "records": 5836,
+      "records": 5837,
       "unit": "USD"
     },
     {
       "path": "history/ETH_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
       "description": "Daily OHLC history for ETH_USD",
-      "records": 4157,
+      "records": 4158,
       "unit": "USD"
     },
     {
       "path": "history/DOGE_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_USD.json",
       "description": "Daily OHLC history for DOGE_USD",
-      "records": 4757,
+      "records": 4758,
       "unit": "USD"
     },
     {
