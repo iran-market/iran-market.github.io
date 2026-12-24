@@ -23076,6 +23076,19 @@
       "date_jalali": "1401/05/08"
     },
     {
+      "t": "2022-07-30T19:30:00.000Z",
+      "t_tehran": "2022-07-31T00:00:00+04:30",
+      "open": 7.888,
+      "high": 8.092,
+      "low": 7.701,
+      "close": 7.907,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1401/05/09"
+    },
+    {
       "t": "2022-07-31T19:30:00.000Z",
       "t_tehran": "2022-08-01T00:00:00+04:30",
       "open": 7.6659,
@@ -42305,16 +42318,14 @@
     {
       "t": "2026-08-18T20:30:00.000Z",
       "t_tehran": "2026-08-19T00:00:00+03:30",
-      "open": 9.48,
-      "high": 10.23,
-      "low": 9.48,
-      "close": 10.23,
+      "open": 9.496,
+      "high": 10.285,
+      "low": 9.467,
+      "close": 10.278,
       "volume": null,
       "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/05/28"
     },
     {
@@ -42498,6 +42509,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/06/11"
+    },
+    {
+      "t": "2026-09-02T20:30:00.000Z",
+      "t_tehran": "2026-09-03T00:00:00+03:30",
+      "open": 11.11,
+      "high": 11.89,
+      "low": 11.001,
+      "close": 11.874,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/06/12"
     },
     {
       "t": "2026-09-03T20:30:00.000Z",
@@ -43400,45 +43424,39 @@
       "t": "2026-11-11T20:30:00.000Z",
       "t_tehran": "2026-11-12T00:00:00+03:30",
       "open": 10.46,
-      "high": 10.46,
-      "low": 9.99,
-      "close": 10.04,
+      "high": 10.51,
+      "low": 9.77,
+      "close": 10.032,
       "volume": null,
-      "ticks": 432,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/08/21"
     },
     {
       "t": "2026-11-12T20:30:00.000Z",
       "t_tehran": "2026-11-13T00:00:00+03:30",
-      "open": 10.03,
-      "high": 10.03,
-      "low": 9.99,
-      "close": 10.01,
+      "open": 10.032,
+      "high": 10.25,
+      "low": 9.623,
+      "close": 9.998,
       "volume": null,
-      "ticks": 519,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/08/22"
     },
     {
       "t": "2026-11-13T20:30:00.000Z",
       "t_tehran": "2026-11-14T00:00:00+03:30",
-      "open": 10,
-      "high": 10,
-      "low": 9.01,
-      "close": 9.01,
+      "open": 9.998,
+      "high": 10.005,
+      "low": 8.972,
+      "close": 9.024,
       "volume": null,
-      "ticks": 583,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/08/23"
     },
     {
@@ -43925,16 +43943,14 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 7.64,
+      "open": 7.52,
       "high": 7.66,
       "low": 7.49,
       "close": 7.64,
       "volume": null,
       "ticks": 146,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     },
     {
@@ -43942,25 +43958,38 @@
       "t_tehran": "2026-12-23T00:00:00+03:30",
       "open": 7.66,
       "high": 8.07,
-      "low": 7.62,
-      "close": 7.67,
+      "low": 7.56,
+      "close": 7.7,
       "volume": null,
-      "ticks": 103,
+      "ticks": 262,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 7.71,
+      "high": 7.73,
+      "low": 7.65,
+      "close": 7.73,
+      "volume": null,
+      "ticks": 33,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
     "symbol": "LINK_USD",
     "interval": "1d",
-    "source": "TGJU",
+    "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3380,
+    "count": 3383,
     "next_cursor": null,
-    "published_at": "2026-12-23T04:30:01.737Z",
+    "published_at": "2026-12-24T00:30:01.740Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LINK_USD.json",
     "currency": "USD"

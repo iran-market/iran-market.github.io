@@ -28666,6 +28666,19 @@
       "date_jalali": "1405/06/11"
     },
     {
+      "t": "2026-09-02T20:30:00.000Z",
+      "t_tehran": "2026-09-03T00:00:00+03:30",
+      "open": 0.863,
+      "high": 0.901,
+      "low": 0.854,
+      "close": 0.895,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/06/12"
+    },
+    {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
       "open": 0.8806,
@@ -30072,10 +30085,10 @@
     {
       "t": "2026-12-20T20:30:00.000Z",
       "t_tehran": "2026-12-21T00:00:00+03:30",
-      "open": 0.57170074,
-      "high": 0.57256349,
-      "low": 0.54750445,
-      "close": 0.54817153,
+      "open": 0.5717,
+      "high": 0.5726,
+      "low": 0.5475,
+      "close": 0.5482,
       "volume": null,
       "ticks": 246,
       "origin": "source",
@@ -30085,16 +30098,14 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 0.54763136,
-      "high": 0.54845361,
-      "low": 0.52081467,
-      "close": 0.54209927,
+      "open": 0.5405,
+      "high": 0.5432,
+      "low": 0.5208,
+      "close": 0.5421,
       "volume": null,
       "ticks": 342,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     },
     {
@@ -30103,24 +30114,37 @@
       "open": 0.54368642,
       "high": 0.57594922,
       "low": 0.53726229,
-      "close": 0.5421453,
+      "close": 0.54950872,
       "volume": null,
-      "ticks": 194,
+      "ticks": 603,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 0.55001219,
+      "high": 0.56000342,
+      "low": 0.55001219,
+      "close": 0.55827165,
+      "volume": null,
+      "ticks": 101,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
     "symbol": "DOT_USD",
     "interval": "1d",
-    "source": "TGJU",
+    "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 2316,
+    "count": 2318,
     "next_cursor": null,
-    "published_at": "2026-12-23T04:30:01.737Z",
+    "published_at": "2026-12-24T00:30:01.740Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOT_USD.json",
     "currency": "USD"
