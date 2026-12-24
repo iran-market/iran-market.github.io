@@ -28237,6 +28237,19 @@
       "date_jalali": "1405/06/11"
     },
     {
+      "t": "2026-09-02T20:30:00.000Z",
+      "t_tehran": "2026-09-03T00:00:00+03:30",
+      "open": 7.177,
+      "high": 7.565,
+      "low": 7.134,
+      "close": 7.536,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/06/12"
+    },
+    {
       "t": "2026-09-03T20:30:00.000Z",
       "t_tehran": "2026-09-04T00:00:00+03:30",
       "open": 7.5,
@@ -28447,16 +28460,14 @@
     {
       "t": "2026-09-19T20:30:00.000Z",
       "t_tehran": "2026-09-20T00:00:00+03:30",
-      "open": 9.69,
-      "high": 11.31,
-      "low": 9.69,
-      "close": 11.31,
+      "open": 9.701,
+      "high": 11.439,
+      "low": 9.436,
+      "close": 11.322,
       "volume": null,
       "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/06/29"
     },
     {
@@ -28684,15 +28695,13 @@
       "t": "2026-10-07T20:30:00.000Z",
       "t_tehran": "2026-10-08T00:00:00+03:30",
       "open": 11.21,
-      "high": 11.21,
-      "low": 9.99,
-      "close": 10.17,
+      "high": 11.261,
+      "low": 9.764,
+      "close": 10.176,
       "volume": null,
-      "ticks": 26,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/07/16"
     },
     {
@@ -28751,75 +28760,65 @@
       "t": "2026-10-12T20:30:00.000Z",
       "t_tehran": "2026-10-13T00:00:00+03:30",
       "open": 10.56,
-      "high": 10.56,
-      "low": 9.98,
-      "close": 10.26,
+      "high": 10.609,
+      "low": 9.812,
+      "close": 10.257,
       "volume": null,
-      "ticks": 20,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/07/21"
     },
     {
       "t": "2026-10-13T20:30:00.000Z",
       "t_tehran": "2026-10-14T00:00:00+03:30",
-      "open": 10.28,
-      "high": 10.28,
-      "low": 9.93,
-      "close": 9.93,
+      "open": 10.256,
+      "high": 10.401,
+      "low": 9.771,
+      "close": 9.925,
       "volume": null,
-      "ticks": 26,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/07/22"
     },
     {
       "t": "2026-10-14T20:30:00.000Z",
       "t_tehran": "2026-10-15T00:00:00+03:30",
-      "open": 9.92,
-      "high": 10.05,
-      "low": 9.92,
-      "close": 10.05,
+      "open": 9.925,
+      "high": 10.09,
+      "low": 9.337,
+      "close": 10.055,
       "volume": null,
-      "ticks": 24,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/07/23"
     },
     {
       "t": "2026-10-15T20:30:00.000Z",
       "t_tehran": "2026-10-16T00:00:00+03:30",
-      "open": 10.06,
-      "high": 10.06,
-      "low": 9.99,
-      "close": 10,
+      "open": 10.055,
+      "high": 10.522,
+      "low": 9.887,
+      "close": 10.008,
       "volume": null,
-      "ticks": 23,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/07/24"
     },
     {
       "t": "2026-10-16T20:30:00.000Z",
       "t_tehran": "2026-10-17T00:00:00+03:30",
-      "open": 10.02,
-      "high": 10.02,
-      "low": 9.88,
-      "close": 9.88,
+      "open": 10.008,
+      "high": 10.102,
+      "low": 9.704,
+      "close": 9.885,
       "volume": null,
-      "ticks": 25,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/07/25"
     },
     {
@@ -28864,16 +28863,14 @@
     {
       "t": "2026-10-20T20:30:00.000Z",
       "t_tehran": "2026-10-21T00:00:00+03:30",
-      "open": 9.67,
-      "high": 10,
-      "low": 9.67,
-      "close": 9.82,
+      "open": 9.675,
+      "high": 10.054,
+      "low": 9.581,
+      "close": 9.83,
       "volume": null,
-      "ticks": 26,
+      "ticks": null,
       "origin": "source",
-      "quality": [
-        "ohlc_repaired"
-      ],
+      "quality": [],
       "date_jalali": "1405/07/29"
     },
     {
@@ -29672,42 +29669,55 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 5.64,
+      "open": 5.65,
       "high": 5.72,
       "low": 5.55,
       "close": 5.64,
       "volume": null,
       "ticks": 105,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/01"
     },
     {
       "t": "2026-12-22T20:30:00.000Z",
       "t_tehran": "2026-12-23T00:00:00+03:30",
-      "open": 5.65,
+      "open": 5.76,
       "high": 5.97,
-      "low": 5.65,
-      "close": 5.7,
+      "low": 5.59,
+      "close": 5.76,
       "volume": null,
-      "ticks": 88,
+      "ticks": 202,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 5.78,
+      "high": 5.87,
+      "low": 5.75,
+      "close": 5.84,
+      "volume": null,
+      "ticks": 35,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
     "symbol": "AVAX_USD",
     "interval": "1d",
-    "source": "TGJU",
+    "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 2283,
+    "count": 2285,
     "next_cursor": null,
-    "published_at": "2026-12-23T05:00:01.628Z",
+    "published_at": "2026-12-24T01:00:01.642Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_USD.json",
     "currency": "USD"
