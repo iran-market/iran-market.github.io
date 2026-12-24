@@ -53268,10 +53268,25 @@
       "low": 2818.7,
       "close": 2842.7,
       "volume": null,
-      "ticks": 155,
-      "origin": "derived",
+      "ticks": 157,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 2858.2,
+      "high": 2898.2,
+      "low": 2840.2,
+      "close": 2890.2,
+      "volume": null,
+      "ticks": 86,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
@@ -53279,9 +53294,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4061,
+    "count": 4062,
     "next_cursor": null,
-    "published_at": "2026-12-23T20:00:01.699Z",
+    "published_at": "2026-12-24T18:30:01.653Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COFFEE.json",
     "currency": "USD"
