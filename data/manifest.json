@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T19:30:01.807Z",
+  "generated_at": "2026-12-24T20:00:01.761Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Tala.ir, CoinLore",
+  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Tala.ir, Bonbast, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -779,7 +779,7 @@
       "path": "history/COMMODITY_BARLEY.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_BARLEY.json",
       "description": "Daily OHLC history for COMMODITY_BARLEY",
-      "records": 81,
+      "records": 82,
       "unit": "INR"
     },
     {

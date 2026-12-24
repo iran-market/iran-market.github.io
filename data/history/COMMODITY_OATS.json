@@ -53799,29 +53799,29 @@
     {
       "t": "2026-12-22T20:30:00.000Z",
       "t_tehran": "2026-12-23T00:00:00+03:30",
-      "open": 359.5,
+      "open": 355.76,
       "high": 359.5,
       "low": 355.26,
       "close": 359.5,
       "volume": null,
       "ticks": 76,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/02"
     },
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
       "open": 357.34,
-      "high": 359.5,
-      "low": 357.34,
-      "close": 359.5,
+      "high": 360.23,
+      "low": 356.02,
+      "close": 359.52,
       "volume": null,
-      "ticks": 2,
+      "ticks": 64,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/10/03"
     }
   ],
@@ -53832,7 +53832,7 @@
     "unit": "toman",
     "count": 4060,
     "next_cursor": null,
-    "published_at": "2026-12-23T22:00:01.646Z",
+    "published_at": "2026-12-24T20:00:01.761Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_OATS.json",
     "currency": "USD"
