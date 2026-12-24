@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-24T20:00:01.761Z",
+    "published_at": "2026-12-24T20:30:01.646Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -889,7 +889,7 @@
       "currency": "USD",
       "from": "2014-05-20T19:30:00.000Z",
       "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-23T23:30:01.876Z"
+      "history_published_at": "2026-12-24T20:30:01.646Z"
     },
     {
       "symbol": "XLM_USD",
@@ -1396,7 +1396,7 @@
       "currency": "INR",
       "from": "2026-07-24T20:30:00.000Z",
       "to": "2026-12-14T20:30:00.000Z",
-      "history_published_at": "2026-12-23T22:00:01.646Z"
+      "history_published_at": "2026-12-24T20:30:01.646Z"
     },
     {
       "symbol": "COMMODITY_SOYBEAN_MEAL",
@@ -1500,7 +1500,7 @@
       "currency": "USD",
       "from": "2014-06-12T19:30:00.000Z",
       "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-23T22:00:01.646Z"
+      "history_published_at": "2026-12-24T20:30:01.646Z"
     },
     {
       "symbol": "BASE_GLOBAL_COPPER2",
@@ -1522,11 +1522,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_IRON_ORE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_IRON_ORE.json",
-      "records": 102,
+      "records": 103,
       "currency": "CNY",
       "from": "2026-07-24T20:30:00.000Z",
-      "to": "2026-12-22T20:30:00.000Z",
-      "history_published_at": "2026-12-23T23:30:01.876Z"
+      "to": "2026-12-23T20:30:00.000Z",
+      "history_published_at": "2026-12-24T20:30:01.646Z"
     },
     {
       "symbol": "BASE_GLOBAL_NICKEL",
