@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:30:01.646Z",
+  "generated_at": "2026-12-24T21:00:01.610Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -562,14 +562,14 @@
       "path": "history/USDC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDC_USD.json",
       "description": "Daily OHLC history for USDC_USD",
-      "records": 3000,
+      "records": 3001,
       "unit": "USD"
     },
     {
       "path": "history/SHIB_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SHIB_USD.json",
       "description": "Daily OHLC history for SHIB_USD",
-      "records": 2337,
+      "records": 2338,
       "unit": "USD"
     },
     {
@@ -919,7 +919,7 @@
       "path": "history/DIFF_USD_JPY.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_JPY.json",
       "description": "Daily OHLC history for DIFF_USD_JPY",
-      "records": 4574,
+      "records": 4575,
       "unit": "POINTS"
     },
     {

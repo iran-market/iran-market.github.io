@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-24T20:30:01.646Z",
+    "published_at": "2026-12-24T21:00:01.610Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -915,7 +915,7 @@
       "currency": "USD",
       "from": "2015-02-24T20:30:00.000Z",
       "to": "2026-12-21T20:30:00.000Z",
-      "history_published_at": "2026-12-24T00:00:01.753Z"
+      "history_published_at": "2026-12-24T21:00:01.610Z"
     },
     {
       "symbol": "ETC_USD",
@@ -963,11 +963,11 @@
       "category": "crypto",
       "file": "history/USDC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDC_USD.json",
-      "records": 3000,
+      "records": 3001,
       "currency": "USD",
       "from": "2018-10-07T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T00:30:01.740Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-24T21:00:01.610Z"
     },
     {
       "symbol": "SHIB_USD",
@@ -976,11 +976,11 @@
       "category": "crypto",
       "file": "history/SHIB_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SHIB_USD.json",
-      "records": 2337,
+      "records": 2338,
       "currency": "USD",
       "from": "2020-07-31T19:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T00:30:01.740Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-24T21:00:01.610Z"
     },
     {
       "symbol": "DOT_USD",
@@ -1626,11 +1626,11 @@
       "category": "index",
       "file": "history/DIFF_USD_JPY.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_JPY.json",
-      "records": 4574,
+      "records": 4575,
       "currency": "POINTS",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T00:34:17.060Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-24T21:00:01.610Z"
     },
     {
       "symbol": "DIFF_USD_CHF",
