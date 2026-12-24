@@ -27243,10 +27243,10 @@
     {
       "t": "2026-08-08T20:30:00.000Z",
       "t_tehran": "2026-08-09T00:00:00+03:30",
-      "open": 1554950,
-      "high": 1558890,
-      "low": 1522990,
-      "close": 1548570,
+      "open": 1551518,
+      "high": 1558422,
+      "low": 1535008,
+      "close": 1541465,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -27256,10 +27256,10 @@
     {
       "t": "2026-08-09T20:30:00.000Z",
       "t_tehran": "2026-08-10T00:00:00+03:30",
-      "open": 1547030,
-      "high": 1558890,
-      "low": 1522990,
-      "close": 1548570,
+      "open": 1548052,
+      "high": 1554960,
+      "low": 1517742,
+      "close": 1542387,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -29027,11 +29027,13 @@
       "open": 2235130,
       "high": 2336830,
       "low": 2220620,
-      "close": 2322320,
+      "close": 2296110,
       "volume": null,
-      "ticks": 454,
+      "ticks": 494,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/10/03"
     }
   ],
@@ -29042,7 +29044,7 @@
     "unit": "toman",
     "count": 2232,
     "next_cursor": null,
-    "published_at": "2026-12-24T17:02:14.066Z",
+    "published_at": "2026-12-24T18:19:33.313Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LINK_IRR.json",
     "currency": "IRT"
