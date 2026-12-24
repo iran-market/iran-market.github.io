@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T02:30:01.771Z",
+  "generated_at": "2026-12-24T03:00:01.680Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Tala.ir, Bonbast, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -800,28 +800,28 @@
       "path": "history/COMMODITY_SOYBEAN_MEAL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_MEAL.json",
       "description": "Daily OHLC history for COMMODITY_SOYBEAN_MEAL",
-      "records": 4073,
+      "records": 4074,
       "unit": "USD"
     },
     {
       "path": "history/COMMODITY_LUMBER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LUMBER.json",
       "description": "Daily OHLC history for COMMODITY_LUMBER",
-      "records": 4095,
+      "records": 4096,
       "unit": "USD"
     },
     {
       "path": "history/COMMODITY_LIVE_CATTLE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LIVE_CATTLE.json",
       "description": "Daily OHLC history for COMMODITY_LIVE_CATTLE",
-      "records": 4068,
+      "records": 4069,
       "unit": "USD"
     },
     {
       "path": "history/COMMODITY_FEED_CATTLE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_FEED_CATTLE.json",
       "description": "Daily OHLC history for COMMODITY_FEED_CATTLE",
-      "records": 4066,
+      "records": 4067,
       "unit": "USD"
     },
     {
