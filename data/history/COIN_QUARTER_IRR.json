@@ -35325,6 +35325,19 @@
       "date_jalali": "1402/11/29"
     },
     {
+      "t": "2024-02-18T20:30:00.000Z",
+      "t_tehran": "2024-02-19T00:00:00+03:30",
+      "open": 11559000,
+      "high": 11690000,
+      "low": 11406000,
+      "close": 11560000,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1402/11/30"
+    },
+    {
       "t": "2024-02-19T20:30:00.000Z",
       "t_tehran": "2024-02-20T00:00:00+03:30",
       "open": 11600000,
@@ -37132,6 +37145,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1403/05/28"
+    },
+    {
+      "t": "2024-08-18T20:30:00.000Z",
+      "t_tehran": "2024-08-19T00:00:00+03:30",
+      "open": 14800000,
+      "high": 15000000,
+      "low": 14800000,
+      "close": 15000000,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1403/05/29"
     },
     {
       "t": "2024-08-19T20:30:00.000Z",
@@ -40377,11 +40403,24 @@
       "date_jalali": "1404/04/23"
     },
     {
-      "t": "2025-07-15T20:30:00.000Z",
-      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "t": "2025-07-14T20:30:00.000Z",
+      "t_tehran": "2025-07-15T00:00:00+03:30",
       "open": 24800000,
       "high": 25700000,
       "low": 24800000,
+      "close": 25200000,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1404/04/24"
+    },
+    {
+      "t": "2025-07-15T20:30:00.000Z",
+      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "open": 25400000,
+      "high": 25400000,
+      "low": 25100000,
       "close": 25200000,
       "volume": null,
       "ticks": null,
@@ -45516,6 +45555,21 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 72600000,
+      "high": 72740000,
+      "low": 72270000,
+      "close": 72270000,
+      "volume": null,
+      "ticks": 36,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
@@ -45523,9 +45577,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3495,
+    "count": 3499,
     "next_cursor": null,
-    "published_at": "2026-12-23T17:34:22.815Z",
+    "published_at": "2026-12-24T17:02:14.066Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_IRR.json",
     "currency": "IRT"

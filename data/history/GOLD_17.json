@@ -22509,6 +22509,19 @@
       "date_jalali": "1402/11/29"
     },
     {
+      "t": "2024-02-18T20:30:00.000Z",
+      "t_tehran": "2024-02-19T00:00:00+03:30",
+      "open": 12041000,
+      "high": 12066400,
+      "low": 11997900,
+      "close": 12011800,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1402/11/30"
+    },
+    {
       "t": "2024-02-19T20:30:00.000Z",
       "t_tehran": "2024-02-20T00:00:00+03:30",
       "open": 12049700,
@@ -24316,6 +24329,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1403/05/28"
+    },
+    {
+      "t": "2024-08-18T20:30:00.000Z",
+      "t_tehran": "2024-08-19T00:00:00+03:30",
+      "open": 15262700,
+      "high": 15416100,
+      "low": 15225000,
+      "close": 15365200,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1403/05/29"
     },
     {
       "t": "2024-08-19T20:30:00.000Z",
@@ -27574,12 +27600,25 @@
       "date_jalali": "1404/04/23"
     },
     {
-      "t": "2025-07-15T20:30:00.000Z",
-      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "t": "2025-07-14T20:30:00.000Z",
+      "t_tehran": "2025-07-15T00:00:00+03:30",
       "open": 31339700,
       "high": 31560600,
       "low": 30752200,
       "close": 30753000,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1404/04/24"
+    },
+    {
+      "t": "2025-07-15T20:30:00.000Z",
+      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "open": 30911500,
+      "high": 31308300,
+      "low": 30826900,
+      "close": 31080700,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -33170,17 +33209,30 @@
     {
       "t": "2026-12-21T20:30:00.000Z",
       "t_tehran": "2026-12-22T00:00:00+03:30",
-      "open": 109809800,
+      "open": 108948700,
       "high": 110124100,
-      "low": 108966400,
+      "low": 108948700,
       "close": 109809800,
       "volume": null,
-      "ticks": 1229,
+      "ticks": 1230,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/01"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 110899300,
+      "high": 111044900,
+      "low": 110354300,
+      "close": 110500000,
+      "volume": null,
+      "ticks": 686,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/01"
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
@@ -33188,9 +33240,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2548,
+    "count": 2552,
     "next_cursor": null,
-    "published_at": "2026-12-23T17:34:22.815Z",
+    "published_at": "2026-12-24T17:02:14.066Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17.json",
     "currency": "IRT"

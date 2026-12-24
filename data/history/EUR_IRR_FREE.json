@@ -38876,6 +38876,19 @@
       "date_jalali": "1402/11/29"
     },
     {
+      "t": "2024-02-18T20:30:00.000Z",
+      "t_tehran": "2024-02-19T00:00:00+03:30",
+      "open": 61514,
+      "high": 61684,
+      "low": 61350,
+      "close": 61419,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1402/11/30"
+    },
+    {
       "t": "2024-02-19T20:30:00.000Z",
       "t_tehran": "2024-02-20T00:00:00+03:30",
       "open": 61461,
@@ -40683,6 +40696,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1403/05/28"
+    },
+    {
+      "t": "2024-08-18T20:30:00.000Z",
+      "t_tehran": "2024-08-19T00:00:00+03:30",
+      "open": 64470,
+      "high": 65140,
+      "low": 64310,
+      "close": 65000,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1403/05/29"
     },
     {
       "t": "2024-08-19T20:30:00.000Z",
@@ -43902,12 +43928,25 @@
       "date_jalali": "1404/04/23"
     },
     {
-      "t": "2025-07-15T20:30:00.000Z",
-      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "t": "2025-07-14T20:30:00.000Z",
+      "t_tehran": "2025-07-15T00:00:00+03:30",
       "open": 104270,
       "high": 105010,
       "low": 102690,
       "close": 102810,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1404/04/24"
+    },
+    {
+      "t": "2025-07-15T20:30:00.000Z",
+      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "open": 103110,
+      "high": 104120,
+      "low": 102750,
+      "close": 103410,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -49540,9 +49579,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3804,
+    "count": 3807,
     "next_cursor": null,
-    "published_at": "2026-12-24T14:00:01.621Z",
+    "published_at": "2026-12-24T17:02:14.066Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/EUR_IRR_FREE.json",
     "currency": "IRT"

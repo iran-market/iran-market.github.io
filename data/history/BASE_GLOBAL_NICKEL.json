@@ -48797,12 +48797,25 @@
       "date_jalali": "1404/04/23"
     },
     {
-      "t": "2025-07-15T20:30:00.000Z",
-      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "t": "2025-07-14T20:30:00.000Z",
+      "t_tehran": "2025-07-15T00:00:00+03:30",
       "open": 15039.25,
       "high": 15209.25,
       "low": 14952,
       "close": 15161.5,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1404/04/24"
+    },
+    {
+      "t": "2025-07-15T20:30:00.000Z",
+      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "open": 15175.25,
+      "high": 15230.88,
+      "low": 14937.75,
+      "close": 14984.38,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -53863,14 +53876,27 @@
       "open": 14851,
       "high": 14986.5,
       "low": 14730.75,
-      "close": 14798,
+      "close": 14830,
       "volume": null,
-      "ticks": 443,
+      "ticks": 451,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 14855,
+      "high": 15038.75,
+      "low": 14795.25,
+      "close": 14902.75,
+      "volume": null,
+      "ticks": 322,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/02"
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
@@ -53878,9 +53904,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4005,
+    "count": 4007,
     "next_cursor": null,
-    "published_at": "2026-12-23T17:34:22.815Z",
+    "published_at": "2026-12-24T17:02:14.066Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_NICKEL.json",
     "currency": "USD"

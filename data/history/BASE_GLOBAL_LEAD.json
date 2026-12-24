@@ -49062,12 +49062,25 @@
       "date_jalali": "1404/04/23"
     },
     {
-      "t": "2025-07-15T20:30:00.000Z",
-      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "t": "2025-07-14T20:30:00.000Z",
+      "t_tehran": "2025-07-15T00:00:00+03:30",
       "open": 2008.05,
       "high": 2009.3,
       "low": 1986.15,
       "close": 1999.7,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1404/04/24"
+    },
+    {
+      "t": "2025-07-15T20:30:00.000Z",
+      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "open": 1995.55,
+      "high": 1999.7,
+      "low": 1977.15,
+      "close": 1979.05,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -53751,14 +53764,27 @@
       "open": 1876.5,
       "high": 1889.3,
       "low": 1869.95,
-      "close": 1889.3,
+      "close": 1889.25,
       "volume": null,
-      "ticks": 346,
+      "ticks": 354,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 1888.85,
+      "high": 1896.1,
+      "low": 1888.25,
+      "close": 1894.65,
+      "volume": null,
+      "ticks": 265,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/02"
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
@@ -53766,9 +53792,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3996,
+    "count": 3998,
     "next_cursor": null,
-    "published_at": "2026-12-23T17:34:22.815Z",
+    "published_at": "2026-12-24T17:02:14.066Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json",
     "currency": "USD"

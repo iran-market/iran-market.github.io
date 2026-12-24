@@ -26103,6 +26103,19 @@
       "date_jalali": "1400/02/24"
     },
     {
+      "t": "2021-05-14T19:30:00.000Z",
+      "t_tehran": "2021-05-15T00:00:00+04:30",
+      "open": 1545,
+      "high": 1555,
+      "low": 1538,
+      "close": 1540,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1400/02/25"
+    },
+    {
       "t": "2021-05-16T19:30:00.000Z",
       "t_tehran": "2021-05-17T00:00:00+04:30",
       "open": 1505,
@@ -26246,6 +26259,19 @@
       "date_jalali": "1400/03/07"
     },
     {
+      "t": "2021-05-28T19:30:00.000Z",
+      "t_tehran": "2021-05-29T00:00:00+04:30",
+      "open": 1515,
+      "high": 1515,
+      "low": 999,
+      "close": 999,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1400/03/08"
+    },
+    {
       "t": "2021-05-31T19:30:00.000Z",
       "t_tehran": "2021-06-01T00:00:00+04:30",
       "open": 1515,
@@ -26257,6 +26283,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1400/03/11"
+    },
+    {
+      "t": "2021-06-01T19:30:00.000Z",
+      "t_tehran": "2021-06-02T00:00:00+04:30",
+      "open": 1620,
+      "high": 1620,
+      "low": 1450,
+      "close": 1475,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1400/03/12"
     },
     {
       "t": "2021-06-02T19:30:00.000Z",
@@ -27481,6 +27520,19 @@
       "date_jalali": "1400/07/02"
     },
     {
+      "t": "2021-09-24T20:30:00.000Z",
+      "t_tehran": "2021-09-25T00:00:00+03:30",
+      "open": 1512,
+      "high": 1515,
+      "low": 1160,
+      "close": 1160,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1400/07/03"
+    },
+    {
       "t": "2021-09-26T20:30:00.000Z",
       "t_tehran": "2021-09-27T00:00:00+03:30",
       "open": 1515,
@@ -27546,6 +27598,32 @@
       "date_jalali": "1400/07/09"
     },
     {
+      "t": "2021-10-01T20:30:00.000Z",
+      "t_tehran": "2021-10-02T00:00:00+03:30",
+      "open": 1916,
+      "high": 1922,
+      "low": 1407,
+      "close": 1407,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1400/07/10"
+    },
+    {
+      "t": "2021-10-03T20:30:00.000Z",
+      "t_tehran": "2021-10-04T00:00:00+03:30",
+      "open": 1218,
+      "high": 1835,
+      "low": 1218,
+      "close": 1830,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1400/07/12"
+    },
+    {
       "t": "2021-10-04T20:30:00.000Z",
       "t_tehran": "2021-10-05T00:00:00+03:30",
       "open": 1660,
@@ -27598,6 +27676,19 @@
       "date_jalali": "1400/07/16"
     },
     {
+      "t": "2021-10-08T20:30:00.000Z",
+      "t_tehran": "2021-10-09T00:00:00+03:30",
+      "open": 1195,
+      "high": 1620,
+      "low": 1195,
+      "close": 1195,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1400/07/17"
+    },
+    {
       "t": "2021-10-10T20:30:00.000Z",
       "t_tehran": "2021-10-11T00:00:00+03:30",
       "open": 1495,
@@ -27613,10 +27704,10 @@
     {
       "t": "2021-10-11T20:30:00.000Z",
       "t_tehran": "2021-10-12T00:00:00+03:30",
-      "open": 1655,
+      "open": 1499,
       "high": 1899,
-      "low": 1229,
-      "close": 1789,
+      "low": 1205,
+      "close": 1899,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -27624,12 +27715,25 @@
       "date_jalali": "1400/07/20"
     },
     {
-      "t": "2021-10-14T20:30:00.000Z",
-      "t_tehran": "2021-10-15T00:00:00+03:30",
+      "t": "2021-10-13T20:30:00.000Z",
+      "t_tehran": "2021-10-14T00:00:00+03:30",
       "open": 1785,
       "high": 1897,
       "low": 1090,
       "close": 1090,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1400/07/22"
+    },
+    {
+      "t": "2021-10-14T20:30:00.000Z",
+      "t_tehran": "2021-10-15T00:00:00+03:30",
+      "open": 1656,
+      "high": 1656,
+      "low": 1090,
+      "close": 1630,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -29836,6 +29940,19 @@
       "date_jalali": "1401/02/21"
     },
     {
+      "t": "2022-05-11T19:30:00.000Z",
+      "t_tehran": "2022-05-12T00:00:00+04:30",
+      "open": 1215,
+      "high": 1215,
+      "low": 1008,
+      "close": 1189,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1401/02/22"
+    },
+    {
       "t": "2022-05-12T19:30:00.000Z",
       "t_tehran": "2022-05-13T00:00:00+04:30",
       "open": 1380,
@@ -31593,10 +31710,10 @@
     {
       "t": "2022-10-24T20:30:00.000Z",
       "t_tehran": "2022-10-25T00:00:00+03:30",
-      "open": 705,
-      "high": 706,
+      "open": 706,
+      "high": 719,
       "low": 705,
-      "close": 705,
+      "close": 718,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -31786,6 +31903,19 @@
       "date_jalali": "1401/08/19"
     },
     {
+      "t": "2022-11-10T20:30:00.000Z",
+      "t_tehran": "2022-11-11T00:00:00+03:30",
+      "open": 636,
+      "high": 760,
+      "low": 631,
+      "close": 690,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1401/08/20"
+    },
+    {
       "t": "2022-11-13T20:30:00.000Z",
       "t_tehran": "2022-11-14T00:00:00+03:30",
       "open": 770,
@@ -31853,9 +31983,9 @@
     {
       "t": "2022-11-18T20:30:00.000Z",
       "t_tehran": "2022-11-19T00:00:00+03:30",
-      "open": 665,
-      "high": 755,
-      "low": 665,
+      "open": 669,
+      "high": 675,
+      "low": 669,
       "close": 675,
       "volume": null,
       "ticks": null,
@@ -32371,6 +32501,19 @@
       "date_jalali": "1401/10/20"
     },
     {
+      "t": "2023-01-10T20:30:00.000Z",
+      "t_tehran": "2023-01-11T00:00:00+03:30",
+      "open": 815,
+      "high": 815,
+      "low": 770,
+      "close": 776,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1401/10/21"
+    },
+    {
       "t": "2023-01-11T20:30:00.000Z",
       "t_tehran": "2023-01-12T00:00:00+03:30",
       "open": 780,
@@ -32746,6 +32889,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1401/11/27"
+    },
+    {
+      "t": "2023-02-16T20:30:00.000Z",
+      "t_tehran": "2023-02-17T00:00:00+03:30",
+      "open": 905,
+      "high": 905,
+      "low": 822,
+      "close": 895,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1401/11/28"
     },
     {
       "t": "2023-02-20T20:30:00.000Z",
@@ -33450,6 +33606,19 @@
       "date_jalali": "1402/02/05"
     },
     {
+      "t": "2023-04-25T20:30:00.000Z",
+      "t_tehran": "2023-04-26T00:00:00+03:30",
+      "open": 990,
+      "high": 990,
+      "low": 805,
+      "close": 970,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1402/02/06"
+    },
+    {
       "t": "2023-04-26T20:30:00.000Z",
       "t_tehran": "2023-04-27T00:00:00+03:30",
       "open": 880,
@@ -33829,10 +33998,10 @@
     {
       "t": "2023-05-31T20:30:00.000Z",
       "t_tehran": "2023-06-01T00:00:00+03:30",
-      "open": 934,
-      "high": 935,
-      "low": 934,
-      "close": 934,
+      "open": 785,
+      "high": 934,
+      "low": 785,
+      "close": 790,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -34549,7 +34718,7 @@
       "open": 931,
       "high": 965,
       "low": 855,
-      "close": 965,
+      "close": 960,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -35350,6 +35519,19 @@
       "date_jalali": "1402/10/26"
     },
     {
+      "t": "2024-01-16T20:30:00.000Z",
+      "t_tehran": "2024-01-17T00:00:00+03:30",
+      "open": 835,
+      "high": 925,
+      "low": 830,
+      "close": 917,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1402/10/27"
+    },
+    {
       "t": "2024-01-17T20:30:00.000Z",
       "t_tehran": "2024-01-18T00:00:00+03:30",
       "open": 922,
@@ -35511,7 +35693,7 @@
       "open": 873,
       "high": 873,
       "low": 840,
-      "close": 867,
+      "close": 865,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -36193,6 +36375,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1403/01/29"
+    },
+    {
+      "t": "2024-04-17T20:30:00.000Z",
+      "t_tehran": "2024-04-18T00:00:00+03:30",
+      "open": 807,
+      "high": 821,
+      "low": 799,
+      "close": 820,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1403/01/30"
     },
     {
       "t": "2024-04-18T20:30:00.000Z",
@@ -40771,12 +40966,25 @@
       "date_jalali": "1404/04/23"
     },
     {
-      "t": "2025-07-15T20:30:00.000Z",
-      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "t": "2025-07-14T20:30:00.000Z",
+      "t_tehran": "2025-07-15T00:00:00+03:30",
       "open": 845,
       "high": 850,
       "low": 842,
       "close": 842,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1404/04/24"
+    },
+    {
+      "t": "2025-07-15T20:30:00.000Z",
+      "t_tehran": "2025-07-16T00:00:00+03:30",
+      "open": 850,
+      "high": 850,
+      "low": 842,
+      "close": 843,
       "volume": null,
       "ticks": null,
       "origin": "source",
@@ -46010,12 +46218,25 @@
       "open": 1481,
       "high": 1493,
       "low": 1472.1,
-      "close": 1492.13,
+      "close": 1493,
       "volume": null,
-      "ticks": 44,
-      "origin": "derived",
+      "ticks": 55,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/02"
+    },
+    {
+      "t": "2026-12-23T20:30:00.000Z",
+      "t_tehran": "2026-12-24T00:00:00+03:30",
+      "open": 1490.12,
+      "high": 1496,
+      "low": 1474.02,
+      "close": 1493.15,
+      "volume": null,
+      "ticks": 19,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/03"
     }
   ],
   "meta": {
@@ -46023,9 +46244,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3533,
+    "count": 3550,
     "next_cursor": null,
-    "published_at": "2026-12-23T17:34:22.815Z",
+    "published_at": "2026-12-24T17:02:14.066Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json",
     "currency": "USD"
