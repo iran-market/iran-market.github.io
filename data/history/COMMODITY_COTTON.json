@@ -54053,14 +54053,40 @@
       "open": 89.44,
       "high": 89.93,
       "low": 88.2,
-      "close": 88.2,
+      "close": 88.28,
       "volume": null,
-      "ticks": 330,
+      "ticks": 334,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 88.28,
+      "high": 88.59,
+      "low": 88.19,
+      "close": 88.28,
+      "volume": null,
+      "ticks": 45,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/03"
+      "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 88.29,
+      "high": 88.29,
+      "low": 88.28,
+      "close": 88.28,
+      "volume": null,
+      "ticks": 4,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -54068,9 +54094,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4094,
+    "count": 4096,
     "next_cursor": null,
-    "published_at": "2026-12-24T20:00:01.761Z",
+    "published_at": "2026-12-25T23:30:01.623Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_COTTON.json",
     "currency": "USD"
