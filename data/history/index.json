@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-25T21:00:01.588Z",
+    "published_at": "2026-12-25T21:30:01.563Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -733,7 +733,7 @@
       "currency": "IRT",
       "from": "2017-04-07T19:30:00.000Z",
       "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T17:39:39.520Z"
+      "history_published_at": "2026-12-25T21:30:01.563Z"
     },
     {
       "symbol": "USDT_IRR",
@@ -1145,11 +1145,11 @@
       "category": "crypto",
       "file": "history/USDC_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDC_IRR.json",
-      "records": 2125,
+      "records": 2127,
       "currency": "IRT",
       "from": "2020-11-12T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T18:19:33.313Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-25T21:30:01.563Z"
     },
     {
       "symbol": "BRENT_USD",
@@ -1652,11 +1652,11 @@
       "category": "index",
       "file": "history/DIFF_AUD_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_AUD_USD.json",
-      "records": 4703,
+      "records": 4704,
       "currency": "POINTS",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T17:02:14.066Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-25T21:30:01.563Z"
     },
     {
       "symbol": "DIFF_USD_CAD",
@@ -1665,11 +1665,11 @@
       "category": "index",
       "file": "history/DIFF_USD_CAD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CAD.json",
-      "records": 4254,
+      "records": 4255,
       "currency": "POINTS",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T17:02:14.066Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-25T21:30:01.563Z"
     }
   ]
 }
