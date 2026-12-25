@@ -43598,11 +43598,9 @@
       "low": 1034.9,
       "close": 1037,
       "volume": null,
-      "ticks": 617,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 620,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/03"
     }
   ],
@@ -43613,7 +43611,7 @@
     "unit": "toman",
     "count": 3349,
     "next_cursor": null,
-    "published_at": "2026-12-24T17:02:14.066Z",
+    "published_at": "2026-12-25T15:00:01.600Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PKR_IRR_FREE.json",
     "currency": "IRT"
