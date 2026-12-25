@@ -55082,14 +55082,40 @@
       "open": 552.47,
       "high": 555.16,
       "low": 549.75,
-      "close": 549.76,
+      "close": 549.8,
       "volume": null,
-      "ticks": 229,
+      "ticks": 241,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 549.78,
+      "high": 551.98,
+      "low": 549.71,
+      "close": 549.78,
+      "volume": null,
+      "ticks": 59,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/03"
+      "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 549.78,
+      "high": 549.79,
+      "low": 549.71,
+      "close": 549.71,
+      "volume": null,
+      "ticks": 12,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -55097,9 +55123,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4203,
+    "count": 4205,
     "next_cursor": null,
-    "published_at": "2026-12-24T19:30:01.807Z",
+    "published_at": "2026-12-25T23:00:01.817Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_WHEAT.json",
     "currency": "USD"

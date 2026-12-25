@@ -52815,10 +52815,25 @@
       "low": 207.9,
       "close": 208.4,
       "volume": null,
-      "ticks": 21,
-      "origin": "derived",
+      "ticks": 24,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 208.4,
+      "high": 208.4,
+      "low": 208.4,
+      "close": 208.4,
+      "volume": null,
+      "ticks": 2,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/04"
     }
   ],
   "meta": {
@@ -52826,9 +52841,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3978,
+    "count": 3979,
     "next_cursor": null,
-    "published_at": "2026-12-24T19:30:01.807Z",
+    "published_at": "2026-12-25T23:00:01.817Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_WHEAT.json",
     "currency": "GBP"

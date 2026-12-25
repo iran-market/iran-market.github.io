@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-25T22:30:01.569Z",
+    "published_at": "2026-12-25T23:00:01.817Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -1301,11 +1301,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_LONDON_WHEAT.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_WHEAT.json",
-      "records": 3978,
+      "records": 3979,
       "currency": "GBP",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T19:30:01.807Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-25T23:00:01.817Z"
     },
     {
       "symbol": "COMMODITY_US_WHEAT",
@@ -1314,11 +1314,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_US_WHEAT.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_WHEAT.json",
-      "records": 4203,
+      "records": 4205,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T19:30:01.807Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-25T23:00:01.817Z"
     },
     {
       "symbol": "COMMODITY_ROUGH_RICE",
@@ -1327,11 +1327,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_ROUGH_RICE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ROUGH_RICE.json",
-      "records": 4061,
+      "records": 4062,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T19:30:01.807Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-25T23:00:01.817Z"
     },
     {
       "symbol": "COMMODITY_SOYBEANS",
@@ -1613,11 +1613,11 @@
       "category": "index",
       "file": "history/DIFF_GBP_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_GBP_USD.json",
-      "records": 4695,
+      "records": 4696,
       "currency": "POINTS",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T19:30:01.807Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-25T23:00:01.817Z"
     },
     {
       "symbol": "DIFF_USD_JPY",
