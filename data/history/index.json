@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-24T23:30:01.725Z",
+    "published_at": "2026-12-25T00:00:01.798Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -1574,11 +1574,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_TIN.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_TIN.json",
-      "records": 4011,
+      "records": 4012,
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T04:00:01.853Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-25T00:00:01.798Z"
     },
     {
       "symbol": "BASE_US_STEEL_COIL",
