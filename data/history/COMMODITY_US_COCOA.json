@@ -52907,14 +52907,40 @@
       "open": 5743,
       "high": 5818.82,
       "low": 5683.73,
-      "close": 5698.4579,
+      "close": 5700,
       "volume": null,
-      "ticks": 125,
+      "ticks": 146,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 5699.9,
+      "high": 5700.56,
+      "low": 5685.88,
+      "close": 5699.9,
+      "volume": null,
+      "ticks": 106,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/03"
+      "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 5700.52,
+      "high": 5700.52,
+      "low": 5699.83,
+      "close": 5700.31,
+      "volume": null,
+      "ticks": 13,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -52922,9 +52948,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4062,
+    "count": 4064,
     "next_cursor": null,
-    "published_at": "2026-12-24T19:00:02.454Z",
+    "published_at": "2026-12-25T22:30:01.569Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COCOA.json",
     "currency": "USD"
