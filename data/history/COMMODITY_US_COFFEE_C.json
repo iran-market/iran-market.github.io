@@ -53969,14 +53969,40 @@
       "open": 293.69,
       "high": 295.58,
       "low": 291.65,
-      "close": 293.61,
+      "close": 293.25,
       "volume": null,
-      "ticks": 136,
+      "ticks": 150,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-24T20:30:00.000Z",
+      "t_tehran": "2026-12-25T00:00:00+03:30",
+      "open": 293.43,
+      "high": 293.43,
+      "low": 292.96,
+      "close": 293.43,
+      "volume": null,
+      "ticks": 89,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/03"
+      "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 293.39,
+      "high": 293.43,
+      "low": 293.39,
+      "close": 293.41,
+      "volume": null,
+      "ticks": 5,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -53984,9 +54010,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4064,
+    "count": 4066,
     "next_cursor": null,
-    "published_at": "2026-12-24T18:30:01.653Z",
+    "published_at": "2026-12-25T22:00:01.548Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COFFEE_C.json",
     "currency": "USD"
