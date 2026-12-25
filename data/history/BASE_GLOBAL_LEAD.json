@@ -53777,13 +53777,11 @@
       "open": 1888.85,
       "high": 1896.1,
       "low": 1888.25,
-      "close": 1894.65,
+      "close": 1895.4,
       "volume": null,
-      "ticks": 265,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 278,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/03"
     }
   ],
@@ -53794,7 +53792,7 @@
     "unit": "toman",
     "count": 3998,
     "next_cursor": null,
-    "published_at": "2026-12-24T17:02:14.066Z",
+    "published_at": "2026-12-25T21:00:01.588Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json",
     "currency": "USD"
