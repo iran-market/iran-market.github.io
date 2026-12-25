@@ -54705,11 +54705,9 @@
       "low": 251580000,
       "close": 251620000,
       "volume": null,
-      "ticks": 706,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 709,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/03"
     }
   ],
@@ -54720,7 +54718,7 @@
     "unit": "toman",
     "count": 4200,
     "next_cursor": null,
-    "published_at": "2026-12-24T17:02:14.066Z",
+    "published_at": "2026-12-25T17:30:01.757Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_IRR.json",
     "currency": "IRT"
