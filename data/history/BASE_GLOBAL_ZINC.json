@@ -53770,15 +53770,13 @@
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
       "open": 3601.38,
-      "high": 3663.05,
+      "high": 3665.75,
       "low": 3601.25,
-      "close": 3648.65,
+      "close": 3656.05,
       "volume": null,
-      "ticks": 351,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 364,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/03"
     }
   ],
@@ -53789,7 +53787,7 @@
     "unit": "toman",
     "count": 3999,
     "next_cursor": null,
-    "published_at": "2026-12-24T17:02:14.066Z",
+    "published_at": "2026-12-25T20:30:01.665Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_ZINC.json",
     "currency": "USD"
