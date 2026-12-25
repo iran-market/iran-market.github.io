@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-25T05:00:01.631Z",
+    "published_at": "2026-12-25T05:30:01.630Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -404,11 +404,11 @@
       "category": "precious_metal",
       "file": "history/SILVER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER.json",
-      "records": 4203,
+      "records": 4204,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T09:30:01.696Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-25T05:30:01.630Z"
     },
     {
       "symbol": "SILVER_999_IRR",
