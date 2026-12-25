@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-25T19:30:01.632Z",
+    "published_at": "2026-12-25T20:00:01.774Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -720,7 +720,7 @@
       "currency": "IRT",
       "from": "2018-03-18T20:30:00.000Z",
       "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T17:02:14.066Z"
+      "history_published_at": "2026-12-25T20:00:01.774Z"
     },
     {
       "symbol": "GOLD_MELTED_TRANSFER",
@@ -1054,11 +1054,11 @@
       "category": "crypto",
       "file": "history/DOGE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_IRR.json",
-      "records": 2216,
+      "records": 2217,
       "currency": "IRT",
       "from": "2020-11-12T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T17:02:14.066Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-25T20:00:01.774Z"
     },
     {
       "symbol": "ADA_IRR",
@@ -1158,11 +1158,11 @@
       "category": "energy",
       "file": "history/BRENT_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BRENT_USD.json",
-      "records": 4583,
+      "records": 4584,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T17:02:14.066Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-25T20:00:01.774Z"
     },
     {
       "symbol": "OIL",
@@ -1171,11 +1171,11 @@
       "category": "energy",
       "file": "history/OIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OIL.json",
-      "records": 4571,
+      "records": 4572,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-22T20:30:00.000Z",
-      "history_published_at": "2026-12-24T17:02:14.066Z"
+      "to": "2026-12-23T20:30:00.000Z",
+      "history_published_at": "2026-12-25T20:00:01.774Z"
     },
     {
       "symbol": "ENERGY_NATURAL_GAS",
