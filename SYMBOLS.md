@@ -25,7 +25,7 @@
 <code>IRR</code> در شناسه فقط می‌گوید قیمت داخلی است. واحد عدد را از فیلد <code>currency</code> بخوانید: در <code>latest.json</code> ریال و در <code>latest-toman.json</code> و تاریخچه تومان.
 </p>
 
-<h2 dir="rtl" align="right">۱۲۸ نماد با تاریخچهٔ روزانه</h2>
+<h2 dir="rtl" align="right">۱۲۹ نماد با تاریخچهٔ روزانه</h2>
 
 <p dir="rtl" align="right">
 فایل هر کدام <code>history/{شناسه}.json</code> است. تعداد روزها و تاریخ آخرین به‌روزرسانی در <a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/index.json"><code>history/index.json</code></a> آمده است.
@@ -228,6 +228,7 @@
 <table dir="rtl" align="right">
   <thead><tr><th align="right">شناسه</th><th align="right">نام</th><th align="right">واحد</th><th align="right">شروع تاریخچه</th></tr></thead>
   <tbody>
+    <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TEDPIX.json"><code>TEDPIX</code></a></td><td>شاخص کل بورس تهران</td><td>واحد</td><td>آذر ۱۳۸۷</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_EUR_USD.json"><code>DIFF_EUR_USD</code></a></td><td>EUR/USD</td><td>واحد</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_GBP_USD.json"><code>DIFF_GBP_USD</code></a></td><td>GBP/USD</td><td>واحد</td><td>دی ۱۳۸۹</td></tr>
     <tr><td><a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_JPY.json"><code>DIFF_USD_JPY</code></a></td><td>USD/JPY</td><td>واحد</td><td>دی ۱۳۸۹</td></tr>

@@ -14,7 +14,7 @@
 </div>
 
 <p dir="rtl" align="right">
-دلار آزاد، یورو، طلا، سکه، تتر، رمزارز، نفت، فلزات و غلات: بیش از هزار قیمت و ۱۲۸ تاریخچهٔ روزانه، برای سایت، ربات، اپلیکیشن، داشبورد یا پژوهش. فایل را بخوانید و استفاده کنید.
+دلار آزاد، یورو، طلا، سکه، تتر، رمزارز، شاخص کل بورس، نفت، فلزات و غلات: بیش از هزار قیمت و ۱۲۹ تاریخچهٔ روزانه، برای سایت، ربات، اپلیکیشن، داشبورد یا پژوهش. فایل را بخوانید و استفاده کنید.
 </p>
 
 <h2 dir="rtl" align="right">شروع سریع</h2>
@@ -95,6 +95,7 @@ print(item["price"], item["currency"], item["timestamp_tehran"])
   <li><code>coinlore</code>: قیمت دلاری تتر، مونرو و چند رمزارز کوچک، از <a href="https://www.coinlore.com">CoinLore</a>؛ میزبانش بیرون از ایران است</li>
   <li><code>iranmarket</code>: نرخ ریالی رمزارزها که از قیمت دلاری و نرخ تتر محاسبه می‌شود، فقط وقتی هیچ منبع دیگری قیمت تازه ندارد</li>
   <li><code>worldrates</code>: نرخ ارزهای کم‌معامله که از دلار آزاد و نرخ‌های روزانهٔ <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">بانک مرکزی اروپا</a> و <a href="https://github.com/fawazahmed0/exchange-api">currency-api</a> محاسبه می‌شود، فقط وقتی هیچ منبع دیگری قیمت تازه ندارد</li>
+  <li>تاریخچهٔ شاخص کل بورس (<code>TEDPIX</code>) از آذر ۱۳۸۷ تا جایی که <a href="https://huggingface.co/datasets/Farmaanaa/iran_tedpix_stock_index_daily">مجموعه‌دادهٔ باز فرمانا</a> به‌روز شده، الان شهریور ۱۴۰۵، از آن مجموعه با مجوز <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> می‌آید و بعدش از <code>tgju</code>. مقدار باز شدن را آن مجموعه ندارد و ما از بستهٔ روز قبل حساب کرده‌ایم؛ ردیف روزهای تعطیلش را هم کنار گذاشته‌ایم</li>
 </ul>
 
 <p dir="rtl" align="right">
@@ -109,7 +110,7 @@ print(item["price"], item["currency"], item["timestamp_tehran"])
 
 <h2 id="english">English</h2>
 
-Free JSON files with Iranian market prices: free-market currency rates, gold, coins, USDT and other crypto, plus world metals, energy, grains and indexes. No sign-up, no key. More than 1,000 prices are published every 30 minutes, and 128 symbols have a daily history that is rebuilt once a day.
+Free JSON files with Iranian market prices: free-market currency rates, gold, coins, USDT and other crypto, the Tehran Stock Exchange's total index, plus world metals, energy, grains and indexes. No sign-up, no key. More than 1,000 prices are published every 30 minutes, and 129 symbols have a daily history that is rebuilt once a day.
 
 Every file is under `https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/`:
 
@@ -128,6 +129,7 @@ Every file is under `https://raw.githubusercontent.com/iran-market/iran-market.g
 - Find a row by `symbol` and read its unit from `currency`: `IRT` toman, `IRR` rial, `USD`, `POINTS` for indexes, pairs and ratios, or the currency of a commodity's own market such as `CNY`.
 - `stale: true` marks an outdated price. `timestamp` is the time of the price itself, `checked_at` the last time its source confirmed it.
 - `source` names where a price came from. `coinlore` rows come from [CoinLore](https://www.coinlore.com). `worldrates` rows are our own calculation from the free-market dollar and the daily rates of the [European Central Bank](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) and [currency-api](https://github.com/fawazahmed0/exchange-api); they are not the ECB's figures.
+- The history of `TEDPIX`, the Tehran Stock Exchange's total index, comes from [Farmaanaa's open data set](https://huggingface.co/datasets/Farmaanaa/iran_tedpix_stock_index_daily) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) from December 2008 to where that set ends (now September 2026), and from TGJU after that. The set has no opening values, so we work them out from the previous close, and its rows for closed days are left out.
 - File names, field names, field types and symbols do not change; new ones may be added.
 - Fetching a file every 10 minutes is enough. Send the `ETag` back in `If-None-Match` to get an empty 304 when nothing changed.
 - The full documentation is in Persian: https://iran-market.github.io/docs/

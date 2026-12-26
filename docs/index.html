@@ -301,7 +301,7 @@ foreach (['USD_IRR_FREE', 'GOLD_18K_IRR', 'BTC_IRR', 'XAU_USD'] as $symbol) {
 
 <section id="history">
 <h2>تاریخچهٔ روزانه</h2>
-<p>۱۲۸ نماد فایل تاریخچه دارند. فهرستشان، با تاریخ شروع و پایان هر کدام، در <a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/index.json"><code>history/index.json</code></a> است. قدیمی‌ترین‌ها از دی ۱۳۸۹ شروع می‌شوند.</p>
+<p>۱۲۹ نماد فایل تاریخچه دارند. فهرستشان، با تاریخ شروع و پایان هر کدام، در <a href="https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/index.json"><code>history/index.json</code></a> است. بیشتر فایل‌های قدیمی از دی ۱۳۸۹ شروع می‌شوند و شاخص کل بورس (<code>TEDPIX</code>) از آذر ۱۳۸۷.</p>
 <div class="sample">
 <div class="code" data-lang="js"><div class="code-head"><span class="code-title">JavaScript</span></div><pre dir="ltr" tabindex="0"><code>const url = 'https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USD_IRR_FREE.json';
 const response = await fetch(url);
@@ -360,6 +360,7 @@ foreach (array_slice($payload['data'], -7) as $candle) {
 <li>واحد پول در <code>meta.currency</code> است، با همان کدهای <a href="#price">فیلد <code>currency</code></a>؛ قیمت‌های داخلی به تومان‌اند.</li>
 <li>روزهای تعطیل بازار در فایل نیستند. در نمودار از تاریخ هر روز استفاده کنید، نه از شمارهٔ ردیف.</li>
 <li>فایل هر نماد روزی یک بار ساخته می‌شود، پس قیمت پایانی روز جاری هنوز قطعی نیست.</li>
+<li>در <code>TEDPIX.json</code> روزهایی که از <a href="#sources">مجموعه‌دادهٔ فرمانا</a> می‌آیند، الان تا ۲۳ شهریور ۱۴۰۵، مقدار باز شدن اعلام‌شده ندارند و <code>open</code> آن‌ها بستهٔ روز قبل است، یا نزدیک‌ترین عدد به آن در بازهٔ همان روز. در روزهای بعد، بیشترین و کمترین از چند عددی است که منبع در طول روز می‌دهد و ممکن است از بازهٔ واقعی کمی کوچک‌تر باشد.</li>
 <li>در فایل‌هایی که پیش از ۳ دی ۱۴۰۵ ساخته شده‌اند، بیشتر روزهای تا ۱۷ مرداد ۱۴۰۴ تاریخ یک روز زودتر را دارند. این شامل قیمت‌های بازار ایران است (دلار و ارزهای دیگر، طلا، سکه، نقرهٔ ۹۹۹ و فایل‌های ریالی رمزارزها مثل <code>BTC_IRR.json</code>) و همچنین نفت، سرب، نیکل، روی و فولاد. سه جفت‌ارز جهانی هم در بخشی از سال‌ها همین اشتباه را دارند: یورو به دلار (<code>DIFF_EUR_USD.json</code>) تا آذر ۱۳۹۹ و از آذر ۱۴۰۳ تا اسفند ۱۴۰۴، پوند به دلار (<code>DIFF_GBP_USD.json</code>) تا آذر ۱۳۹۳ و دوشنبه‌ها تا آذر ۱۴۰۰، و دلار استرالیا به دلار آمریکا (<code>DIFF_AUD_USD.json</code>) در بیشتر سال‌های تا آذر ۱۳۹۹. فایل دلار به ین (<code>DIFF_USD_JPY.json</code>) هم تا آذر ۱۴۰۳ زیر بیشتر یکشنبه‌ها، و یک بار زیر دوشنبه ۱۱ دی ۱۴۰۲ که تعطیل بود، قیمت‌های روز بعد را تکرار می‌کرد، و از دی ۱۳۸۹ تا بهمن ۱۳۹۱ ردیف یکشنبه را زیر شنبه داشت. اشتباه از منبع بود و اصلاح شد؛ اگر نسخهٔ قدیمی را نگه داشته‌اید، دوباره دریافتش کنید.</li>
 <li>در فایل‌هایی که پیش از ۴ دی ۱۴۰۵ ساخته شده‌اند، قیمت چند روز پراکنده بین مهر ۱۳۹۶ و تیر ۱۴۰۴ هم ناقص یا تکرار روز قبل است، یا آن روز جا افتاده است: ۳۷ تا ۷۲ روز در هر فایل ریالی رمزارزها، ۱۱ تا ۴۴ روز در نقرهٔ ۹۹۹، فولاد و هر فایل نفت، ۶ روز در آبشدهٔ معاملاتی، و ۲ تا ۴ روز در سرب، نیکل، روی، طلا، سکه، دلار و ارزهای دیگر. قیمت درست این روزها در منبع بود و جایگزین شد.</li>
 <li>در فایل‌های رمزارزی که پیش از ۴ دی ۱۴۰۵ ساخته شده‌اند، ۱۸ و ۱۹ مرداد ۱۴۰۵ سقف و کف یکسان دارند، چون منبع آن شب روز تازه‌ای را شروع نکرده بود. قیمت بسته‌شدن روز اول و باز شدن روز دوم هم تا ۲٫۲٪ خطا دارد. حالا این دو روز در ۲۵ فایل از کندل صرافی‌ها (بایننس، نوبیتکس و والکس) می‌آید. فایل‌های ارز، طلا، نقره و سکه و <code>XMR_USD.json</code> منبع دیگری برای این دو روز ندارند و همان بازهٔ یکسان را نشان می‌دهند.</li>
@@ -383,6 +384,7 @@ foreach (array_slice($payload['data'], -7) as $candle) {
 <tr><td>تتر و بیت‌کوین به تومان</td><td><code>USDT_IRR</code> <code>BTC_IRR</code></td></tr>
 <tr><td>بیت‌کوین و اتریوم به دلار</td><td><code>BTC_USD</code> <code>ETH_USD</code></td></tr>
 <tr><td>انس طلا، انس نقره، نفت برنت</td><td><code>XAU_USD</code> <code>SILVER</code> <code>BRENT_USD</code></td></tr>
+<tr><td>شاخص کل بورس تهران</td><td><code>TEDPIX</code></td></tr>
 </tbody>
 </table></div>
 <p>بقیه را در <a href="../#prices">جدول قیمت‌ها</a> جست‌وجو کنید؛ نام فارسی، نام انگلیسی و شناسه را می‌شناسد. در کد، از <code>symbols.json</code> استفاده کنید:</p>
@@ -695,6 +697,7 @@ interface History {
 </tbody>
 </table></div>
 <p>ردیف‌های <code>worldrates</code> را خودمان حساب می‌کنیم: نرخ روزانهٔ هر ارز از <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">بانک مرکزی اروپا</a> و <a href="https://github.com/fawazahmed0/exchange-api">currency-api</a>، ضرب در قیمت دلار بازار آزاد ایران، با یک تصحیح کوچک برای اختلافی که بازار ایران معمولاً با این عدد دارد. پس این‌ها نرخ رسمی آن بانک نیستند.</p>
+<p>تاریخچهٔ شاخص کل بورس (<code>TEDPIX</code>) تا جایی که <a href="https://huggingface.co/datasets/Farmaanaa/iran_tedpix_stock_index_daily">مجموعه‌دادهٔ باز فرمانا</a> به‌روز شده، الان ۲۳ شهریور ۱۴۰۵، از آن مجموعه می‌آید و بعدش از TGJU. آن مجموعه با مجوز <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> منتشر شده است. دو تغییر در آن داده‌ایم: مقدار باز شدن هر روز را خودمان حساب کرده‌ایم و ردیف روزهای تعطیل را کنار گذاشته‌ایم. طبق آن مجوز، اگر این روزها را جایی منتشر می‌کنید باید نام فرمانا را بیاورید.</p>
 </section>
 
 <section id="stability">
