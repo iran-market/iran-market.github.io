@@ -25315,14 +25315,27 @@
       "t": "2026-12-25T20:30:00.000Z",
       "t_tehran": "2026-12-26T00:00:00+03:30",
       "open": 0.732,
-      "high": 0.739,
-      "low": 0.728,
-      "close": 0.728,
+      "high": 0.743,
+      "low": 0.719,
+      "close": 0.731,
       "volume": null,
-      "ticks": 385,
+      "ticks": 1415,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/05"
+    },
+    {
+      "t": "2026-12-26T20:30:00.000Z",
+      "t_tehran": "2026-12-27T00:00:00+03:30",
+      "open": 0.731,
+      "high": 0.733,
+      "low": 0.717,
+      "close": 0.723,
+      "volume": null,
+      "ticks": 149,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/06"
     }
   ],
   "meta": {
@@ -25330,9 +25343,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 1948,
+    "count": 1949,
     "next_cursor": null,
-    "published_at": "2026-12-26T03:00:01.673Z",
+    "published_at": "2026-12-26T23:00:01.841Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TON_USD.json",
     "currency": "USD"
