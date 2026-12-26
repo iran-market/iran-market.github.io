@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T04:00:01.656Z",
+  "generated_at": "2026-12-26T04:30:01.523Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, Online gold platforms, LiveData.ir, Tala.ir, CoinLore",
+  "source": "TGJU, Alanchand, Binance, Nobitex, Bonbast, Online gold platforms, LiveData.ir, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -835,7 +835,7 @@
       "path": "history/COMMODITY_ORANGE_JUICE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ORANGE_JUICE.json",
       "description": "Daily OHLC history for COMMODITY_ORANGE_JUICE",
-      "records": 4064,
+      "records": 4065,
       "unit": "USD"
     },
     {
