@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-26T03:30:01.646Z",
+    "published_at": "2026-12-26T04:00:01.656Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1119,11 +1119,11 @@
       "category": "crypto",
       "file": "history/AVAX_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_IRR.json",
-      "records": 2191,
+      "records": 2192,
       "currency": "IRT",
       "from": "2020-12-23T20:30:00.000Z",
-      "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-24T22:06:25.025Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-26T04:00:01.656Z"
     },
     {
       "symbol": "LINK_IRR",
@@ -1132,11 +1132,11 @@
       "category": "crypto",
       "file": "history/LINK_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LINK_IRR.json",
-      "records": 2233,
+      "records": 2234,
       "currency": "IRT",
       "from": "2020-11-12T20:30:00.000Z",
-      "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-24T22:06:25.025Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-26T04:00:01.656Z"
     },
     {
       "symbol": "USDC_IRR",
@@ -1405,11 +1405,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_SOYBEAN_MEAL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_MEAL.json",
-      "records": 4075,
+      "records": 4076,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T23:00:01.839Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-26T04:00:01.656Z"
     },
     {
       "symbol": "COMMODITY_LUMBER",
@@ -1422,7 +1422,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-24T23:00:01.839Z"
+      "history_published_at": "2026-12-26T04:00:01.656Z"
     },
     {
       "symbol": "COMMODITY_LIVE_CATTLE",

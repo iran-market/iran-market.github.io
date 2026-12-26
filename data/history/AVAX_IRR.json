@@ -28490,32 +28490,41 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 1706900,
+      "open": 1677800,
       "high": 1773500,
       "low": 1669100,
       "close": 1706900,
       "volume": null,
       "ticks": 335,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/03"
     },
     {
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
-      "open": 1712700,
-      "high": 1718500,
-      "low": 1712700,
-      "close": 1718500,
+      "open": 1718500,
+      "high": 1753300,
+      "low": 1709700,
+      "close": 1712600,
       "volume": null,
-      "ticks": 10,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 226,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 1709700,
+      "high": 1724200,
+      "low": 1683600,
+      "close": 1683600,
+      "volume": null,
+      "ticks": 50,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -28523,9 +28532,9 @@
     "interval": "1d",
     "source": "TGJU, Nobitex",
     "unit": "toman",
-    "count": 2191,
+    "count": 2192,
     "next_cursor": null,
-    "published_at": "2026-12-24T22:06:25.025Z",
+    "published_at": "2026-12-26T04:00:01.656Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_IRR.json",
     "currency": "IRT"
