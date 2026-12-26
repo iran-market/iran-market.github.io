@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-25T23:30:01.623Z",
+    "published_at": "2026-12-26T00:00:01.689Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex",
     "total": 128,
@@ -885,11 +885,11 @@
       "category": "crypto",
       "file": "history/XMR_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XMR_USD.json",
-      "records": 4599,
+      "records": 4601,
       "currency": "USD",
       "from": "2014-05-20T19:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T20:30:01.646Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-26T00:00:01.689Z"
     },
     {
       "symbol": "XLM_USD",
@@ -1396,7 +1396,7 @@
       "currency": "INR",
       "from": "2026-07-24T20:30:00.000Z",
       "to": "2026-12-14T20:30:00.000Z",
-      "history_published_at": "2026-12-24T20:30:01.646Z"
+      "history_published_at": "2026-12-26T00:00:01.689Z"
     },
     {
       "symbol": "COMMODITY_SOYBEAN_MEAL",
@@ -1496,11 +1496,11 @@
       "category": "commodity",
       "file": "history/ALUMINIUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ALUMINIUM.json",
-      "records": 3168,
+      "records": 3170,
       "currency": "USD",
       "from": "2014-06-12T19:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T20:30:01.646Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-26T00:00:01.689Z"
     },
     {
       "symbol": "BASE_GLOBAL_COPPER2",
@@ -1522,11 +1522,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_IRON_ORE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_IRON_ORE.json",
-      "records": 103,
+      "records": 104,
       "currency": "CNY",
       "from": "2026-07-24T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T20:30:01.646Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-26T00:00:01.689Z"
     },
     {
       "symbol": "BASE_GLOBAL_NICKEL",
