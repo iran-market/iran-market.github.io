@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:00:01.506Z",
+  "generated_at": "2026-12-26T02:30:01.700Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Nobitex, Binance, LiveData.ir, Bonbast, Online gold platforms, Tala.ir, CoinLore",
+  "source": "TGJU, Alanchand, Binance, Nobitex, Online gold platforms, LiveData.ir, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -541,21 +541,21 @@
       "path": "history/ETC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETC_USD.json",
       "description": "Daily OHLC history for ETC_USD",
-      "records": 3807,
+      "records": 3808,
       "unit": "USD"
     },
     {
       "path": "history/BCH_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BCH_USD.json",
       "description": "Daily OHLC history for BCH_USD",
-      "records": 3443,
+      "records": 3444,
       "unit": "USD"
     },
     {
       "path": "history/LINK_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LINK_USD.json",
       "description": "Daily OHLC history for LINK_USD",
-      "records": 3384,
+      "records": 3385,
       "unit": "USD"
     },
     {
@@ -576,7 +576,7 @@
       "path": "history/DOT_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOT_USD.json",
       "description": "Daily OHLC history for DOT_USD",
-      "records": 2319,
+      "records": 2320,
       "unit": "USD"
     },
     {

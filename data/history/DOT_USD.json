@@ -30111,10 +30111,10 @@
     {
       "t": "2026-12-22T20:30:00.000Z",
       "t_tehran": "2026-12-23T00:00:00+03:30",
-      "open": 0.55051385,
-      "high": 0.57594922,
-      "low": 0.53726229,
-      "close": 0.54950872,
+      "open": 0.5505,
+      "high": 0.5759,
+      "low": 0.5373,
+      "close": 0.5495,
       "volume": null,
       "ticks": 603,
       "origin": "source",
@@ -30124,32 +30124,43 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 0.54705502,
-      "high": 0.57659577,
-      "low": 0.54676896,
-      "close": 0.54705502,
+      "open": 0.55,
+      "high": 0.5766,
+      "low": 0.5468,
+      "close": 0.5471,
       "volume": null,
       "ticks": 505,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/03"
     },
     {
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
-      "open": 0.54882532,
-      "high": 0.55054528,
-      "low": 0.54882532,
-      "close": 0.54923085,
+      "open": 0.5505,
+      "high": 0.5807,
+      "low": 0.5477,
+      "close": 0.5557,
       "volume": null,
-      "ticks": 10,
+      "ticks": 485,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 0.55492241,
+      "high": 0.56264589,
+      "low": 0.55405839,
+      "close": 0.55987254,
+      "volume": null,
+      "ticks": 128,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/04"
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -30157,9 +30168,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 2319,
+    "count": 2320,
     "next_cursor": null,
-    "published_at": "2026-12-24T21:21:06.768Z",
+    "published_at": "2026-12-26T02:30:01.700Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOT_USD.json",
     "currency": "USD"
