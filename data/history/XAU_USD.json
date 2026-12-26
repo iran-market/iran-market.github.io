@@ -54613,8 +54613,8 @@
       "low": 3631.41,
       "close": 3638.64,
       "volume": null,
-      "ticks": 3,
-      "origin": "derived",
+      "ticks": 5,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/04"
     }
@@ -54626,7 +54626,7 @@
     "unit": "toman",
     "count": 4198,
     "next_cursor": null,
-    "published_at": "2026-12-25T17:00:01.757Z",
+    "published_at": "2026-12-26T13:00:01.666Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XAU_USD.json",
     "currency": "USD"

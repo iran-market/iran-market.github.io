@@ -46782,6 +46782,21 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/03"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 108302000,
+      "high": 108375000,
+      "low": 106998000,
+      "close": 107178000,
+      "volume": null,
+      "ticks": 669,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -46789,9 +46804,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3593,
+    "count": 3594,
     "next_cursor": null,
-    "published_at": "2026-12-25T17:00:01.757Z",
+    "published_at": "2026-12-26T13:00:01.666Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MESGHAL_IRR.json",
     "currency": "IRT"
