@@ -1,12 +1,12 @@
 {
   "meta": {
-    "published_at": "2026-12-26T01:30:01.779Z",
+    "published_at": "2026-12-26T02:00:01.506Z",
     "update_frequency_minutes": 30,
     "source": "TGJU",
     "symbol_scope": "Iran Market canonical identifiers",
-    "total": 1457,
-    "with_latest_price": 1062,
-    "with_published_history": 128,
+    "total": 1458,
+    "with_latest_price": 1063,
+    "with_published_history": 129,
     "categories": {
       "coin": 77,
       "commodity": 165,
@@ -14,7 +14,7 @@
       "currency": 327,
       "energy": 136,
       "gold": 57,
-      "index": 149,
+      "index": 150,
       "other": 450,
       "precious_metal": 6
     },
@@ -14034,6 +14034,20 @@
       "has_latest": true,
       "latest_file": "latest.json",
       "history_file": null
+    },
+    {
+      "symbol": "TEDPIX",
+      "name_fa": "شاخص کل بورس تهران",
+      "name_en": "Tehran Stock Exchange index (TEDPIX)",
+      "category": "index",
+      "market": "other",
+      "currency": "POINTS",
+      "unit": "unit",
+      "unit_size": 1,
+      "status": "active",
+      "has_latest": true,
+      "latest_file": "latest.json",
+      "history_file": "history/TEDPIX.json"
     },
     {
       "symbol": "1768553",
