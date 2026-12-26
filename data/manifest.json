@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T04:30:01.523Z",
+  "generated_at": "2026-12-26T05:00:01.735Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, Bonbast, Online gold platforms, LiveData.ir, Tala.ir, CoinLore",
+  "source": "TGJU, Alanchand, Binance, Nobitex, Online gold platforms, LiveData.ir, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -842,7 +842,7 @@
       "path": "history/COMMODITY_SOYBEAN_OIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_OIL.json",
       "description": "Daily OHLC history for COMMODITY_SOYBEAN_OIL",
-      "records": 4105,
+      "records": 4106,
       "unit": "USD"
     },
     {
@@ -891,7 +891,7 @@
       "path": "history/BASE_GLOBAL_TIN.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_TIN.json",
       "description": "Daily OHLC history for BASE_GLOBAL_TIN",
-      "records": 4012,
+      "records": 4013,
       "unit": "USD"
     },
     {

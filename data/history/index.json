@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-26T04:30:01.523Z",
+    "published_at": "2026-12-26T05:00:01.735Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -408,7 +408,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-25T05:30:01.630Z"
+      "history_published_at": "2026-12-26T05:00:01.735Z"
     },
     {
       "symbol": "SILVER_999_IRR",
@@ -447,7 +447,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-25T06:00:01.693Z"
+      "history_published_at": "2026-12-26T05:00:01.735Z"
     },
     {
       "symbol": "COIN_EMAMI_IRR",
@@ -1483,11 +1483,11 @@
       "category": "energy",
       "file": "history/COMMODITY_SOYBEAN_OIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_OIL.json",
-      "records": 4105,
+      "records": 4106,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-24T23:30:01.725Z"
+      "to": "2026-12-24T20:30:00.000Z",
+      "history_published_at": "2026-12-26T05:00:01.735Z"
     },
     {
       "symbol": "ALUMINIUM",
@@ -1574,11 +1574,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_TIN.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_TIN.json",
-      "records": 4012,
+      "records": 4013,
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
-      "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-25T00:00:01.798Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-26T05:00:01.735Z"
     },
     {
       "symbol": "BASE_US_STEEL_COIL",
