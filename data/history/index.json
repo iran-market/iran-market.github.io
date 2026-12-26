@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-26T16:00:01.978Z",
+    "published_at": "2026-12-26T16:30:01.780Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1201,7 +1201,7 @@
       "currency": "USD",
       "from": "2015-03-07T20:30:00.000Z",
       "to": "2026-12-20T20:30:00.000Z",
-      "history_published_at": "2026-12-25T20:30:01.665Z"
+      "history_published_at": "2026-12-26T16:30:01.780Z"
     },
     {
       "symbol": "ENERGY_GASOLINE_RBOB",
@@ -1509,11 +1509,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_COPPER2.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_COPPER2.json",
-      "records": 4167,
+      "records": 4168,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-25T20:30:01.665Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-26T16:30:01.780Z"
     },
     {
       "symbol": "BASE_GLOBAL_IRON_ORE",
@@ -1539,7 +1539,7 @@
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
       "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-25T20:30:01.665Z"
+      "history_published_at": "2026-12-26T16:30:01.780Z"
     },
     {
       "symbol": "BASE_GLOBAL_ZINC",
@@ -1552,7 +1552,7 @@
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
       "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-25T20:30:01.665Z"
+      "history_published_at": "2026-12-26T16:30:01.780Z"
     },
     {
       "symbol": "BASE_GLOBAL_LEAD",

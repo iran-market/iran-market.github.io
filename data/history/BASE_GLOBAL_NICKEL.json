@@ -53904,8 +53904,8 @@
       "low": 14880,
       "close": 14880,
       "volume": null,
-      "ticks": 10,
-      "origin": "derived",
+      "ticks": 13,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/04"
     }
@@ -53917,7 +53917,7 @@
     "unit": "toman",
     "count": 4008,
     "next_cursor": null,
-    "published_at": "2026-12-25T20:30:01.665Z",
+    "published_at": "2026-12-26T16:30:01.780Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_NICKEL.json",
     "currency": "USD"
