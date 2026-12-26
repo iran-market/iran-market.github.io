@@ -44047,10 +44047,10 @@
     {
       "t": "2026-12-22T20:30:00.000Z",
       "t_tehran": "2026-12-23T00:00:00+03:30",
-      "open": 0.28110659,
-      "high": 0.28490915,
-      "low": 0.2810442,
-      "close": 0.28350821,
+      "open": 0.2811,
+      "high": 0.2849,
+      "low": 0.281,
+      "close": 0.2835,
       "volume": null,
       "ticks": 597,
       "origin": "source",
@@ -44060,32 +44060,41 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 0.28639187,
-      "high": 0.2871823,
-      "low": 0.28371188,
-      "close": 0.28639187,
+      "open": 0.2837,
+      "high": 0.2872,
+      "low": 0.2837,
+      "close": 0.2864,
       "volume": null,
       "ticks": 498,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/03"
     },
     {
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
-      "open": 0.28654627,
-      "high": 0.28661414,
-      "low": 0.28622882,
-      "close": 0.28622882,
+      "open": 0.2864,
+      "high": 0.2868,
+      "low": 0.2857,
+      "close": 0.2868,
       "volume": null,
-      "ticks": 10,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 486,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 0.28676441,
+      "high": 0.28683591,
+      "low": 0.28617956,
+      "close": 0.28642868,
+      "volume": null,
+      "ticks": 108,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -44093,9 +44102,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3391,
+    "count": 3392,
     "next_cursor": null,
-    "published_at": "2026-12-24T21:21:06.768Z",
+    "published_at": "2026-12-26T01:30:01.779Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRX_USD.json",
     "currency": "USD"
