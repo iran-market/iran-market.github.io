@@ -53477,16 +53477,14 @@
     {
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
-      "open": 446.02,
+      "open": 446.04,
       "high": 447.44,
       "low": 445.75,
       "close": 446.02,
       "volume": null,
       "ticks": 63,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/04"
     },
     {
@@ -53497,7 +53495,7 @@
       "low": 446.01,
       "close": 446.01,
       "volume": null,
-      "ticks": 8,
+      "ticks": 12,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/05"
@@ -53510,7 +53508,7 @@
     "unit": "toman",
     "count": 4108,
     "next_cursor": null,
-    "published_at": "2026-12-25T22:30:01.569Z",
+    "published_at": "2026-12-26T18:30:01.844Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_CORN.json",
     "currency": "USD"

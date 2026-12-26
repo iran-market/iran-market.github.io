@@ -52862,11 +52862,9 @@
       "low": 17.48,
       "close": 17.48,
       "volume": null,
-      "ticks": 16,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 17,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/04"
     }
   ],
@@ -52877,7 +52875,7 @@
     "unit": "toman",
     "count": 4065,
     "next_cursor": null,
-    "published_at": "2026-12-25T22:30:01.569Z",
+    "published_at": "2026-12-26T18:30:01.844Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_SUGAR_NO11.json",
     "currency": "USD"
