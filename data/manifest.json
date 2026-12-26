@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T15:30:01.708Z",
+  "generated_at": "2026-12-26T16:00:01.978Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Binance, Nobitex, LiveData.ir, Alanchand, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -429,7 +429,7 @@
       "path": "history/GOLD_17_COIN.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17_COIN.json",
       "description": "Daily OHLC history for GOLD_17_COIN",
-      "records": 2270,
+      "records": 2271,
       "unit": "IRT"
     },
     {
@@ -611,7 +611,7 @@
       "path": "history/DOGE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_IRR.json",
       "description": "Daily OHLC history for DOGE_IRR",
-      "records": 2217,
+      "records": 2218,
       "unit": "IRT"
     },
     {
@@ -674,7 +674,7 @@
       "path": "history/OIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OIL.json",
       "description": "Daily OHLC history for OIL",
-      "records": 4572,
+      "records": 4573,
       "unit": "USD"
     },
     {
