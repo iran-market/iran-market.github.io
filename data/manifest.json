@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T03:00:01.673Z",
+  "generated_at": "2026-12-26T03:30:01.646Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Alanchand, Binance, Nobitex, Online gold platforms, LiveData.ir, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -618,28 +618,28 @@
       "path": "history/ADA_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ADA_IRR.json",
       "description": "Daily OHLC history for ADA_IRR",
-      "records": 2233,
+      "records": 2234,
       "unit": "IRT"
     },
     {
       "path": "history/TRX_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRX_IRR.json",
       "description": "Daily OHLC history for TRX_IRR",
-      "records": 2234,
+      "records": 2235,
       "unit": "IRT"
     },
     {
       "path": "history/SOL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_IRR.json",
       "description": "Daily OHLC history for SOL_IRR",
-      "records": 1919,
+      "records": 1920,
       "unit": "IRT"
     },
     {
       "path": "history/DOT_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOT_IRR.json",
       "description": "Daily OHLC history for DOT_IRR",
-      "records": 1920,
+      "records": 1921,
       "unit": "IRT"
     },
     {

@@ -24934,32 +24934,43 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 17368100,
+      "open": 17228100,
       "high": 18015400,
       "low": 17045100,
       "close": 17368100,
       "volume": null,
       "ticks": 792,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/03"
     },
     {
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
-      "open": 17449300,
-      "high": 17530600,
-      "low": 17449300,
-      "close": 17530600,
+      "open": 17507400,
+      "high": 18117000,
+      "low": 17478400,
+      "close": 17692000,
       "volume": null,
-      "ticks": 21,
+      "ticks": 576,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 17692000,
+      "high": 17941600,
+      "low": 17552600,
+      "close": 17561300,
+      "volume": null,
+      "ticks": 220,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/04"
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -24967,9 +24978,9 @@
     "interval": "1d",
     "source": "TGJU, Nobitex",
     "unit": "toman",
-    "count": 1919,
+    "count": 1920,
     "next_cursor": null,
-    "published_at": "2026-12-24T22:06:25.025Z",
+    "published_at": "2026-12-26T03:30:01.646Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_IRR.json",
     "currency": "IRT"
