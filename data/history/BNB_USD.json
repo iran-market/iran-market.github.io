@@ -44738,13 +44738,28 @@
       "t_tehran": "2026-12-26T00:00:00+03:30",
       "open": 464.24,
       "high": 469.48,
-      "low": 464.06,
-      "close": 467.33,
+      "low": 459.39,
+      "close": 466.68,
       "volume": null,
-      "ticks": 104,
+      "ticks": 577,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/05"
+    },
+    {
+      "t": "2026-12-26T20:30:00.000Z",
+      "t_tehran": "2026-12-27T00:00:00+03:30",
+      "open": 466.73,
+      "high": 467.39,
+      "low": 465.89,
+      "close": 465.89,
+      "volume": null,
+      "ticks": 22,
       "origin": "derived",
       "quality": [],
-      "date_jalali": "1405/10/05"
+      "date_jalali": "1405/10/06"
     }
   ],
   "meta": {
@@ -44752,9 +44767,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3442,
+    "count": 3443,
     "next_cursor": null,
-    "published_at": "2026-12-26T01:30:01.779Z",
+    "published_at": "2026-12-26T21:30:01.639Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_USD.json",
     "currency": "USD"
