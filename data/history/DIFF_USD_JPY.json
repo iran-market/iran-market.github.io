@@ -59452,29 +59452,29 @@
     {
       "t": "2026-12-23T20:30:00.000Z",
       "t_tehran": "2026-12-24T00:00:00+03:30",
-      "open": 161.82,
+      "open": 161.8,
       "high": 161.99,
       "low": 161.57,
       "close": 161.92,
       "volume": null,
-      "ticks": 267,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 268,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/03"
     },
     {
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
       "open": 161.93,
-      "high": 161.93,
-      "low": 161.93,
+      "high": 161.98,
+      "low": 161.87,
       "close": 161.93,
       "volume": null,
-      "ticks": 1,
+      "ticks": 15,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/10/04"
     }
   ],
@@ -59485,7 +59485,7 @@
     "unit": "toman",
     "count": 4575,
     "next_cursor": null,
-    "published_at": "2026-12-24T21:00:01.610Z",
+    "published_at": "2026-12-26T00:30:01.652Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_JPY.json",
     "currency": "POINTS"

@@ -30377,7 +30377,7 @@
       "close": 0.00000318,
       "volume": null,
       "ticks": 1410,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/03"
     },
@@ -30385,14 +30385,27 @@
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
       "open": 0.00000318,
-      "high": 0.00000319,
+      "high": 0.0000033,
       "low": 0.00000318,
       "close": 0.00000319,
       "volume": null,
-      "ticks": 29,
+      "ticks": 1413,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-25T20:30:00.000Z",
+      "t_tehran": "2026-12-26T00:00:00+03:30",
+      "open": 0.00000319,
+      "high": 0.00000324,
+      "low": 0.00000318,
+      "close": 0.0000032,
+      "volume": null,
+      "ticks": 238,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/05"
     }
   ],
   "meta": {
@@ -30400,9 +30413,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 2338,
+    "count": 2339,
     "next_cursor": null,
-    "published_at": "2026-12-24T21:00:01.610Z",
+    "published_at": "2026-12-26T00:30:01.652Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SHIB_USD.json",
     "currency": "USD"
