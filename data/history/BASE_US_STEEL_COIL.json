@@ -46241,16 +46241,14 @@
     {
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
-      "open": 1493,
+      "open": 1493.16,
       "high": 1495,
       "low": 1493,
       "close": 1493,
       "volume": null,
       "ticks": 28,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/04"
     }
   ],
@@ -46261,7 +46259,7 @@
     "unit": "toman",
     "count": 3551,
     "next_cursor": null,
-    "published_at": "2026-12-25T21:00:01.588Z",
+    "published_at": "2026-12-26T17:00:01.640Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json",
     "currency": "USD"
