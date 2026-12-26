@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-26T17:00:01.640Z",
+    "published_at": "2026-12-26T17:30:01.754Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -729,11 +729,11 @@
       "category": "gold",
       "file": "history/GOLD_MELTED_TRANSFER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MELTED_TRANSFER.json",
-      "records": 1747,
+      "records": 1748,
       "currency": "IRT",
       "from": "2017-04-07T19:30:00.000Z",
-      "to": "2026-12-23T20:30:00.000Z",
-      "history_published_at": "2026-12-25T21:30:01.563Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-26T17:30:01.754Z"
     },
     {
       "symbol": "USDT_IRR",
@@ -1149,7 +1149,7 @@
       "currency": "IRT",
       "from": "2020-11-12T20:30:00.000Z",
       "to": "2026-12-25T20:30:00.000Z",
-      "history_published_at": "2026-12-25T21:30:01.563Z"
+      "history_published_at": "2026-12-26T17:30:01.754Z"
     },
     {
       "symbol": "BRENT_USD",
@@ -1669,7 +1669,7 @@
       "currency": "POINTS",
       "from": "2011-01-01T20:30:00.000Z",
       "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-25T21:30:01.563Z"
+      "history_published_at": "2026-12-26T17:30:01.754Z"
     },
     {
       "symbol": "DIFF_USD_CAD",
@@ -1682,7 +1682,7 @@
       "currency": "POINTS",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-25T21:30:01.563Z"
+      "history_published_at": "2026-12-26T17:30:01.754Z"
     }
   ]
 }
