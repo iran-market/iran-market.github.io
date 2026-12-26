@@ -53459,11 +53459,9 @@
       "low": 19.47,
       "close": 19.48,
       "volume": null,
-      "ticks": 20,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 21,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/04"
     }
   ],
@@ -53474,7 +53472,7 @@
     "unit": "toman",
     "count": 4062,
     "next_cursor": null,
-    "published_at": "2026-12-25T23:00:01.817Z",
+    "published_at": "2026-12-26T19:00:01.907Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ROUGH_RICE.json",
     "currency": "USD"
