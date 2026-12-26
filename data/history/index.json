@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-26T21:30:01.639Z",
+    "published_at": "2026-12-26T22:00:01.734Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -859,11 +859,11 @@
       "category": "crypto",
       "file": "history/LTC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LTC_USD.json",
-      "records": 4991,
+      "records": 4992,
       "currency": "USD",
       "from": "2013-04-27T19:30:00.000Z",
-      "to": "2026-12-25T20:30:00.000Z",
-      "history_published_at": "2026-12-26T02:00:01.506Z"
+      "to": "2026-12-26T20:30:00.000Z",
+      "history_published_at": "2026-12-26T22:00:01.734Z"
     },
     {
       "symbol": "DASH_USD",
@@ -872,11 +872,11 @@
       "category": "crypto",
       "file": "history/DASH_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DASH_USD.json",
-      "records": 4699,
+      "records": 4700,
       "currency": "USD",
       "from": "2014-02-13T20:30:00.000Z",
-      "to": "2026-12-25T20:30:00.000Z",
-      "history_published_at": "2026-12-26T02:00:01.506Z"
+      "to": "2026-12-26T20:30:00.000Z",
+      "history_published_at": "2026-12-26T22:00:01.734Z"
     },
     {
       "symbol": "XMR_USD",
@@ -898,11 +898,11 @@
       "category": "crypto",
       "file": "history/XLM_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XLM_USD.json",
-      "records": 4527,
+      "records": 4528,
       "currency": "USD",
       "from": "2014-08-04T19:30:00.000Z",
-      "to": "2026-12-25T20:30:00.000Z",
-      "history_published_at": "2026-12-26T02:00:01.506Z"
+      "to": "2026-12-26T20:30:00.000Z",
+      "history_published_at": "2026-12-26T22:00:01.734Z"
     },
     {
       "symbol": "USDT_USD",
@@ -1600,11 +1600,11 @@
       "category": "index",
       "file": "history/TEDPIX.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TEDPIX.json",
-      "records": 4282,
+      "records": 4283,
       "currency": "POINTS",
       "from": "2008-12-05T20:30:00.000Z",
-      "to": "2026-12-20T20:30:00.000Z",
-      "history_published_at": "2026-12-26T02:00:01.506Z"
+      "to": "2026-12-25T20:30:00.000Z",
+      "history_published_at": "2026-12-26T22:00:01.734Z"
     },
     {
       "symbol": "DIFF_EUR_USD",
