@@ -31917,10 +31917,10 @@
       "t_tehran": "2026-12-27T00:00:00+03:30",
       "open": 249010000,
       "high": 250490000,
-      "low": 248970000,
-      "close": 249710000,
+      "low": 248480000,
+      "close": 249030000,
       "volume": null,
-      "ticks": 315,
+      "ticks": 1087,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -31935,7 +31935,7 @@
     "unit": "toman",
     "count": 2451,
     "next_cursor": null,
-    "published_at": "2026-12-27T10:00:01.951Z",
+    "published_at": "2026-12-27T23:09:49.687Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_RETAIL_IRR.json",
     "currency": "IRT"

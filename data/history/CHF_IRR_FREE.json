@@ -42800,17 +42800,28 @@
     {
       "t": "2026-12-25T20:30:00.000Z",
       "t_tehran": "2026-12-26T00:00:00+03:30",
-      "open": 333240,
+      "open": 335910,
       "high": 335920,
       "low": 332970,
       "close": 333240,
       "volume": null,
       "ticks": 1098,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/05"
+    },
+    {
+      "t": "2026-12-26T20:30:00.000Z",
+      "t_tehran": "2026-12-27T00:00:00+03:30",
+      "open": 333330,
+      "high": 333950,
+      "low": 330890,
+      "close": 331480,
+      "volume": null,
+      "ticks": 1104,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/06"
     }
   ],
   "meta": {
@@ -42818,9 +42829,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3288,
+    "count": 3289,
     "next_cursor": null,
-    "published_at": "2026-12-27T06:00:01.654Z",
+    "published_at": "2026-12-27T23:09:49.687Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CHF_IRR_FREE.json",
     "currency": "IRT"

@@ -44528,12 +44528,23 @@
       "low": 2602.8999,
       "close": 2602.9,
       "volume": null,
-      "ticks": 197,
+      "ticks": 253,
       "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "quality": [],
       "date_jalali": "1405/10/06"
+    },
+    {
+      "t": "2026-12-27T20:30:00.000Z",
+      "t_tehran": "2026-12-28T00:00:00+03:30",
+      "open": 2602.9,
+      "high": 2602.9,
+      "low": 2602.8999,
+      "close": 2602.9,
+      "volume": null,
+      "ticks": 5,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/07"
     }
   ],
   "meta": {
@@ -44541,9 +44552,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3171,
+    "count": 3172,
     "next_cursor": null,
-    "published_at": "2026-12-27T16:00:01.666Z",
+    "published_at": "2026-12-27T23:09:49.687Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ALUMINIUM.json",
     "currency": "USD"

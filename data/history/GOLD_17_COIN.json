@@ -29580,16 +29580,14 @@
     {
       "t": "2026-12-26T20:30:00.000Z",
       "t_tehran": "2026-12-27T00:00:00+03:30",
-      "open": 109528331,
+      "open": 109850727,
       "high": 110184163,
-      "low": 109512874,
-      "close": 109930221,
+      "low": 109294263,
+      "close": 109539372,
       "volume": null,
-      "ticks": 565,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 1101,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/06"
     }
   ],
@@ -29600,7 +29598,7 @@
     "unit": "toman",
     "count": 2272,
     "next_cursor": null,
-    "published_at": "2026-12-27T12:00:01.722Z",
+    "published_at": "2026-12-27T23:09:49.687Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_17_COIN.json",
     "currency": "IRT"
