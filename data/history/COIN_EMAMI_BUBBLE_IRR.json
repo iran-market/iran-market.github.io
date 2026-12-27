@@ -27322,18 +27322,31 @@
     {
       "t": "2026-12-25T20:30:00.000Z",
       "t_tehran": "2026-12-26T00:00:00+03:30",
-      "open": 4383000,
-      "high": 4723000,
-      "low": 2807000,
-      "close": 3042000,
+      "open": 3613000,
+      "high": 4749000,
+      "low": 2421000,
+      "close": 2708000,
       "volume": null,
-      "ticks": 857,
+      "ticks": 1100,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/05"
+    },
+    {
+      "t": "2026-12-26T20:30:00.000Z",
+      "t_tehran": "2026-12-27T00:00:00+03:30",
+      "open": 1891000,
+      "high": 3542000,
+      "low": 1884000,
+      "close": 3304000,
+      "volume": null,
+      "ticks": 378,
       "origin": "derived",
       "quality": [
         "spike",
         "out_of_order"
       ],
-      "date_jalali": "1405/10/05"
+      "date_jalali": "1405/10/06"
     }
   ],
   "meta": {
@@ -27341,9 +27354,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2070,
+    "count": 2071,
     "next_cursor": null,
-    "published_at": "2026-12-26T14:30:01.549Z",
+    "published_at": "2026-12-27T10:30:01.561Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_BUBBLE_IRR.json",
     "currency": "IRT"
