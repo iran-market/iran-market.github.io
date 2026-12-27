@@ -28518,13 +28518,26 @@
       "t_tehran": "2026-12-26T00:00:00+03:30",
       "open": 1709700,
       "high": 1724200,
-      "low": 1683600,
-      "close": 1683600,
+      "low": 1651600,
+      "close": 1666100,
       "volume": null,
-      "ticks": 50,
-      "origin": "derived",
+      "ticks": 311,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/05"
+    },
+    {
+      "t": "2026-12-26T20:30:00.000Z",
+      "t_tehran": "2026-12-27T00:00:00+03:30",
+      "open": 1666100,
+      "high": 1672000,
+      "low": 1657400,
+      "close": 1672000,
+      "volume": null,
+      "ticks": 43,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/06"
     }
   ],
   "meta": {
@@ -28532,9 +28545,9 @@
     "interval": "1d",
     "source": "TGJU, Nobitex",
     "unit": "toman",
-    "count": 2192,
+    "count": 2193,
     "next_cursor": null,
-    "published_at": "2026-12-26T04:00:01.656Z",
+    "published_at": "2026-12-27T00:00:01.855Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_IRR.json",
     "currency": "IRT"
