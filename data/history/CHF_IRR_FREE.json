@@ -42800,12 +42800,12 @@
     {
       "t": "2026-12-25T20:30:00.000Z",
       "t_tehran": "2026-12-26T00:00:00+03:30",
-      "open": 335910,
+      "open": 333240,
       "high": 335920,
-      "low": 334480,
-      "close": 334730,
+      "low": 332970,
+      "close": 333240,
       "volume": null,
-      "ticks": 295,
+      "ticks": 1098,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -42820,7 +42820,7 @@
     "unit": "toman",
     "count": 3288,
     "next_cursor": null,
-    "published_at": "2026-12-26T10:00:01.738Z",
+    "published_at": "2026-12-27T06:00:01.654Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CHF_IRR_FREE.json",
     "currency": "IRT"
