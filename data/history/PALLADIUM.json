@@ -58645,16 +58645,14 @@
     {
       "t": "2026-12-24T20:30:00.000Z",
       "t_tehran": "2026-12-25T00:00:00+03:30",
-      "open": 929.5,
+      "open": 928,
       "high": 929.5,
       "low": 927,
       "close": 929.5,
       "volume": null,
       "ticks": 17,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/04"
     }
   ],
@@ -58665,7 +58663,7 @@
     "unit": "toman",
     "count": 4437,
     "next_cursor": null,
-    "published_at": "2026-12-26T05:00:01.735Z",
+    "published_at": "2026-12-27T01:00:01.596Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PALLADIUM.json",
     "currency": "USD"
