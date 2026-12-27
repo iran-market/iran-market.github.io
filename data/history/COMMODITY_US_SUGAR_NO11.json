@@ -52866,6 +52866,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-26T20:30:00.000Z",
+      "t_tehran": "2026-12-27T00:00:00+03:30",
+      "open": 17.4795,
+      "high": 17.48,
+      "low": 17.4795,
+      "close": 17.48,
+      "volume": null,
+      "ticks": 8,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/06"
     }
   ],
   "meta": {
@@ -52873,9 +52886,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4065,
+    "count": 4066,
     "next_cursor": null,
-    "published_at": "2026-12-26T18:30:01.844Z",
+    "published_at": "2026-12-27T14:30:01.831Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_SUGAR_NO11.json",
     "currency": "USD"
