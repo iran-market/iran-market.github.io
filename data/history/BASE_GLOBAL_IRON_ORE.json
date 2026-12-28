@@ -1355,6 +1355,21 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-27T20:30:00.000Z",
+      "t_tehran": "2026-12-28T00:00:00+03:30",
+      "open": 628.5,
+      "high": 628.5,
+      "low": 621,
+      "close": 622,
+      "volume": null,
+      "ticks": 8,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/07"
     }
   ],
   "meta": {
@@ -1362,9 +1377,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 104,
+    "count": 105,
     "next_cursor": null,
-    "published_at": "2026-12-27T16:00:01.666Z",
+    "published_at": "2026-12-28T12:00:01.648Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_IRON_ORE.json",
     "currency": "CNY"

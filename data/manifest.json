@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T11:30:01.586Z",
+  "generated_at": "2026-12-28T12:00:01.648Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Binance, Nobitex, LiveData.ir, CoinLore, Alanchand",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -520,7 +520,7 @@
       "path": "history/XMR_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XMR_USD.json",
       "description": "Daily OHLC history for XMR_USD",
-      "records": 4602,
+      "records": 4603,
       "unit": "USD"
     },
     {
@@ -863,7 +863,7 @@
       "path": "history/BASE_GLOBAL_IRON_ORE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_IRON_ORE.json",
       "description": "Daily OHLC history for BASE_GLOBAL_IRON_ORE",
-      "records": 104,
+      "records": 105,
       "unit": "CNY"
     },
     {
