@@ -44099,15 +44099,30 @@
     {
       "t": "2026-12-26T20:30:00.000Z",
       "t_tehran": "2026-12-27T00:00:00+03:30",
-      "open": 0.28622373,
-      "high": 0.28769754,
-      "low": 0.28592359,
-      "close": 0.2867144,
+      "open": 0.2862,
+      "high": 0.2877,
+      "low": 0.2859,
+      "close": 0.2867,
       "volume": null,
-      "ticks": 490,
-      "origin": "derived",
+      "ticks": 573,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/06"
+    },
+    {
+      "t": "2026-12-27T20:30:00.000Z",
+      "t_tehran": "2026-12-28T00:00:00+03:30",
+      "open": 0.28673145,
+      "high": 0.28678564,
+      "low": 0.28345723,
+      "close": 0.28345723,
+      "volume": null,
+      "ticks": 383,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/07"
     }
   ],
   "meta": {
@@ -44115,9 +44130,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3393,
+    "count": 3394,
     "next_cursor": null,
-    "published_at": "2026-12-27T17:30:01.626Z",
+    "published_at": "2026-12-28T13:30:01.853Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRX_USD.json",
     "currency": "USD"
