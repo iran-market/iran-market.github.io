@@ -53787,10 +53787,23 @@
       "low": 3656.05,
       "close": 3656.05,
       "volume": null,
-      "ticks": 6,
-      "origin": "derived",
+      "ticks": 22,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/06"
+    },
+    {
+      "t": "2026-12-27T20:30:00.000Z",
+      "t_tehran": "2026-12-28T00:00:00+03:30",
+      "open": 3656.0501,
+      "high": 3656.0501,
+      "low": 3656.05,
+      "close": 3656.05,
+      "volume": null,
+      "ticks": 4,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/07"
     }
   ],
   "meta": {
@@ -53798,9 +53811,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4000,
+    "count": 4001,
     "next_cursor": null,
-    "published_at": "2026-12-27T12:30:01.692Z",
+    "published_at": "2026-12-28T08:30:02.089Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_ZINC.json",
     "currency": "USD"
