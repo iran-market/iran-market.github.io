@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T21:30:01.621Z",
+  "generated_at": "2026-12-28T22:00:02.951Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Bonbast, Online gold platforms, Tala.ir",
+  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Bonbast, Online gold platforms, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -226,28 +226,28 @@
       "path": "history/GOLD_18K_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_18K_IRR.json",
       "description": "Daily OHLC history for GOLD_18K_IRR",
-      "records": 3593,
+      "records": 3594,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_24K_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_24K_IRR.json",
       "description": "Daily OHLC history for GOLD_24K_IRR",
-      "records": 3452,
+      "records": 3453,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_USED_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_USED_IRR.json",
       "description": "Daily OHLC history for GOLD_USED_IRR",
-      "records": 2273,
+      "records": 2274,
       "unit": "IRT"
     },
     {
       "path": "history/GOLD_MESGHAL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GOLD_MESGHAL_IRR.json",
       "description": "Daily OHLC history for GOLD_MESGHAL_IRR",
-      "records": 3595,
+      "records": 3596,
       "unit": "IRT"
     },
     {
