@@ -54691,13 +54691,13 @@
     {
       "t": "2026-12-26T20:30:00.000Z",
       "t_tehran": "2026-12-27T00:00:00+03:30",
-      "open": 42.45,
-      "high": 42.45,
+      "open": 42.4506,
+      "high": 42.4506,
       "low": 42.45,
       "close": 42.45,
       "volume": null,
       "ticks": 25,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/06"
     },
@@ -54706,15 +54706,30 @@
       "t_tehran": "2026-12-28T00:00:00+03:30",
       "open": 42.45,
       "high": 43.16,
-      "low": 42.45,
-      "close": 42.77,
+      "low": 41.56,
+      "close": 41.86,
       "volume": null,
-      "ticks": 14,
+      "ticks": 462,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/07"
+    },
+    {
+      "t": "2026-12-28T20:30:00.000Z",
+      "t_tehran": "2026-12-29T00:00:00+03:30",
+      "open": 41.83,
+      "high": 41.93,
+      "low": 41.77,
+      "close": 41.91,
+      "volume": null,
+      "ticks": 62,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/08"
     }
   ],
   "meta": {
@@ -54722,9 +54737,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4206,
+    "count": 4207,
     "next_cursor": null,
-    "published_at": "2026-12-27T23:09:49.687Z",
+    "published_at": "2026-12-28T22:30:01.650Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER.json",
     "currency": "USD"
