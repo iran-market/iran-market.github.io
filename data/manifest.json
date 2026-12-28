@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T09:30:01.698Z",
+  "generated_at": "2026-12-28T10:00:01.689Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Binance, Nobitex, LiveData.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -681,7 +681,7 @@
       "path": "history/ENERGY_NATURAL_GAS.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_NATURAL_GAS.json",
       "description": "Daily OHLC history for ENERGY_NATURAL_GAS",
-      "records": 4206,
+      "records": 4207,
       "unit": "USD"
     },
     {
@@ -695,7 +695,7 @@
       "path": "history/ENERGY_GASOLINE_RBOB.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_GASOLINE_RBOB.json",
       "description": "Daily OHLC history for ENERGY_GASOLINE_RBOB",
-      "records": 4155,
+      "records": 4156,
       "unit": "USD"
     },
     {
@@ -709,7 +709,7 @@
       "path": "history/COMMODITY_US_COFFEE_C.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COFFEE_C.json",
       "description": "Daily OHLC history for COMMODITY_US_COFFEE_C",
-      "records": 4067,
+      "records": 4068,
       "unit": "USD"
     },
     {
