@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-29T18:30:01.717Z",
+    "published_at": "2026-12-29T19:00:01.683Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -408,7 +408,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-28T22:30:01.650Z"
+      "history_published_at": "2026-12-29T19:00:01.683Z"
     },
     {
       "symbol": "SILVER_999_IRR",
@@ -421,7 +421,7 @@
       "currency": "IRT",
       "from": "2020-10-31T20:30:00.000Z",
       "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-28T22:30:01.650Z"
+      "history_published_at": "2026-12-29T19:00:01.683Z"
     },
     {
       "symbol": "PLATINUM",
@@ -456,11 +456,11 @@
       "category": "coin",
       "file": "history/COIN_EMAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_IRR.json",
-      "records": 4203,
+      "records": 4204,
       "currency": "IRT",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-27T20:30:00.000Z",
-      "history_published_at": "2026-12-28T22:30:01.650Z"
+      "to": "2026-12-28T20:30:00.000Z",
+      "history_published_at": "2026-12-29T19:00:01.683Z"
     },
     {
       "symbol": "COIN_BAHAR_IRR",
@@ -469,11 +469,11 @@
       "category": "coin",
       "file": "history/COIN_BAHAR_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_IRR.json",
-      "records": 3575,
+      "records": 3576,
       "currency": "IRT",
       "from": "2013-07-22T19:30:00.000Z",
-      "to": "2026-12-27T20:30:00.000Z",
-      "history_published_at": "2026-12-28T22:30:01.650Z"
+      "to": "2026-12-28T20:30:00.000Z",
+      "history_published_at": "2026-12-29T19:00:01.683Z"
     },
     {
       "symbol": "COIN_HALF_IRR",
