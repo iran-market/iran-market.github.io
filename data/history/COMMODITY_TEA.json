@@ -267,6 +267,19 @@
         "gap_before"
       ],
       "date_jalali": "1405/09/24"
+    },
+    {
+      "t": "2026-12-27T20:30:00.000Z",
+      "t_tehran": "2026-12-28T00:00:00+03:30",
+      "open": 195.01,
+      "high": 195.01,
+      "low": 195.01,
+      "close": 195.01,
+      "volume": null,
+      "ticks": 2,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/07"
     }
   ],
   "meta": {
@@ -274,9 +287,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 18,
+    "count": 19,
     "next_cursor": null,
-    "published_at": "2026-12-28T12:00:01.648Z",
+    "published_at": "2026-12-29T08:00:01.863Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_TEA.json",
     "currency": "INR"

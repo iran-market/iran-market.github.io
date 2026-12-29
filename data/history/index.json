@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-29T07:30:01.544Z",
+    "published_at": "2026-12-29T08:00:01.863Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -885,11 +885,11 @@
       "category": "crypto",
       "file": "history/XMR_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XMR_USD.json",
-      "records": 4603,
+      "records": 4604,
       "currency": "USD",
       "from": "2014-05-20T19:30:00.000Z",
-      "to": "2026-12-27T20:30:00.000Z",
-      "history_published_at": "2026-12-28T12:00:01.648Z"
+      "to": "2026-12-28T20:30:00.000Z",
+      "history_published_at": "2026-12-29T08:00:01.863Z"
     },
     {
       "symbol": "XLM_USD",
@@ -1392,11 +1392,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_TEA.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_TEA.json",
-      "records": 18,
+      "records": 19,
       "currency": "INR",
       "from": "2026-07-24T20:30:00.000Z",
-      "to": "2026-12-14T20:30:00.000Z",
-      "history_published_at": "2026-12-28T12:00:01.648Z"
+      "to": "2026-12-27T20:30:00.000Z",
+      "history_published_at": "2026-12-29T08:00:01.863Z"
     },
     {
       "symbol": "COMMODITY_SOYBEAN_MEAL",
@@ -1522,11 +1522,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_IRON_ORE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_IRON_ORE.json",
-      "records": 105,
+      "records": 106,
       "currency": "CNY",
       "from": "2026-07-24T20:30:00.000Z",
-      "to": "2026-12-27T20:30:00.000Z",
-      "history_published_at": "2026-12-28T12:00:01.648Z"
+      "to": "2026-12-28T20:30:00.000Z",
+      "history_published_at": "2026-12-29T08:00:01.863Z"
     },
     {
       "symbol": "BASE_GLOBAL_NICKEL",
