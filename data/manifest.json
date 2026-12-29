@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T19:30:01.731Z",
+  "generated_at": "2026-12-29T20:00:01.841Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Bonbast, Tala.ir, CoinLore",
+  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Tala.ir, Bonbast, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -345,7 +345,7 @@
       "path": "history/COIN_QUARTER_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_QUARTER_RETAIL_IRR",
-      "records": 2370,
+      "records": 2371,
       "unit": "IRT"
     },
     {
@@ -359,21 +359,21 @@
       "path": "history/COIN_EMAMI_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_BUBBLE_IRR.json",
       "description": "Daily OHLC history for COIN_EMAMI_BUBBLE_IRR",
-      "records": 2072,
+      "records": 2073,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_BAHAR_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_BAHAR_BUBBLE_IRR.json",
       "description": "Daily OHLC history for COIN_BAHAR_BUBBLE_IRR",
-      "records": 2043,
+      "records": 2044,
       "unit": "IRT"
     },
     {
       "path": "history/COIN_HALF_BUBBLE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_BUBBLE_IRR.json",
       "description": "Daily OHLC history for COIN_HALF_BUBBLE_IRR",
-      "records": 2041,
+      "records": 2042,
       "unit": "IRT"
     },
     {
