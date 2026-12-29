@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T02:30:01.752Z",
+  "generated_at": "2026-12-29T03:00:01.724Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Bonbast, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -275,7 +275,7 @@
       "path": "history/PLATINUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PLATINUM.json",
       "description": "Daily OHLC history for PLATINUM",
-      "records": 4705,
+      "records": 4706,
       "unit": "USD"
     },
     {
@@ -303,7 +303,7 @@
       "path": "history/COIN_HALF_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_IRR.json",
       "description": "Daily OHLC history for COIN_HALF_IRR",
-      "records": 3516,
+      "records": 3517,
       "unit": "IRT"
     },
     {
@@ -317,7 +317,7 @@
       "path": "history/COIN_GRAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_IRR.json",
       "description": "Daily OHLC history for COIN_GRAMI_IRR",
-      "records": 3436,
+      "records": 3437,
       "unit": "IRT"
     },
     {
@@ -352,7 +352,7 @@
       "path": "history/COIN_GRAMI_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_RETAIL_IRR.json",
       "description": "Daily OHLC history for COIN_GRAMI_RETAIL_IRR",
-      "records": 2332,
+      "records": 2333,
       "unit": "IRT"
     },
     {
