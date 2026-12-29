@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-29T11:30:01.760Z",
+    "published_at": "2026-12-29T12:00:01.848Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1409,7 +1409,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-28T16:00:01.783Z"
+      "history_published_at": "2026-12-29T12:00:01.848Z"
     },
     {
       "symbol": "COMMODITY_LUMBER",
@@ -1418,11 +1418,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_LUMBER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LUMBER.json",
-      "records": 4098,
+      "records": 4099,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-27T20:30:00.000Z",
-      "history_published_at": "2026-12-28T16:00:01.783Z"
+      "to": "2026-12-28T20:30:00.000Z",
+      "history_published_at": "2026-12-29T12:00:01.848Z"
     },
     {
       "symbol": "COMMODITY_LIVE_CATTLE",
