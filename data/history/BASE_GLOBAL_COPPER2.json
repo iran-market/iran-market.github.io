@@ -54379,7 +54379,7 @@
       "close": 5.455,
       "volume": null,
       "ticks": 145,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/06"
     },
@@ -54389,14 +54389,29 @@
       "open": 5.46,
       "high": 5.5011,
       "low": 4.98,
-      "close": 5.5011,
+      "close": 5.4298,
       "volume": null,
-      "ticks": 22,
+      "ticks": 445,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/07"
+    },
+    {
+      "t": "2026-12-28T20:30:00.000Z",
+      "t_tehran": "2026-12-29T00:00:00+03:30",
+      "open": 5.4299,
+      "high": 5.458,
+      "low": 5.4143,
+      "close": 5.4188,
+      "volume": null,
+      "ticks": 131,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/08"
     }
   ],
   "meta": {
@@ -54404,9 +54419,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4170,
+    "count": 4171,
     "next_cursor": null,
-    "published_at": "2026-12-27T23:09:49.687Z",
+    "published_at": "2026-12-29T02:00:01.712Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_COPPER2.json",
     "currency": "USD"
