@@ -55756,10 +55756,25 @@
       "low": 11163121,
       "close": 11220056,
       "volume": null,
+      "ticks": 7,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/07"
+    },
+    {
+      "t": "2026-12-28T20:30:00.000Z",
+      "t_tehran": "2026-12-29T00:00:00+03:30",
+      "open": 11555484,
+      "high": 11557074,
+      "low": 11543624,
+      "close": 11543624,
+      "volume": null,
       "ticks": 4,
       "origin": "derived",
       "quality": [],
-      "date_jalali": "1405/10/07"
+      "date_jalali": "1405/10/08"
     }
   ],
   "meta": {
@@ -55767,9 +55782,9 @@
     "interval": "1d",
     "source": "TGJU, Farmaanaa",
     "unit": "toman",
-    "count": 4285,
+    "count": 4286,
     "next_cursor": null,
-    "published_at": "2026-12-28T14:00:01.806Z",
+    "published_at": "2026-12-29T10:00:01.687Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TEDPIX.json",
     "currency": "POINTS"
