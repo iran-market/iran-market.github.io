@@ -34420,6 +34420,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/09/30"
+    },
+    {
+      "t": "2026-12-27T20:30:00.000Z",
+      "t_tehran": "2026-12-28T00:00:00+03:30",
+      "open": 81.89,
+      "high": 81.89,
+      "low": 81.89,
+      "close": 81.89,
+      "volume": null,
+      "ticks": 2,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/07"
     }
   ],
   "meta": {
@@ -34427,9 +34440,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2642,
+    "count": 2643,
     "next_cursor": null,
-    "published_at": "2026-12-28T08:30:02.089Z",
+    "published_at": "2026-12-29T04:30:01.906Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OPEC_BASKET_USD.json",
     "currency": "USD"
