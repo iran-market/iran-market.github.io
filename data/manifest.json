@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T01:00:01.669Z",
+  "generated_at": "2026-12-29T01:30:01.695Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Bonbast, Tala.ir, CoinLore",
+  "source": "TGJU, Alanchand, Binance, LiveData.ir, Nobitex, Online gold platforms, Bonbast, Tala.ir, Bitpin, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -646,21 +646,21 @@
       "path": "history/AVAX_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AVAX_IRR.json",
       "description": "Daily OHLC history for AVAX_IRR",
-      "records": 2194,
+      "records": 2195,
       "unit": "IRT"
     },
     {
       "path": "history/LINK_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LINK_IRR.json",
       "description": "Daily OHLC history for LINK_IRR",
-      "records": 2236,
+      "records": 2237,
       "unit": "IRT"
     },
     {
       "path": "history/USDC_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDC_IRR.json",
       "description": "Daily OHLC history for USDC_IRR",
-      "records": 2129,
+      "records": 2130,
       "unit": "IRT"
     },
     {
@@ -849,7 +849,7 @@
       "path": "history/ALUMINIUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ALUMINIUM.json",
       "description": "Daily OHLC history for ALUMINIUM",
-      "records": 3172,
+      "records": 3173,
       "unit": "USD"
     },
     {
