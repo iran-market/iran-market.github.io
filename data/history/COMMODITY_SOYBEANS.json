@@ -54702,26 +54702,37 @@
       "close": 1264,
       "volume": null,
       "ticks": 513,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/08"
     },
     {
       "t": "2026-12-29T20:30:00.000Z",
       "t_tehran": "2026-12-30T00:00:00+03:30",
       "open": 1264.36,
-      "high": 1265.75,
-      "low": 1261.34,
-      "close": 1264.6,
+      "high": 1271.08,
+      "low": 1258.41,
+      "close": 1267.5,
       "volume": null,
-      "ticks": 56,
+      "ticks": 431,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/09"
+    },
+    {
+      "t": "2026-12-30T20:30:00.000Z",
+      "t_tehran": "2026-12-31T00:00:00+03:30",
+      "open": 1268.09,
+      "high": 1268.09,
+      "low": 1266.25,
+      "close": 1266.25,
+      "volume": null,
+      "ticks": 6,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/10"
     }
   ],
   "meta": {
@@ -54729,9 +54740,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4205,
+    "count": 4206,
     "next_cursor": null,
-    "published_at": "2026-12-30T03:30:01.645Z",
+    "published_at": "2026-12-30T23:30:01.625Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEANS.json",
     "currency": "USD"
