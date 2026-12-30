@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T02:30:01.617Z",
+  "generated_at": "2026-12-30T03:00:01.819Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Tala.ir, Bonbast, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -744,21 +744,21 @@
       "path": "history/COMMODITY_LONDON_WHEAT.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_WHEAT.json",
       "description": "Daily OHLC history for COMMODITY_LONDON_WHEAT",
-      "records": 3979,
+      "records": 3980,
       "unit": "GBP"
     },
     {
       "path": "history/COMMODITY_US_WHEAT.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_WHEAT.json",
       "description": "Daily OHLC history for COMMODITY_US_WHEAT",
-      "records": 4208,
+      "records": 4209,
       "unit": "USD"
     },
     {
       "path": "history/COMMODITY_ROUGH_RICE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ROUGH_RICE.json",
       "description": "Daily OHLC history for COMMODITY_ROUGH_RICE",
-      "records": 4065,
+      "records": 4066,
       "unit": "USD"
     },
     {
@@ -919,7 +919,7 @@
       "path": "history/DIFF_GBP_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_GBP_USD.json",
       "description": "Daily OHLC history for DIFF_GBP_USD",
-      "records": 4698,
+      "records": 4699,
       "unit": "POINTS"
     },
     {
