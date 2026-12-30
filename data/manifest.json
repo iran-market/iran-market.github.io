@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T20:30:01.804Z",
+  "generated_at": "2026-12-30T21:00:01.572Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Bonbast, Tala.ir, CoinLore",
+  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Bonbast, Tala.ir",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -884,7 +884,7 @@
       "path": "history/BASE_GLOBAL_LEAD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json",
       "description": "Daily OHLC history for BASE_GLOBAL_LEAD",
-      "records": 3999,
+      "records": 4000,
       "unit": "USD"
     },
     {
@@ -898,7 +898,7 @@
       "path": "history/BASE_US_STEEL_COIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_US_STEEL_COIL.json",
       "description": "Daily OHLC history for BASE_US_STEEL_COIL",
-      "records": 3554,
+      "records": 3555,
       "unit": "USD"
     },
     {
@@ -912,7 +912,7 @@
       "path": "history/DIFF_EUR_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_EUR_USD.json",
       "description": "Daily OHLC history for DIFF_EUR_USD",
-      "records": 4671,
+      "records": 4672,
       "unit": "POINTS"
     },
     {
@@ -933,7 +933,7 @@
       "path": "history/DIFF_USD_CHF.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CHF.json",
       "description": "Daily OHLC history for DIFF_USD_CHF",
-      "records": 4250,
+      "records": 4251,
       "unit": "POINTS"
     },
     {
