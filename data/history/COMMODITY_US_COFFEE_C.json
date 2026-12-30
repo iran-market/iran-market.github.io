@@ -54037,21 +54037,19 @@
       "close": 282.05,
       "volume": null,
       "ticks": 258,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/08"
     },
     {
       "t": "2026-12-29T20:30:00.000Z",
       "t_tehran": "2026-12-30T00:00:00+03:30",
       "open": 282.02,
-      "high": 282.05,
-      "low": 282,
-      "close": 282.05,
+      "high": 283.69,
+      "low": 279.46,
+      "close": 283.6,
       "volume": null,
-      "ticks": 9,
+      "ticks": 271,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/09"
@@ -54064,7 +54062,7 @@
     "unit": "toman",
     "count": 4070,
     "next_cursor": null,
-    "published_at": "2026-12-30T02:00:01.606Z",
+    "published_at": "2026-12-30T22:00:01.851Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COFFEE_C.json",
     "currency": "USD"

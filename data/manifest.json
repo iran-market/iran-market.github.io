@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T21:30:01.728Z",
+  "generated_at": "2026-12-30T22:00:01.851Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, LiveData.ir, Binance, Nobitex, Online gold platforms, Bonbast, Tala.ir",
+  "source": "TGJU, Alanchand, LiveData.ir, Binance, Nobitex, Online gold platforms, Bonbast, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -681,7 +681,7 @@
       "path": "history/ENERGY_NATURAL_GAS.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_NATURAL_GAS.json",
       "description": "Daily OHLC history for ENERGY_NATURAL_GAS",
-      "records": 4209,
+      "records": 4210,
       "unit": "USD"
     },
     {
@@ -695,14 +695,14 @@
       "path": "history/ENERGY_GASOLINE_RBOB.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_GASOLINE_RBOB.json",
       "description": "Daily OHLC history for ENERGY_GASOLINE_RBOB",
-      "records": 4158,
+      "records": 4159,
       "unit": "USD"
     },
     {
       "path": "history/COMMODITY_LONDON_COFFEE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COFFEE.json",
       "description": "Daily OHLC history for COMMODITY_LONDON_COFFEE",
-      "records": 4064,
+      "records": 4065,
       "unit": "USD"
     },
     {
