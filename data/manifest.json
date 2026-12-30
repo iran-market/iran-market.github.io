@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T01:00:01.733Z",
+  "generated_at": "2026-12-30T01:30:01.650Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Tala.ir, Bonbast, CoinLore",
+  "source": "TGJU, Alanchand, LiveData.ir, Binance, Nobitex, Online gold platforms, Tala.ir, Bonbast, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -940,14 +940,14 @@
       "path": "history/DIFF_AUD_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_AUD_USD.json",
       "description": "Daily OHLC history for DIFF_AUD_USD",
-      "records": 4706,
+      "records": 4707,
       "unit": "POINTS"
     },
     {
       "path": "history/DIFF_USD_CAD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CAD.json",
       "description": "Daily OHLC history for DIFF_USD_CAD",
-      "records": 4257,
+      "records": 4258,
       "unit": "POINTS"
     }
   ]
