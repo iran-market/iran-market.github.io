@@ -52384,6 +52384,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-28T20:30:00.000Z",
+      "t_tehran": "2026-12-29T00:00:00+03:30",
+      "open": 4741.2,
+      "high": 4746.2,
+      "low": 4581.2,
+      "close": 4616.8,
+      "volume": null,
+      "ticks": 190,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/08"
     }
   ],
   "meta": {
@@ -52391,9 +52404,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4021,
+    "count": 4022,
     "next_cursor": null,
-    "published_at": "2026-12-29T06:30:01.636Z",
+    "published_at": "2026-12-30T02:30:01.617Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COCOA.json",
     "currency": "GBP"
