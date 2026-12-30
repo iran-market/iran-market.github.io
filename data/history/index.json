@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-30T20:00:01.602Z",
+    "published_at": "2026-12-30T20:30:01.804Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1197,11 +1197,11 @@
       "category": "energy",
       "file": "history/OPEC_BASKET_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OPEC_BASKET_USD.json",
-      "records": 2644,
+      "records": 2645,
       "currency": "USD",
       "from": "2015-03-07T20:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-30T00:30:01.649Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T20:30:01.804Z"
     },
     {
       "symbol": "ENERGY_GASOLINE_RBOB",
@@ -1539,7 +1539,7 @@
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
       "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T00:30:01.649Z"
+      "history_published_at": "2026-12-30T20:30:01.804Z"
     },
     {
       "symbol": "BASE_GLOBAL_ZINC",
@@ -1548,11 +1548,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_ZINC.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_ZINC.json",
-      "records": 4002,
+      "records": 4003,
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-30T00:30:01.649Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T20:30:01.804Z"
     },
     {
       "symbol": "BASE_GLOBAL_LEAD",
