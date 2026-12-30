@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-30T04:30:01.582Z",
+    "published_at": "2026-12-30T05:00:01.664Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -746,7 +746,7 @@
       "currency": "IRT",
       "from": "2020-09-16T19:30:00.000Z",
       "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T09:00:01.761Z"
+      "history_published_at": "2026-12-30T05:00:01.664Z"
     },
     {
       "symbol": "BTC_USD",
@@ -755,11 +755,11 @@
       "category": "crypto",
       "file": "history/BTC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_USD.json",
-      "records": 5842,
+      "records": 5843,
       "currency": "USD",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T09:00:01.761Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T05:00:01.664Z"
     },
     {
       "symbol": "ETH_USD",
@@ -768,11 +768,11 @@
       "category": "crypto",
       "file": "history/ETH_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
-      "records": 4163,
+      "records": 4164,
       "currency": "USD",
       "from": "2015-08-06T19:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T09:00:01.761Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T05:00:01.664Z"
     },
     {
       "symbol": "DOGE_USD",
@@ -794,11 +794,11 @@
       "category": "crypto",
       "file": "history/SOL_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_USD.json",
-      "records": 2455,
+      "records": 2456,
       "currency": "USD",
       "from": "2020-04-09T19:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T09:00:01.761Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T05:00:01.664Z"
     },
     {
       "symbol": "XRP_USD",
