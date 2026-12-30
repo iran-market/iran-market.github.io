@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-29T23:30:01.641Z",
+    "published_at": "2026-12-30T00:00:01.610Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1054,11 +1054,11 @@
       "category": "crypto",
       "file": "history/DOGE_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DOGE_IRR.json",
-      "records": 2221,
+      "records": 2222,
       "currency": "IRT",
       "from": "2020-11-12T20:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T04:00:01.681Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T00:00:01.610Z"
     },
     {
       "symbol": "ADA_IRR",
@@ -1158,11 +1158,11 @@
       "category": "energy",
       "file": "history/BRENT_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BRENT_USD.json",
-      "records": 4586,
+      "records": 4587,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T04:00:01.681Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T00:00:01.610Z"
     },
     {
       "symbol": "OIL",
@@ -1171,11 +1171,11 @@
       "category": "energy",
       "file": "history/OIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OIL.json",
-      "records": 4573,
+      "records": 4574,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-24T20:30:00.000Z",
-      "history_published_at": "2026-12-29T04:00:01.681Z"
+      "to": "2026-12-27T20:30:00.000Z",
+      "history_published_at": "2026-12-30T00:00:01.610Z"
     },
     {
       "symbol": "ENERGY_NATURAL_GAS",
