@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-30T13:00:01.817Z",
+    "published_at": "2026-12-30T13:30:01.715Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -287,11 +287,11 @@
       "category": "currency",
       "file": "history/AZN_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AZN_IRR_FREE.json",
-      "records": 3302,
+      "records": 3303,
       "currency": "IRT",
       "from": "2014-07-21T19:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T17:30:01.608Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T13:30:01.715Z"
     },
     {
       "symbol": "OMR_IRR_FREE",
@@ -300,11 +300,11 @@
       "category": "currency",
       "file": "history/OMR_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OMR_IRR_FREE.json",
-      "records": 3298,
+      "records": 3299,
       "currency": "IRT",
       "from": "2014-07-21T19:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T17:30:01.608Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T13:30:01.715Z"
     },
     {
       "symbol": "KWD_IRR_FREE",
@@ -313,11 +313,11 @@
       "category": "currency",
       "file": "history/KWD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/KWD_IRR_FREE.json",
-      "records": 3295,
+      "records": 3296,
       "currency": "IRT",
       "from": "2014-07-21T19:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T17:30:01.608Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T13:30:01.715Z"
     },
     {
       "symbol": "NOK_IRR_FREE",
@@ -326,11 +326,11 @@
       "category": "currency",
       "file": "history/NOK_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/NOK_IRR_FREE.json",
-      "records": 3255,
+      "records": 3256,
       "currency": "IRT",
       "from": "2014-07-21T19:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-29T17:30:01.608Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-30T13:30:01.715Z"
     },
     {
       "symbol": "GOLD_18K_IRR",
