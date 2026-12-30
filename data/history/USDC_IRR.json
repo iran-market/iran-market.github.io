@@ -27703,34 +27703,32 @@
       "close": 295510,
       "volume": null,
       "ticks": 170,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/07"
     },
     {
       "t": "2026-12-28T20:30:00.000Z",
       "t_tehran": "2026-12-29T00:00:00+03:30",
-      "open": 295490,
+      "open": 295500,
       "high": 297200,
       "low": 293490,
       "close": 296000,
       "volume": null,
       "ticks": 126,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/08"
     },
     {
       "t": "2026-12-29T20:30:00.000Z",
       "t_tehran": "2026-12-30T00:00:00+03:30",
-      "open": 296159,
-      "high": 296199,
-      "low": 295895,
-      "close": 295979,
+      "open": 295940,
+      "high": 299010,
+      "low": 295870,
+      "close": 299000,
       "volume": null,
-      "ticks": 8,
+      "ticks": 97,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/09"
@@ -27743,7 +27741,7 @@
     "unit": "toman",
     "count": 2131,
     "next_cursor": null,
-    "published_at": "2026-12-29T22:00:01.690Z",
+    "published_at": "2026-12-30T18:00:01.591Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDC_IRR.json",
     "currency": "IRT"
