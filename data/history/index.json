@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-30T21:00:01.572Z",
+    "published_at": "2026-12-30T21:30:01.728Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1665,11 +1665,11 @@
       "category": "index",
       "file": "history/DIFF_AUD_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_AUD_USD.json",
-      "records": 4707,
+      "records": 4708,
       "currency": "POINTS",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T01:30:01.650Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-30T21:30:01.728Z"
     },
     {
       "symbol": "DIFF_USD_CAD",
@@ -1678,11 +1678,11 @@
       "category": "index",
       "file": "history/DIFF_USD_CAD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_USD_CAD.json",
-      "records": 4258,
+      "records": 4259,
       "currency": "POINTS",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T01:30:01.650Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-30T21:30:01.728Z"
     }
   ]
 }
