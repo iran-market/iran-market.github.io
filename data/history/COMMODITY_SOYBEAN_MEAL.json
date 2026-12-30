@@ -53115,6 +53115,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/04"
+    },
+    {
+      "t": "2026-12-29T20:30:00.000Z",
+      "t_tehran": "2026-12-30T00:00:00+03:30",
+      "open": 340.7,
+      "high": 340.7,
+      "low": 340.7,
+      "close": 340.7,
+      "volume": null,
+      "ticks": 1,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/09"
     }
   ],
   "meta": {
@@ -53122,9 +53135,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4076,
+    "count": 4077,
     "next_cursor": null,
-    "published_at": "2026-12-29T12:00:01.848Z",
+    "published_at": "2026-12-30T08:00:01.741Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_MEAL.json",
     "currency": "USD"
