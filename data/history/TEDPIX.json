@@ -55751,28 +55751,26 @@
     {
       "t": "2026-12-27T20:30:00.000Z",
       "t_tehran": "2026-12-28T00:00:00+03:30",
-      "open": 11163121,
-      "high": 11235081,
-      "low": 11163121,
-      "close": 11220056,
+      "open": 11163121.1,
+      "high": 11235080.9,
+      "low": 11163121.1,
+      "close": 11220056.1,
       "volume": null,
       "ticks": 7,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/07"
     },
     {
       "t": "2026-12-28T20:30:00.000Z",
       "t_tehran": "2026-12-29T00:00:00+03:30",
-      "open": 11555484,
+      "open": 11555484.4,
       "high": 11557074,
-      "low": 11543624,
-      "close": 11543624,
+      "low": 11543624.3,
+      "close": 11543624.3,
       "volume": null,
-      "ticks": 4,
-      "origin": "derived",
+      "ticks": 6,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/08"
     }
@@ -55784,7 +55782,7 @@
     "unit": "toman",
     "count": 4286,
     "next_cursor": null,
-    "published_at": "2026-12-29T10:00:01.687Z",
+    "published_at": "2026-12-30T06:00:01.710Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TEDPIX.json",
     "currency": "POINTS"
