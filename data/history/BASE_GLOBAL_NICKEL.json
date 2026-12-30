@@ -53914,15 +53914,28 @@
       "t_tehran": "2026-12-29T00:00:00+03:30",
       "open": 14797.75,
       "high": 14880,
-      "low": 14728,
-      "close": 14728,
+      "low": 14582.5,
+      "close": 14640,
       "volume": null,
-      "ticks": 106,
+      "ticks": 499,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
       "date_jalali": "1405/10/08"
+    },
+    {
+      "t": "2026-12-29T20:30:00.000Z",
+      "t_tehran": "2026-12-30T00:00:00+03:30",
+      "open": 14645,
+      "high": 14645,
+      "low": 14640,
+      "close": 14645,
+      "volume": null,
+      "ticks": 3,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/09"
     }
   ],
   "meta": {
@@ -53930,9 +53943,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4009,
+    "count": 4010,
     "next_cursor": null,
-    "published_at": "2026-12-29T04:30:01.906Z",
+    "published_at": "2026-12-30T00:30:01.649Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_NICKEL.json",
     "currency": "USD"
