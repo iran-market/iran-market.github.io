@@ -26751,30 +26751,45 @@
     {
       "t": "2026-12-28T20:30:00.000Z",
       "t_tehran": "2026-12-29T00:00:00+03:30",
-      "open": 11324000,
-      "high": 11434000,
-      "low": 10397000,
+      "open": 9182000,
+      "high": 11101000,
+      "low": 9182000,
       "close": 11101000,
       "volume": null,
       "ticks": 1092,
-      "origin": "derived",
+      "origin": "source",
       "quality": [
-        "ohlc_inconsistent"
+        "ohlc_repaired"
       ],
       "date_jalali": "1405/10/08"
     },
     {
       "t": "2026-12-29T20:30:00.000Z",
       "t_tehran": "2026-12-30T00:00:00+03:30",
-      "open": 12046000,
-      "high": 12092000,
-      "low": 10521000,
+      "open": 11092000,
+      "high": 12112000,
+      "low": 10520000,
       "close": 10923000,
       "volume": null,
-      "ticks": 1141,
-      "origin": "derived",
+      "ticks": 1143,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
+    },
+    {
+      "t": "2026-12-30T20:30:00.000Z",
+      "t_tehran": "2026-12-31T00:00:00+03:30",
+      "open": 10708000,
+      "high": 10708000,
+      "low": 9567000,
+      "close": 10165000,
+      "volume": null,
+      "ticks": 650,
+      "origin": "derived",
+      "quality": [
+        "ohlc_inconsistent"
+      ],
+      "date_jalali": "1405/10/10"
     }
   ],
   "meta": {
@@ -26782,9 +26797,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2044,
+    "count": 2045,
     "next_cursor": null,
-    "published_at": "2026-12-30T16:30:01.839Z",
+    "published_at": "2026-12-31T12:30:01.724Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_BUBBLE_IRR.json",
     "currency": "IRT"
