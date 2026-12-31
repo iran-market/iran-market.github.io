@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-31T19:00:01.619Z",
+    "published_at": "2026-12-31T19:30:01.613Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1344,7 +1344,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-30T23:30:01.625Z"
+      "history_published_at": "2026-12-31T19:30:01.613Z"
     },
     {
       "symbol": "COMMODITY_COTTON",
@@ -1353,11 +1353,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_COTTON.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_COTTON.json",
-      "records": 4100,
+      "records": 4101,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T23:30:01.625Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T19:30:01.613Z"
     },
     {
       "symbol": "COMMODITY_BARLEY",
@@ -1366,11 +1366,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_BARLEY.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_BARLEY.json",
-      "records": 85,
+      "records": 86,
       "currency": "INR",
       "from": "2026-07-24T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T23:30:01.625Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T19:30:01.613Z"
     },
     {
       "symbol": "COMMODITY_OATS",
@@ -1383,7 +1383,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-30T23:30:01.625Z"
+      "history_published_at": "2026-12-31T19:30:01.613Z"
     },
     {
       "symbol": "COMMODITY_TEA",

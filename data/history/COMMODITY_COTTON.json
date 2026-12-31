@@ -54134,11 +54134,24 @@
       "close": 84.55,
       "volume": null,
       "ticks": 457,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/09"
+    },
+    {
+      "t": "2026-12-30T20:30:00.000Z",
+      "t_tehran": "2026-12-31T00:00:00+03:30",
+      "open": 84.48,
+      "high": 84.72,
+      "low": 83.54,
+      "close": 84.39,
+      "volume": null,
+      "ticks": 432,
       "origin": "derived",
       "quality": [
         "out_of_order"
       ],
-      "date_jalali": "1405/10/09"
+      "date_jalali": "1405/10/10"
     }
   ],
   "meta": {
@@ -54146,9 +54159,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4100,
+    "count": 4101,
     "next_cursor": null,
-    "published_at": "2026-12-30T23:30:01.625Z",
+    "published_at": "2026-12-31T19:30:01.613Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_COTTON.json",
     "currency": "USD"

@@ -54715,23 +54715,23 @@
       "close": 1267.5,
       "volume": null,
       "ticks": 431,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/09"
     },
     {
       "t": "2026-12-30T20:30:00.000Z",
       "t_tehran": "2026-12-31T00:00:00+03:30",
       "open": 1268.09,
-      "high": 1268.09,
+      "high": 1282.67,
       "low": 1266.25,
-      "close": 1266.25,
+      "close": 1276.93,
       "volume": null,
-      "ticks": 6,
+      "ticks": 462,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/10/10"
     }
   ],
@@ -54742,7 +54742,7 @@
     "unit": "toman",
     "count": 4206,
     "next_cursor": null,
-    "published_at": "2026-12-30T23:30:01.625Z",
+    "published_at": "2026-12-31T19:30:01.613Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEANS.json",
     "currency": "USD"
