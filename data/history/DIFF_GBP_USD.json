@@ -61083,21 +61083,19 @@
       "close": 1.2703,
       "volume": null,
       "ticks": 433,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/09"
     },
     {
       "t": "2026-12-30T20:30:00.000Z",
       "t_tehran": "2026-12-31T00:00:00+03:30",
       "open": 1.2701,
-      "high": 1.2702,
-      "low": 1.2697,
-      "close": 1.2701,
+      "high": 1.2726,
+      "low": 1.2661,
+      "close": 1.2672,
       "volume": null,
-      "ticks": 34,
+      "ticks": 422,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/10"
@@ -61110,7 +61108,7 @@
     "unit": "toman",
     "count": 4700,
     "next_cursor": null,
-    "published_at": "2026-12-30T23:00:01.792Z",
+    "published_at": "2026-12-31T19:00:01.619Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_GBP_USD.json",
     "currency": "POINTS"
