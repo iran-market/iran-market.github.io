@@ -53802,13 +53802,26 @@
       "t_tehran": "2026-12-30T00:00:00+03:30",
       "open": 1894.55,
       "high": 1899.1,
-      "low": 1879.55,
+      "low": 1879.23,
       "close": 1880.35,
       "volume": null,
       "ticks": 369,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
+    },
+    {
+      "t": "2026-12-30T20:30:00.000Z",
+      "t_tehran": "2026-12-31T00:00:00+03:30",
+      "open": 1883.2,
+      "high": 1891,
+      "low": 1880.35,
+      "close": 1883.25,
+      "volume": null,
+      "ticks": 412,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/10"
     }
   ],
   "meta": {
@@ -53816,9 +53829,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4000,
+    "count": 4001,
     "next_cursor": null,
-    "published_at": "2026-12-30T21:00:01.572Z",
+    "published_at": "2026-12-31T17:00:01.620Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json",
     "currency": "USD"

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-31T16:30:01.555Z",
+    "published_at": "2026-12-31T17:00:01.620Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1561,11 +1561,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_LEAD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json",
-      "records": 4000,
+      "records": 4001,
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T21:00:01.572Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T17:00:01.620Z"
     },
     {
       "symbol": "BASE_GLOBAL_TIN",
@@ -1591,7 +1591,7 @@
       "currency": "USD",
       "from": "2013-08-18T19:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-30T21:00:01.572Z"
+      "history_published_at": "2026-12-31T17:00:01.620Z"
     },
     {
       "symbol": "TEDPIX",
@@ -1617,7 +1617,7 @@
       "currency": "POINTS",
       "from": "2010-12-31T20:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-30T21:00:01.572Z"
+      "history_published_at": "2026-12-31T17:00:01.620Z"
     },
     {
       "symbol": "DIFF_GBP_USD",
@@ -1656,7 +1656,7 @@
       "currency": "POINTS",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-30T21:00:01.572Z"
+      "history_published_at": "2026-12-31T17:00:01.620Z"
     },
     {
       "symbol": "DIFF_AUD_USD",
