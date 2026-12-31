@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:30:01.649Z",
+  "generated_at": "2026-12-31T04:00:01.815Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Bonbast, CoinLore, Tala.ir",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -807,7 +807,7 @@
       "path": "history/COMMODITY_LUMBER.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LUMBER.json",
       "description": "Daily OHLC history for COMMODITY_LUMBER",
-      "records": 4100,
+      "records": 4101,
       "unit": "USD"
     },
     {
