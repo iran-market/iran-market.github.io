@@ -48710,15 +48710,30 @@
     {
       "t": "2026-12-29T20:30:00.000Z",
       "t_tehran": "2026-12-30T00:00:00+03:30",
-      "open": 79747,
+      "open": 79748,
       "high": 80327,
-      "low": 79725,
+      "low": 79717,
       "close": 80323,
       "volume": null,
-      "ticks": 1142,
-      "origin": "derived",
+      "ticks": 1143,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
+    },
+    {
+      "t": "2026-12-30T20:30:00.000Z",
+      "t_tehran": "2026-12-31T00:00:00+03:30",
+      "open": 80562,
+      "high": 82097,
+      "low": 80562,
+      "close": 81217,
+      "volume": null,
+      "ticks": 783,
+      "origin": "derived",
+      "quality": [
+        "out_of_order"
+      ],
+      "date_jalali": "1405/10/10"
     }
   ],
   "meta": {
@@ -48726,9 +48741,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 3742,
+    "count": 3743,
     "next_cursor": null,
-    "published_at": "2026-12-30T19:00:01.794Z",
+    "published_at": "2026-12-31T15:00:01.615Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/AED_IRR_FREE.json",
     "currency": "IRT"
