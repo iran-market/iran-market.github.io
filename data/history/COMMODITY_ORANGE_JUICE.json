@@ -53618,14 +53618,27 @@
       "t": "2026-12-29T20:30:00.000Z",
       "t_tehran": "2026-12-30T00:00:00+03:30",
       "open": 130.91,
-      "high": 131.3,
-      "low": 130.89,
-      "close": 131.21,
+      "high": 132.36,
+      "low": 126.03,
+      "close": 128.05,
       "volume": null,
-      "ticks": 11,
+      "ticks": 123,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/09"
+    },
+    {
+      "t": "2026-12-30T20:30:00.000Z",
+      "t_tehran": "2026-12-31T00:00:00+03:30",
+      "open": 127.06,
+      "high": 128.05,
+      "low": 126.9,
+      "close": 126.9,
+      "volume": null,
+      "ticks": 9,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/10"
     }
   ],
   "meta": {
@@ -53633,9 +53646,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4069,
+    "count": 4070,
     "next_cursor": null,
-    "published_at": "2026-12-30T08:30:01.962Z",
+    "published_at": "2026-12-31T04:30:01.608Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ORANGE_JUICE.json",
     "currency": "USD"
