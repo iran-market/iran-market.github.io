@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-31T21:30:01.607Z",
+    "published_at": "2026-12-31T22:00:01.544Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -859,11 +859,11 @@
       "category": "crypto",
       "file": "history/LTC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LTC_USD.json",
-      "records": 4996,
+      "records": 4997,
       "currency": "USD",
       "from": "2013-04-27T19:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T02:00:01.729Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2026-12-31T22:00:01.544Z"
     },
     {
       "symbol": "DASH_USD",
@@ -872,11 +872,11 @@
       "category": "crypto",
       "file": "history/DASH_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DASH_USD.json",
-      "records": 4704,
+      "records": 4705,
       "currency": "USD",
       "from": "2014-02-13T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T02:00:01.729Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2026-12-31T22:00:01.544Z"
     },
     {
       "symbol": "XMR_USD",
@@ -898,11 +898,11 @@
       "category": "crypto",
       "file": "history/XLM_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XLM_USD.json",
-      "records": 4532,
+      "records": 4533,
       "currency": "USD",
       "from": "2014-08-04T19:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T02:00:01.729Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2026-12-31T22:00:01.544Z"
     },
     {
       "symbol": "USDT_USD",
@@ -1604,7 +1604,7 @@
       "currency": "POINTS",
       "from": "2008-12-05T20:30:00.000Z",
       "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-31T02:00:01.729Z"
+      "history_published_at": "2026-12-31T22:00:01.544Z"
     },
     {
       "symbol": "DIFF_EUR_USD",
