@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-31T15:00:01.615Z",
+    "published_at": "2026-12-31T15:30:01.756Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -430,11 +430,11 @@
       "category": "precious_metal",
       "file": "history/PLATINUM.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PLATINUM.json",
-      "records": 4707,
+      "records": 4708,
       "currency": "USD",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T19:30:01.661Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T15:30:01.756Z"
     },
     {
       "symbol": "PALLADIUM",
@@ -482,11 +482,11 @@
       "category": "coin",
       "file": "history/COIN_HALF_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_HALF_IRR.json",
-      "records": 3519,
+      "records": 3520,
       "currency": "IRT",
       "from": "2013-07-22T19:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T19:30:01.661Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T15:30:01.756Z"
     },
     {
       "symbol": "COIN_QUARTER_IRR",
@@ -508,11 +508,11 @@
       "category": "coin",
       "file": "history/COIN_GRAMI_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_IRR.json",
-      "records": 3439,
+      "records": 3440,
       "currency": "IRT",
       "from": "2013-07-22T19:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T19:30:01.661Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T15:30:01.756Z"
     },
     {
       "symbol": "COIN_EMAMI_RETAIL_IRR",
@@ -573,11 +573,11 @@
       "category": "coin",
       "file": "history/COIN_GRAMI_RETAIL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_GRAMI_RETAIL_IRR.json",
-      "records": 2335,
+      "records": 2336,
       "currency": "IRT",
       "from": "2017-07-05T19:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T19:30:01.661Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T15:30:01.756Z"
     },
     {
       "symbol": "COIN_EMAMI_BUBBLE_IRR",
