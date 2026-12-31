@@ -55991,7 +55991,7 @@
       "close": 1,
       "volume": null,
       "ticks": 2,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
     },
@@ -56016,7 +56016,7 @@
     "unit": "toman",
     "count": 4308,
     "next_cursor": null,
-    "published_at": "2026-12-31T00:30:01.791Z",
+    "published_at": "2026-12-31T20:30:01.766Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDT_USD.json",
     "currency": "USD"
