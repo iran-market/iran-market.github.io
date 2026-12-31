@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-31T18:00:01.919Z",
+    "published_at": "2026-12-31T18:30:01.723Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1249,11 +1249,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_LONDON_COCOA.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COCOA.json",
-      "records": 4023,
+      "records": 4024,
       "currency": "GBP",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T22:30:01.678Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T18:30:01.723Z"
     },
     {
       "symbol": "COMMODITY_US_COCOA",
@@ -1262,11 +1262,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_US_COCOA.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COCOA.json",
-      "records": 4068,
+      "records": 4069,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T22:30:01.678Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T18:30:01.723Z"
     },
     {
       "symbol": "COMMODITY_US_SUGAR_NO11",
@@ -1275,11 +1275,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_US_SUGAR_NO11.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_SUGAR_NO11.json",
-      "records": 4069,
+      "records": 4070,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T22:30:01.678Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T18:30:01.723Z"
     },
     {
       "symbol": "COMMODITY_CORN",
@@ -1292,7 +1292,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-30T22:30:01.678Z"
+      "history_published_at": "2026-12-31T18:30:01.723Z"
     },
     {
       "symbol": "COMMODITY_LONDON_WHEAT",
