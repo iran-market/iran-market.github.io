@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2026-12-31T00:30:01.791Z",
+    "published_at": "2026-12-31T01:00:01.575Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -742,11 +742,11 @@
       "category": "crypto",
       "file": "history/USDT_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/USDT_IRR.json",
-      "records": 2294,
+      "records": 2295,
       "currency": "IRT",
       "from": "2020-09-16T19:30:00.000Z",
-      "to": "2026-12-28T20:30:00.000Z",
-      "history_published_at": "2026-12-30T05:00:01.664Z"
+      "to": "2026-12-29T20:30:00.000Z",
+      "history_published_at": "2026-12-31T01:00:01.575Z"
     },
     {
       "symbol": "BTC_USD",
@@ -755,11 +755,11 @@
       "category": "crypto",
       "file": "history/BTC_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_USD.json",
-      "records": 5843,
+      "records": 5844,
       "currency": "USD",
       "from": "2010-12-31T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T05:00:01.664Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T01:00:01.575Z"
     },
     {
       "symbol": "ETH_USD",
@@ -768,11 +768,11 @@
       "category": "crypto",
       "file": "history/ETH_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ETH_USD.json",
-      "records": 4164,
+      "records": 4165,
       "currency": "USD",
       "from": "2015-08-06T19:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T05:00:01.664Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T01:00:01.575Z"
     },
     {
       "symbol": "DOGE_USD",
@@ -794,11 +794,11 @@
       "category": "crypto",
       "file": "history/SOL_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_USD.json",
-      "records": 2456,
+      "records": 2457,
       "currency": "USD",
       "from": "2020-04-09T19:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-30T05:00:01.664Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2026-12-31T01:00:01.575Z"
     },
     {
       "symbol": "XRP_USD",
