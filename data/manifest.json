@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T16:00:01.671Z",
+  "generated_at": "2026-12-31T16:30:01.555Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Bonbast, Binance, Nobitex, LiveData.ir, Alanchand, Tala.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -870,14 +870,14 @@
       "path": "history/BASE_GLOBAL_NICKEL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_NICKEL.json",
       "description": "Daily OHLC history for BASE_GLOBAL_NICKEL",
-      "records": 4010,
+      "records": 4011,
       "unit": "USD"
     },
     {
       "path": "history/BASE_GLOBAL_ZINC.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_ZINC.json",
       "description": "Daily OHLC history for BASE_GLOBAL_ZINC",
-      "records": 4003,
+      "records": 4004,
       "unit": "USD"
     },
     {
