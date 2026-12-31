@@ -44062,13 +44062,26 @@
       "t_tehran": "2026-12-31T00:00:00+03:30",
       "open": 7.41,
       "high": 7.93,
-      "low": 7.37,
-      "close": 7.83,
+      "low": 7.33,
+      "close": 7.41,
       "volume": null,
-      "ticks": 67,
+      "ticks": 263,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/10"
+    },
+    {
+      "t": "2026-12-31T20:30:00.000Z",
+      "t_tehran": "2027-01-01T00:00:00+03:30",
+      "open": 7.42,
+      "high": 7.49,
+      "low": 7.39,
+      "close": 7.48,
+      "volume": null,
+      "ticks": 19,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/11"
     }
   ],
   "meta": {
@@ -44076,9 +44089,9 @@
     "interval": "1d",
     "source": "TGJU, Binance",
     "unit": "toman",
-    "count": 3390,
+    "count": 3391,
     "next_cursor": null,
-    "published_at": "2026-12-31T02:30:01.582Z",
+    "published_at": "2026-12-31T22:30:01.703Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/LINK_USD.json",
     "currency": "USD"
