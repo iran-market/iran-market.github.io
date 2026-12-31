@@ -30879,7 +30879,7 @@
       "close": 72690000,
       "volume": null,
       "ticks": 71,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/08"
     },
@@ -30888,13 +30888,26 @@
       "t_tehran": "2026-12-30T00:00:00+03:30",
       "open": 73650000,
       "high": 73650000,
-      "low": 72370000,
-      "close": 72370000,
+      "low": 72270000,
+      "close": 72270000,
       "volume": null,
-      "ticks": 46,
-      "origin": "derived",
+      "ticks": 48,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
+    },
+    {
+      "t": "2026-12-30T20:30:00.000Z",
+      "t_tehran": "2026-12-31T00:00:00+03:30",
+      "open": 72980000,
+      "high": 73540000,
+      "low": 72830000,
+      "close": 72830000,
+      "volume": null,
+      "ticks": 36,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/10"
     }
   ],
   "meta": {
@@ -30902,9 +30915,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 2372,
+    "count": 2373,
     "next_cursor": null,
-    "published_at": "2026-12-30T16:00:01.683Z",
+    "published_at": "2026-12-31T12:00:01.669Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_QUARTER_RETAIL_IRR.json",
     "currency": "IRT"
