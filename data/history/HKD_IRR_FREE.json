@@ -44067,10 +44067,10 @@
       "open": 37660,
       "high": 38380,
       "low": 37660,
-      "close": 38250,
+      "close": 37970,
       "volume": null,
-      "ticks": 77,
-      "origin": "derived",
+      "ticks": 380,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
     }
@@ -44082,7 +44082,7 @@
     "unit": "toman",
     "count": 3386,
     "next_cursor": null,
-    "published_at": "2026-12-31T08:30:01.611Z",
+    "published_at": "2027-01-01T04:30:01.791Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/HKD_IRR_FREE.json",
     "currency": "IRT"
