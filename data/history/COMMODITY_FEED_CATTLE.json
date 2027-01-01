@@ -52936,7 +52936,7 @@
       "close": 330.05,
       "volume": null,
       "ticks": 97,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
     },
@@ -52944,14 +52944,27 @@
       "t": "2026-12-30T20:30:00.000Z",
       "t_tehran": "2026-12-31T00:00:00+03:30",
       "open": 330.08,
-      "high": 330.15,
-      "low": 330.05,
-      "close": 330.15,
+      "high": 332.71,
+      "low": 329.02,
+      "close": 331.7,
       "volume": null,
-      "ticks": 5,
+      "ticks": 95,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/10"
+    },
+    {
+      "t": "2026-12-31T20:30:00.000Z",
+      "t_tehran": "2027-01-01T00:00:00+03:30",
+      "open": 331.61,
+      "high": 331.7,
+      "low": 331.61,
+      "close": 331.7,
+      "volume": null,
+      "ticks": 38,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/11"
     }
   ],
   "meta": {
@@ -52959,9 +52972,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4073,
+    "count": 4074,
     "next_cursor": null,
-    "published_at": "2026-12-31T04:30:01.608Z",
+    "published_at": "2027-01-01T00:30:01.641Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_FEED_CATTLE.json",
     "currency": "USD"
