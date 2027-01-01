@@ -23,7 +23,7 @@
       "timestamp": "2026-12-31T18:55:53.359Z",
       "timestamp_tehran": "2026-12-31T22:25:53+03:30",
       "timestamp_jalali": "1405/10/10 22:25:53",
-      "checked_at": "2026-12-31T23:28:06.574Z",
+      "checked_at": "2026-12-31T23:58:23.602Z",
       "source": "bonbast",
       "stale": false,
       "quality": []
@@ -51,7 +51,7 @@
       "timestamp": "2026-12-31T21:41:09.641Z",
       "timestamp_tehran": "2027-01-01T01:11:09+03:30",
       "timestamp_jalali": "1405/10/11 01:11:09",
-      "checked_at": "2026-12-31T23:26:13.510Z",
+      "checked_at": "2026-12-31T23:56:08.316Z",
       "source": "alanchand",
       "stale": false,
       "quality": []
@@ -79,7 +79,7 @@
       "timestamp": "2026-12-31T22:11:08.044Z",
       "timestamp_tehran": "2027-01-01T01:41:08+03:30",
       "timestamp_jalali": "1405/10/11 01:41:08",
-      "checked_at": "2026-12-31T23:26:13.510Z",
+      "checked_at": "2026-12-31T23:56:08.316Z",
       "source": "alanchand",
       "stale": false,
       "quality": []
@@ -93,21 +93,21 @@
       "currency": "IRT",
       "unit": "gram",
       "unit_size": 1,
-      "price": 25427000,
+      "price": 25434000,
       "bid": null,
       "ask": null,
       "open": null,
-      "high": 25427000,
-      "low": 25427000,
+      "high": 25434000,
+      "low": 25434000,
       "prev_close": 25330800,
-      "change": 96200,
-      "change_pct": 0.38,
+      "change": 103200,
+      "change_pct": 0.41,
       "volume": null,
       "market_status": null,
-      "timestamp": "2026-12-31T22:42:30.378Z",
-      "timestamp_tehran": "2027-01-01T02:12:30+03:30",
-      "timestamp_jalali": "1405/10/11 02:12:30",
-      "checked_at": "2026-12-31T23:29:18.778Z",
+      "timestamp": "2026-12-31T23:43:09.266Z",
+      "timestamp_tehran": "2027-01-01T03:13:09+03:30",
+      "timestamp_jalali": "1405/10/11 03:13:09",
+      "checked_at": "2026-12-31T23:59:28.572Z",
       "source": "goldapps",
       "stale": false,
       "quality": []
@@ -135,7 +135,7 @@
       "timestamp": "2026-12-31T13:35:55.441Z",
       "timestamp_tehran": "2026-12-31T17:05:55+03:30",
       "timestamp_jalali": "1405/10/10 17:05:55",
-      "checked_at": "2026-12-31T23:26:14.504Z",
+      "checked_at": "2026-12-31T23:56:09.316Z",
       "source": "alanchand",
       "stale": false,
       "quality": []
@@ -163,7 +163,7 @@
       "timestamp": "2026-12-31T23:16:23.912Z",
       "timestamp_tehran": "2027-01-01T02:46:23+03:30",
       "timestamp_jalali": "1405/10/11 02:46:23",
-      "checked_at": "2026-12-31T23:29:05.917Z",
+      "checked_at": "2026-12-31T23:59:37.649Z",
       "source": "nobitex",
       "stale": false,
       "quality": []
@@ -172,7 +172,7 @@
   "meta": {
     "count": 6,
     "unit": "toman",
-    "updated_at": "2026-12-31T23:16:23.912Z",
+    "updated_at": "2026-12-31T23:43:09.266Z",
     "stale": false,
     "sources": [
       "bonbast",
@@ -180,7 +180,7 @@
       "goldapps",
       "nobitex"
     ],
-    "published_at": "2026-12-31T23:30:01.623Z",
+    "published_at": "2027-01-01T00:00:01.731Z",
     "update_frequency_minutes": 30,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/popular.json",
     "source": "Alanchand, Bonbast, Online gold platforms, Nobitex"
