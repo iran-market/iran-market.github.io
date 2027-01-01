@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2027-01-01T10:30:01.829Z",
+    "published_at": "2027-01-01T11:00:01.726Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -57,7 +57,7 @@
       "currency": "IRT",
       "from": "2012-09-01T19:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T15:00:01.615Z"
+      "history_published_at": "2027-01-01T11:00:01.726Z"
     },
     {
       "symbol": "TRY_IRR_FREE",
@@ -148,7 +148,7 @@
       "currency": "IRT",
       "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T15:00:01.615Z"
+      "history_published_at": "2027-01-01T11:00:01.726Z"
     },
     {
       "symbol": "SGD_IRR_FREE",
@@ -278,7 +278,7 @@
       "currency": "IRT",
       "from": "2014-07-21T19:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T15:00:01.615Z"
+      "history_published_at": "2027-01-01T11:00:01.726Z"
     },
     {
       "symbol": "AZN_IRR_FREE",
@@ -391,11 +391,11 @@
       "category": "precious_metal",
       "file": "history/XAU_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/XAU_USD.json",
-      "records": 4202,
+      "records": 4203,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T15:00:01.615Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T11:00:01.726Z"
     },
     {
       "symbol": "SILVER",
