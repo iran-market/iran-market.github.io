@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2027-01-01T14:00:01.522Z",
+    "published_at": "2027-01-01T14:30:01.620Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1184,11 +1184,11 @@
       "category": "energy",
       "file": "history/ENERGY_NATURAL_GAS.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_NATURAL_GAS.json",
-      "records": 4210,
+      "records": 4211,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T18:00:01.919Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T14:30:01.620Z"
     },
     {
       "symbol": "OPEC_BASKET_USD",
@@ -1210,11 +1210,11 @@
       "category": "energy",
       "file": "history/ENERGY_GASOLINE_RBOB.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_GASOLINE_RBOB.json",
-      "records": 4159,
+      "records": 4160,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T18:00:01.919Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T14:30:01.620Z"
     },
     {
       "symbol": "COMMODITY_LONDON_COFFEE",
@@ -1227,7 +1227,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T18:00:01.919Z"
+      "history_published_at": "2027-01-01T14:30:01.620Z"
     },
     {
       "symbol": "COMMODITY_US_COFFEE_C",
@@ -1236,11 +1236,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_US_COFFEE_C.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COFFEE_C.json",
-      "records": 4071,
+      "records": 4072,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T18:00:01.919Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T14:30:01.620Z"
     },
     {
       "symbol": "COMMODITY_LONDON_COCOA",
