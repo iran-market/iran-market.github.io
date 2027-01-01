@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2027-01-01T03:00:01.646Z",
+    "published_at": "2027-01-01T03:30:01.645Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -40,11 +40,11 @@
       "category": "currency",
       "file": "history/GBP_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/GBP_IRR_FREE.json",
-      "records": 3807,
+      "records": 3808,
       "currency": "IRT",
       "from": "2012-09-01T19:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-31T07:30:01.622Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2027-01-01T03:30:01.645Z"
     },
     {
       "symbol": "AED_IRR_FREE",
@@ -66,11 +66,11 @@
       "category": "currency",
       "file": "history/TRY_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/TRY_IRR_FREE.json",
-      "records": 3242,
+      "records": 3243,
       "currency": "IRT",
       "from": "2014-07-21T19:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-31T07:30:01.622Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2027-01-01T03:30:01.645Z"
     },
     {
       "symbol": "CAD_IRR_FREE",
@@ -79,11 +79,11 @@
       "category": "currency",
       "file": "history/CAD_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CAD_IRR_FREE.json",
-      "records": 3304,
+      "records": 3305,
       "currency": "IRT",
       "from": "2014-07-21T19:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-31T07:30:01.622Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2027-01-01T03:30:01.645Z"
     },
     {
       "symbol": "CHF_IRR_FREE",
@@ -92,11 +92,11 @@
       "category": "currency",
       "file": "history/CHF_IRR_FREE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/CHF_IRR_FREE.json",
-      "records": 3292,
+      "records": 3293,
       "currency": "IRT",
       "from": "2014-07-21T19:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-31T07:30:01.622Z"
+      "to": "2026-12-30T20:30:00.000Z",
+      "history_published_at": "2027-01-01T03:30:01.645Z"
     },
     {
       "symbol": "CNY_IRR_FREE",
