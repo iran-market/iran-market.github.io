@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2027-01-01T12:00:01.590Z",
+    "published_at": "2027-01-01T12:30:01.622Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1201,7 +1201,7 @@
       "currency": "USD",
       "from": "2015-03-07T20:30:00.000Z",
       "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2026-12-31T16:30:01.555Z"
+      "history_published_at": "2027-01-01T12:30:01.622Z"
     },
     {
       "symbol": "ENERGY_GASOLINE_RBOB",
@@ -1535,11 +1535,11 @@
       "category": "commodity",
       "file": "history/BASE_GLOBAL_NICKEL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_NICKEL.json",
-      "records": 4011,
+      "records": 4012,
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T16:30:01.555Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T12:30:01.622Z"
     },
     {
       "symbol": "BASE_GLOBAL_ZINC",
@@ -1552,7 +1552,7 @@
       "currency": "USD",
       "from": "2011-01-03T20:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T16:30:01.555Z"
+      "history_published_at": "2027-01-01T12:30:01.622Z"
     },
     {
       "symbol": "BASE_GLOBAL_LEAD",
