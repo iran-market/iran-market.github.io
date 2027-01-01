@@ -27392,12 +27392,13 @@
       "open": 9123000,
       "high": 9123000,
       "low": 4131000,
-      "close": 6372000,
+      "close": 6353000,
       "volume": null,
-      "ticks": 584,
+      "ticks": 784,
       "origin": "derived",
       "quality": [
-        "spike"
+        "spike",
+        "out_of_order"
       ],
       "date_jalali": "1405/10/10"
     }
@@ -27409,7 +27410,7 @@
     "unit": "toman",
     "count": 2075,
     "next_cursor": null,
-    "published_at": "2026-12-31T12:00:01.669Z",
+    "published_at": "2027-01-01T08:00:01.608Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COIN_EMAMI_BUBBLE_IRR.json",
     "currency": "IRT"
