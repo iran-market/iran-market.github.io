@@ -53636,7 +53636,7 @@
       "close": 121.8,
       "volume": null,
       "ticks": 113,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
     },
@@ -53644,11 +53644,11 @@
       "t": "2026-12-31T20:30:00.000Z",
       "t_tehran": "2027-01-01T00:00:00+03:30",
       "open": 121.76,
-      "high": 121.8,
+      "high": 122.05,
       "low": 121.74,
       "close": 121.8,
       "volume": null,
-      "ticks": 32,
+      "ticks": 87,
       "origin": "derived",
       "quality": [
         "out_of_order"
@@ -53663,7 +53663,7 @@
     "unit": "toman",
     "count": 4071,
     "next_cursor": null,
-    "published_at": "2027-01-01T00:30:01.641Z",
+    "published_at": "2027-01-01T20:30:01.641Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ORANGE_JUICE.json",
     "currency": "USD"

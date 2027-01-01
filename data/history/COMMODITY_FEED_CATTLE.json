@@ -52949,7 +52949,7 @@
       "close": 331.7,
       "volume": null,
       "ticks": 95,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
     },
@@ -52958,10 +52958,10 @@
       "t_tehran": "2027-01-01T00:00:00+03:30",
       "open": 331.61,
       "high": 331.7,
-      "low": 331.61,
-      "close": 331.7,
+      "low": 331.15,
+      "close": 331.15,
       "volume": null,
-      "ticks": 38,
+      "ticks": 39,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/11"
@@ -52974,7 +52974,7 @@
     "unit": "toman",
     "count": 4074,
     "next_cursor": null,
-    "published_at": "2027-01-01T00:30:01.641Z",
+    "published_at": "2027-01-01T20:30:01.641Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_FEED_CATTLE.json",
     "currency": "USD"
