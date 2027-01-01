@@ -59559,6 +59559,19 @@
       "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
+    },
+    {
+      "t": "2026-12-30T20:30:00.000Z",
+      "t_tehran": "2026-12-31T00:00:00+03:30",
+      "open": 76.5457,
+      "high": 81.4709,
+      "low": 76.36,
+      "close": 80.6638,
+      "volume": null,
+      "ticks": null,
+      "origin": "source",
+      "quality": [],
+      "date_jalali": "1405/10/10"
     }
   ],
   "meta": {
@@ -59566,9 +59579,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4576,
+    "count": 4577,
     "next_cursor": null,
-    "published_at": "2026-12-31T16:00:01.671Z",
+    "published_at": "2027-01-01T12:00:01.590Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/OIL.json",
     "currency": "USD"
