@@ -58713,11 +58713,13 @@
       "open": 952.5,
       "high": 952.5,
       "low": 949,
-      "close": 951.5,
+      "close": 952.5,
       "volume": null,
-      "ticks": 15,
+      "ticks": 33,
       "origin": "derived",
-      "quality": [],
+      "quality": [
+        "out_of_order"
+      ],
       "date_jalali": "1405/10/11"
     }
   ],
@@ -58728,7 +58730,7 @@
     "unit": "toman",
     "count": 4442,
     "next_cursor": null,
-    "published_at": "2027-01-01T01:00:01.634Z",
+    "published_at": "2027-01-01T21:00:01.550Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/PALLADIUM.json",
     "currency": "USD"

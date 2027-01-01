@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2027-01-01T20:30:01.641Z",
+    "published_at": "2027-01-01T21:00:01.550Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -447,7 +447,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-31T20:30:00.000Z",
-      "history_published_at": "2027-01-01T01:00:01.634Z"
+      "history_published_at": "2027-01-01T21:00:01.550Z"
     },
     {
       "symbol": "COIN_EMAMI_IRR",
@@ -1483,11 +1483,11 @@
       "category": "energy",
       "file": "history/COMMODITY_SOYBEAN_OIL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_OIL.json",
-      "records": 4109,
+      "records": 4110,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2027-01-01T01:00:01.634Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T21:00:01.550Z"
     },
     {
       "symbol": "ALUMINIUM",
