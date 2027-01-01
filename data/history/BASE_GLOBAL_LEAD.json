@@ -53818,8 +53818,8 @@
       "low": 1880.35,
       "close": 1883.25,
       "volume": null,
-      "ticks": 412,
-      "origin": "derived",
+      "ticks": 422,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
     }
@@ -53831,7 +53831,7 @@
     "unit": "toman",
     "count": 4001,
     "next_cursor": null,
-    "published_at": "2026-12-31T17:00:01.620Z",
+    "published_at": "2027-01-01T13:00:01.610Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_LEAD.json",
     "currency": "USD"
