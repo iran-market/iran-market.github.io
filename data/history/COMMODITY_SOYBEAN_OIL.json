@@ -53460,9 +53460,22 @@
       "close": 58.43,
       "volume": null,
       "ticks": 2,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/09"
+    },
+    {
+      "t": "2026-12-30T20:30:00.000Z",
+      "t_tehran": "2026-12-31T00:00:00+03:30",
+      "open": 58.06,
+      "high": 58.06,
+      "low": 58.06,
+      "close": 58.06,
+      "volume": null,
+      "ticks": 3,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/10"
     }
   ],
   "meta": {
@@ -53470,9 +53483,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4108,
+    "count": 4109,
     "next_cursor": null,
-    "published_at": "2026-12-31T05:00:01.728Z",
+    "published_at": "2027-01-01T01:00:01.634Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_OIL.json",
     "currency": "USD"
