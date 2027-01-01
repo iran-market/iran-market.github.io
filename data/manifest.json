@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:30:01.678Z",
+  "generated_at": "2027-01-01T20:00:01.701Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Tala.ir, Bonbast, Online gold platforms, CoinLore",
+  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, Online gold platforms, Tala.ir, Bonbast, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -800,7 +800,7 @@
       "path": "history/COMMODITY_SOYBEAN_MEAL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_MEAL.json",
       "description": "Daily OHLC history for COMMODITY_SOYBEAN_MEAL",
-      "records": 4077,
+      "records": 4078,
       "unit": "USD"
     },
     {

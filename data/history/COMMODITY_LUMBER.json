@@ -53341,7 +53341,7 @@
       "close": 538.97,
       "volume": null,
       "ticks": 53,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
     },
@@ -53349,11 +53349,11 @@
       "t": "2026-12-31T20:30:00.000Z",
       "t_tehran": "2027-01-01T00:00:00+03:30",
       "open": 539.53,
-      "high": 539.53,
+      "high": 540,
       "low": 538.02,
-      "close": 538.04,
+      "close": 540,
       "volume": null,
-      "ticks": 38,
+      "ticks": 40,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/11"
@@ -53366,7 +53366,7 @@
     "unit": "toman",
     "count": 4102,
     "next_cursor": null,
-    "published_at": "2027-01-01T00:00:01.731Z",
+    "published_at": "2027-01-01T20:00:01.701Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LUMBER.json",
     "currency": "USD"

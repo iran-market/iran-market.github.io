@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2027-01-01T19:30:01.678Z",
+    "published_at": "2027-01-01T20:00:01.701Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1405,11 +1405,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_SOYBEAN_MEAL.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_SOYBEAN_MEAL.json",
-      "records": 4077,
+      "records": 4078,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-29T20:30:00.000Z",
-      "history_published_at": "2027-01-01T00:00:01.731Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T20:00:01.701Z"
     },
     {
       "symbol": "COMMODITY_LUMBER",
@@ -1422,7 +1422,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-31T20:30:00.000Z",
-      "history_published_at": "2027-01-01T00:00:01.731Z"
+      "history_published_at": "2027-01-01T20:00:01.701Z"
     },
     {
       "symbol": "COMMODITY_LIVE_CATTLE",
