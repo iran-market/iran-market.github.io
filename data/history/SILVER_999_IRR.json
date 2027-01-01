@@ -23206,14 +23206,27 @@
       "t": "2026-12-30T20:30:00.000Z",
       "t_tehran": "2026-12-31T00:00:00+03:30",
       "open": 407990,
-      "high": 433210,
+      "high": 441840,
       "low": 407100,
-      "close": 430430,
+      "close": 430240,
       "volume": null,
-      "ticks": 64,
-      "origin": "derived",
+      "ticks": 108,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
+    },
+    {
+      "t": "2026-12-31T20:30:00.000Z",
+      "t_tehran": "2027-01-01T00:00:00+03:30",
+      "open": 428800,
+      "high": 435440,
+      "low": 420780,
+      "close": 425960,
+      "volume": null,
+      "ticks": 10,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/11"
     }
   ],
   "meta": {
@@ -23221,9 +23234,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 1771,
+    "count": 1772,
     "next_cursor": null,
-    "published_at": "2026-12-31T11:00:01.717Z",
+    "published_at": "2027-01-01T07:00:01.490Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER_999_IRR.json",
     "currency": "IRT"
