@@ -53522,12 +53522,25 @@
       "open": 19.43,
       "high": 19.64,
       "low": 18.11,
-      "close": 19.62,
+      "close": 19.59,
       "volume": null,
-      "ticks": 66,
-      "origin": "derived",
+      "ticks": 76,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/10"
+    },
+    {
+      "t": "2026-12-31T20:30:00.000Z",
+      "t_tehran": "2027-01-01T00:00:00+03:30",
+      "open": 19.6,
+      "high": 19.6,
+      "low": 19.53,
+      "close": 19.53,
+      "volume": null,
+      "ticks": 41,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/11"
     }
   ],
   "meta": {
@@ -53535,9 +53548,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4067,
+    "count": 4068,
     "next_cursor": null,
-    "published_at": "2026-12-31T19:00:01.619Z",
+    "published_at": "2027-01-01T15:30:01.603Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ROUGH_RICE.json",
     "currency": "USD"

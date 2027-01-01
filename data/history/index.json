@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2027-01-01T15:00:01.690Z",
+    "published_at": "2027-01-01T15:30:01.603Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1305,7 +1305,7 @@
       "currency": "GBP",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T19:00:01.619Z"
+      "history_published_at": "2027-01-01T15:30:01.603Z"
     },
     {
       "symbol": "COMMODITY_US_WHEAT",
@@ -1314,11 +1314,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_US_WHEAT.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_WHEAT.json",
-      "records": 4210,
+      "records": 4211,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T19:00:01.619Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T15:30:01.603Z"
     },
     {
       "symbol": "COMMODITY_ROUGH_RICE",
@@ -1327,11 +1327,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_ROUGH_RICE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_ROUGH_RICE.json",
-      "records": 4067,
+      "records": 4068,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T19:00:01.619Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T15:30:01.603Z"
     },
     {
       "symbol": "COMMODITY_SOYBEANS",
@@ -1626,11 +1626,11 @@
       "category": "index",
       "file": "history/DIFF_GBP_USD.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_GBP_USD.json",
-      "records": 4700,
+      "records": 4701,
       "currency": "POINTS",
       "from": "2011-01-01T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2026-12-31T19:00:01.619Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-01T15:30:01.603Z"
     },
     {
       "symbol": "DIFF_USD_JPY",
