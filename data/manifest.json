@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T05:00:01.587Z",
+  "generated_at": "2027-01-02T05:30:01.509Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Alanchand, Binance, Nobitex, LiveData.ir, CoinLore",
+  "source": "TGJU, Alanchand, Nobitex, Binance, LiveData.ir, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -597,14 +597,14 @@
       "path": "history/BTC_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BTC_IRR.json",
       "description": "Daily OHLC history for BTC_IRR",
-      "records": 2242,
+      "records": 2243,
       "unit": "IRT"
     },
     {
       "path": "history/BNB_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BNB_IRR.json",
       "description": "Daily OHLC history for BNB_IRR",
-      "records": 2241,
+      "records": 2242,
       "unit": "IRT"
     },
     {
@@ -632,7 +632,7 @@
       "path": "history/SOL_IRR.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SOL_IRR.json",
       "description": "Daily OHLC history for SOL_IRR",
-      "records": 1926,
+      "records": 1927,
       "unit": "IRT"
     },
     {
