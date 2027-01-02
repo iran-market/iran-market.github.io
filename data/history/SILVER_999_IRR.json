@@ -23223,8 +23223,8 @@
       "low": 420780,
       "close": 425960,
       "volume": null,
-      "ticks": 10,
-      "origin": "derived",
+      "ticks": 11,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/11"
     }
@@ -23236,7 +23236,7 @@
     "unit": "toman",
     "count": 1772,
     "next_cursor": null,
-    "published_at": "2027-01-01T07:00:01.490Z",
+    "published_at": "2027-01-02T03:00:01.744Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/SILVER_999_IRR.json",
     "currency": "IRT"
