@@ -54744,8 +54744,8 @@
       "low": 2.69,
       "close": 2.7,
       "volume": null,
-      "ticks": 11,
-      "origin": "derived",
+      "ticks": 12,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/11"
     }
@@ -54757,7 +54757,7 @@
     "unit": "toman",
     "count": 4211,
     "next_cursor": null,
-    "published_at": "2027-01-01T14:30:01.620Z",
+    "published_at": "2027-01-02T10:30:01.625Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/ENERGY_NATURAL_GAS.json",
     "currency": "USD"

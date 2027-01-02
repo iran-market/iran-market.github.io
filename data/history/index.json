@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2027-01-02T10:00:01.786Z",
+    "published_at": "2027-01-02T10:30:01.625Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1188,7 +1188,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-31T20:30:00.000Z",
-      "history_published_at": "2027-01-01T14:30:01.620Z"
+      "history_published_at": "2027-01-02T10:30:01.625Z"
     },
     {
       "symbol": "OPEC_BASKET_USD",
@@ -1214,7 +1214,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-31T20:30:00.000Z",
-      "history_published_at": "2027-01-01T14:30:01.620Z"
+      "history_published_at": "2027-01-02T10:30:01.625Z"
     },
     {
       "symbol": "COMMODITY_LONDON_COFFEE",
@@ -1223,11 +1223,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_LONDON_COFFEE.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COFFEE.json",
-      "records": 4066,
+      "records": 4067,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2027-01-01T14:30:01.620Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-02T10:30:01.625Z"
     },
     {
       "symbol": "COMMODITY_US_COFFEE_C",
@@ -1236,11 +1236,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_US_COFFEE_C.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COFFEE_C.json",
-      "records": 4072,
+      "records": 4073,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-31T20:30:00.000Z",
-      "history_published_at": "2027-01-01T14:30:01.620Z"
+      "to": "2027-01-01T20:30:00.000Z",
+      "history_published_at": "2027-01-02T10:30:01.625Z"
     },
     {
       "symbol": "COMMODITY_LONDON_COCOA",

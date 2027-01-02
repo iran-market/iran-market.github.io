@@ -54072,15 +54072,26 @@
       "t_tehran": "2027-01-01T00:00:00+03:30",
       "open": 281.47,
       "high": 282,
-      "low": 281.44,
-      "close": 281.46,
+      "low": 281.42,
+      "close": 281.42,
       "volume": null,
-      "ticks": 72,
-      "origin": "derived",
-      "quality": [
-        "out_of_order"
-      ],
+      "ticks": 89,
+      "origin": "source",
+      "quality": [],
       "date_jalali": "1405/10/11"
+    },
+    {
+      "t": "2027-01-01T20:30:00.000Z",
+      "t_tehran": "2027-01-02T00:00:00+03:30",
+      "open": 281.44,
+      "high": 281.47,
+      "low": 281.42,
+      "close": 281.47,
+      "volume": null,
+      "ticks": 13,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/12"
     }
   ],
   "meta": {
@@ -54088,9 +54099,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4072,
+    "count": 4073,
     "next_cursor": null,
-    "published_at": "2027-01-01T14:30:01.620Z",
+    "published_at": "2027-01-02T10:30:01.625Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COFFEE_C.json",
     "currency": "USD"
