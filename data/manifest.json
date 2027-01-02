@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T10:30:01.625Z",
+  "generated_at": "2027-01-02T11:00:01.597Z",
   "update_frequency_minutes": 30,
   "source": "TGJU, Binance, Nobitex, LiveData.ir, Alanchand, Bonbast, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
@@ -716,14 +716,14 @@
       "path": "history/COMMODITY_LONDON_COCOA.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_LONDON_COCOA.json",
       "description": "Daily OHLC history for COMMODITY_LONDON_COCOA",
-      "records": 4024,
+      "records": 4025,
       "unit": "GBP"
     },
     {
       "path": "history/COMMODITY_US_COCOA.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_COCOA.json",
       "description": "Daily OHLC history for COMMODITY_US_COCOA",
-      "records": 4070,
+      "records": 4071,
       "unit": "USD"
     },
     {
@@ -737,7 +737,7 @@
       "path": "history/COMMODITY_CORN.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_CORN.json",
       "description": "Daily OHLC history for COMMODITY_CORN",
-      "records": 4114,
+      "records": 4115,
       "unit": "USD"
     },
     {

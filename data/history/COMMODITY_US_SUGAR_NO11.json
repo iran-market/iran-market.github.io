@@ -52941,7 +52941,7 @@
       "close": 17,
       "volume": null,
       "ticks": 7,
-      "origin": "derived",
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/11"
     }
@@ -52953,7 +52953,7 @@
     "unit": "toman",
     "count": 4071,
     "next_cursor": null,
-    "published_at": "2027-01-01T15:00:01.690Z",
+    "published_at": "2027-01-02T11:00:01.597Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_US_SUGAR_NO11.json",
     "currency": "USD"
