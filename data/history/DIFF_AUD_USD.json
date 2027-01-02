@@ -61212,8 +61212,8 @@
       "low": 0.647,
       "close": 0.647,
       "volume": null,
-      "ticks": 15,
-      "origin": "derived",
+      "ticks": 16,
+      "origin": "source",
       "quality": [],
       "date_jalali": "1405/10/11"
     }
@@ -61225,7 +61225,7 @@
     "unit": "toman",
     "count": 4709,
     "next_cursor": null,
-    "published_at": "2027-01-01T13:30:01.588Z",
+    "published_at": "2027-01-02T09:30:01.697Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/DIFF_AUD_USD.json",
     "currency": "POINTS"
