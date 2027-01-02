@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T11:30:01.602Z",
+  "generated_at": "2027-01-02T12:00:01.764Z",
   "update_frequency_minutes": 30,
-  "source": "TGJU, Binance, Nobitex, LiveData.ir, Alanchand, Bonbast, CoinLore",
+  "source": "TGJU, Nobitex, Binance, LiveData.ir, Alanchand, Bonbast, CoinLore",
   "license_note": "Market data belongs to its original providers; verify before financial use.",
   "files": [
     {
@@ -772,21 +772,21 @@
       "path": "history/COMMODITY_COTTON.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_COTTON.json",
       "description": "Daily OHLC history for COMMODITY_COTTON",
-      "records": 4102,
+      "records": 4103,
       "unit": "USD"
     },
     {
       "path": "history/COMMODITY_BARLEY.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_BARLEY.json",
       "description": "Daily OHLC history for COMMODITY_BARLEY",
-      "records": 86,
+      "records": 87,
       "unit": "INR"
     },
     {
       "path": "history/COMMODITY_OATS.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_OATS.json",
       "description": "Daily OHLC history for COMMODITY_OATS",
-      "records": 4068,
+      "records": 4069,
       "unit": "USD"
     },
     {

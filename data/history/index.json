@@ -1,6 +1,6 @@
 {
   "meta": {
-    "published_at": "2027-01-02T11:30:01.602Z",
+    "published_at": "2027-01-02T12:00:01.764Z",
     "update_frequency_minutes": 1440,
     "source": "TGJU, Binance, Nobitex, Wallex, Farmaanaa",
     "total": 129,
@@ -1344,7 +1344,7 @@
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
       "to": "2026-12-31T20:30:00.000Z",
-      "history_published_at": "2027-01-01T16:00:01.659Z"
+      "history_published_at": "2027-01-02T12:00:01.764Z"
     },
     {
       "symbol": "COMMODITY_COTTON",
@@ -1353,11 +1353,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_COTTON.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_COTTON.json",
-      "records": 4102,
+      "records": 4103,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-31T20:30:00.000Z",
-      "history_published_at": "2027-01-01T16:00:01.659Z"
+      "to": "2027-01-01T20:30:00.000Z",
+      "history_published_at": "2027-01-02T12:00:01.764Z"
     },
     {
       "symbol": "COMMODITY_BARLEY",
@@ -1366,11 +1366,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_BARLEY.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_BARLEY.json",
-      "records": 86,
+      "records": 87,
       "currency": "INR",
       "from": "2026-07-24T20:30:00.000Z",
-      "to": "2026-12-30T20:30:00.000Z",
-      "history_published_at": "2027-01-01T16:00:01.659Z"
+      "to": "2026-12-31T20:30:00.000Z",
+      "history_published_at": "2027-01-02T12:00:01.764Z"
     },
     {
       "symbol": "COMMODITY_OATS",
@@ -1379,11 +1379,11 @@
       "category": "commodity",
       "file": "history/COMMODITY_OATS.json",
       "url": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/COMMODITY_OATS.json",
-      "records": 4068,
+      "records": 4069,
       "currency": "USD",
       "from": "2011-01-02T20:30:00.000Z",
-      "to": "2026-12-31T20:30:00.000Z",
-      "history_published_at": "2027-01-01T16:00:01.659Z"
+      "to": "2027-01-01T20:30:00.000Z",
+      "history_published_at": "2027-01-02T12:00:01.764Z"
     },
     {
       "symbol": "COMMODITY_TEA",
