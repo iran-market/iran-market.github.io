@@ -54132,12 +54132,25 @@
       "open": 38524,
       "high": 39705,
       "low": 38524,
-      "close": 38610,
+      "close": 39705,
       "volume": null,
-      "ticks": 20,
+      "ticks": 45,
       "origin": "derived",
       "quality": [],
       "date_jalali": "1405/10/11"
+    },
+    {
+      "t": "2027-01-01T20:30:00.000Z",
+      "t_tehran": "2027-01-02T00:00:00+03:30",
+      "open": 38610,
+      "high": 39705,
+      "low": 38610,
+      "close": 38610,
+      "volume": null,
+      "ticks": 30,
+      "origin": "derived",
+      "quality": [],
+      "date_jalali": "1405/10/12"
     }
   ],
   "meta": {
@@ -54145,9 +54158,9 @@
     "interval": "1d",
     "source": "TGJU",
     "unit": "toman",
-    "count": 4019,
+    "count": 4020,
     "next_cursor": null,
-    "published_at": "2027-01-01T10:30:01.829Z",
+    "published_at": "2027-01-02T06:30:01.601Z",
     "update_frequency_minutes": 1440,
     "public_file": "https://raw.githubusercontent.com/iran-market/iran-market.github.io/main/data/history/BASE_GLOBAL_TIN.json",
     "currency": "USD"
